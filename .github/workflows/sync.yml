@@ -1,0 +1,17 @@
+{
+  "name": "sync-prices",
+  "on": {"schedule": [{"cron": "10 18 * * *"}, {"cron": "10 2 * * *"}, {"cron": "10 10 * * *"}], "workflow_dispatch": {"inputs": {"mode": {"description": "index | history | meta | auto", "required": false, "default": "auto"}}}},
+  "permissions": {"contents": "write"},
+  "concurrency": {"group": "sync-prices", "cancel-in-progress": false},
+  "jobs": {
+    "sync": {
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 40,
+      "steps": [
+        {"uses": "actions/checkout@v4"},
+        {"uses": "actions/setup-node@v4", "with": {"node-version": "20"}},
+        {"name": "sync prices", "env": {"MODE": "${{ github.event.inputs.mode || 'auto' }}"}, "run": "bash scripts/run_sync.sh"}
+      ]
+    }
+  }
+}
