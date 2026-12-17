@@ -1,0 +1,121 @@
+{
+ "product_id": "auto_air-purifier_19864358",
+ "name": "위닉스 타워 엣지 AT8E430-MWK",
+ "slug": "위닉스-타워-엣지-at8e430-mwk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%EC%97%A3%EC%A7%80%20AT8E430-MWK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 15,
+ "summary": {
+  "observed_days": 15,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-14",
+  "last_low": 169290,
+  "period_low": 169290,
+  "period_high": 208000,
+  "median": 171120,
+  "q1": 170945,
+  "q3": 182410,
+  "trimmed_days": 15,
+  "excluded_days": 0,
+  "vs_median_pct": -1.1,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 208000,
+   "high": 208000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 189000,
+   "high": 189000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 201800,
+   "high": 201800,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 171180,
+   "high": 171180,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 171120,
+   "high": 171170,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-14",
+   "low": 171060,
+   "high": 171060,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-15",
+   "low": 170950,
+   "high": 171050,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-16",
+   "low": 170940,
+   "high": 170940,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 175820,
+   "high": 175820,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 197150,
+   "high": 197150,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 173650,
+   "high": 173650,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 171090,
+   "high": 171090,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 170340,
+   "high": 170340,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 169880,
+   "high": 169880,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 169290,
+   "high": 169290,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:24.751Z"
+}

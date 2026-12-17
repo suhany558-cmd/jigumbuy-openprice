@@ -1,0 +1,343 @@
+{
+ "product_id": "monitor_samsung_s32dg800",
+ "name": "삼성 오디세이 OLED G8 S32DG800SK",
+ "slug": "samsung-s32dg800sk",
+ "category": "monitor",
+ "url": "https://jigumbuy.com/p/samsung-s32dg800sk",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 52,
+ "summary": {
+  "observed_days": 52,
+  "first_day": "2026-10-02",
+  "last_day": "2026-12-14",
+  "last_low": 2163770,
+  "period_low": 1804950,
+  "period_high": 2214690,
+  "median": 1816165,
+  "q1": 1815108,
+  "q3": 2163770,
+  "trimmed_days": 52,
+  "excluded_days": 0,
+  "vs_median_pct": 19.1,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-02",
+   "low": 1816700,
+   "high": 1816760,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-03",
+   "low": 1816600,
+   "high": 1816600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 1816550,
+   "high": 1816550,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 1816420,
+   "high": 1816420,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 1816280,
+   "high": 1816280,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-08",
+   "low": 1816240,
+   "high": 1816250,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 1816090,
+   "high": 1816210,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-10",
+   "low": 1815990,
+   "high": 1816030,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 1815880,
+   "high": 1815970,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 1815840,
+   "high": 1815840,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 1815830,
+   "high": 1815830,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 1815720,
+   "high": 1815720,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 1815630,
+   "high": 1815690,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-16",
+   "low": 1815610,
+   "high": 1815610,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-17",
+   "low": 1815580,
+   "high": 1815580,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 1815460,
+   "high": 1815490,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 1815290,
+   "high": 1815300,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-21",
+   "low": 1815220,
+   "high": 1815260,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-22",
+   "low": 1815140,
+   "high": 1815170,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-23",
+   "low": 1815010,
+   "high": 1815110,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 1814930,
+   "high": 1814990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1814890,
+   "high": 1814890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1814820,
+   "high": 1814890,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1814820,
+   "high": 1814820,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1814820,
+   "high": 1814820,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1814820,
+   "high": 1814820,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1814820,
+   "high": 1814820,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1814810,
+   "high": 1814810,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1814800,
+   "high": 2170850,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 1804980,
+   "high": 2170850,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 2170850,
+   "high": 2170850,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 1804950,
+   "high": 2170850,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 2170850,
+   "high": 2170850,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 2170850,
+   "high": 2170850,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 2170850,
+   "high": 2170850,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2183790,
+   "high": 2183790,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2137810,
+   "high": 2137810,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2192970,
+   "high": 2192970,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2169220,
+   "high": 2169220,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2155260,
+   "high": 2155260,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2155260,
+   "high": 2155260,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2155260,
+   "high": 2155260,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-21",
+   "low": 1804950,
+   "high": 1804950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2206140,
+   "high": 2206140,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 2214690,
+   "high": 2214690,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 2206140,
+   "high": 2206140,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-11",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 2163770,
+   "high": 2163770,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:55.190Z"
+}

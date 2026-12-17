@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_13159745",
+ "name": "위닉스 타워 X 전용 CAF-O1S4 일체형필터",
+ "slug": "위닉스-타워-x-전용-caf-o1s4-일체형필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20X%20%EC%A0%84%EC%9A%A9%20CAF-O1S4%20%EC%9D%BC%EC%B2%B4%ED%98%95%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-13",
+  "last_low": 54190,
+  "period_low": 54190,
+  "period_high": 54430,
+  "median": 54310,
+  "q1": 54250,
+  "q3": 54370,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -0.2,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 54430,
+   "high": 54430,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 54310,
+   "high": 54310,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 54190,
+   "high": 54190,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:39.132Z"
+}

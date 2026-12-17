@@ -1,0 +1,79 @@
+{
+ "product_id": "auto_actioncam_122697133",
+ "name": "인스타360 Luna Ultra (표준 번들)",
+ "slug": "insta360-luna-ultra-122697133",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/insta360-luna-ultra-122697133",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 999000,
+  "period_low": 999000,
+  "period_high": 1090000,
+  "median": 999000,
+  "q1": 999000,
+  "q3": 1021750,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 1090000,
+   "high": 1090000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-18",
+   "low": 1090000,
+   "high": 1090000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 999000,
+   "high": 999000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:47.183Z"
+}

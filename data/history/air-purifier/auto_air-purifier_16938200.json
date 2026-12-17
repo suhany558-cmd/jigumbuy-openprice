@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_16938200",
+ "name": "나오테크 차량용 공기 청정기 NAO-D6200A",
+ "slug": "나오테크-차량용-공기-청정기-nao-d6200a",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%82%98%EC%98%A4%ED%85%8C%ED%81%AC%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20NAO-D6200A",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 29820,
+  "period_low": 29820,
+  "period_high": 29820,
+  "median": 29820,
+  "q1": 29820,
+  "q3": 29820,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 29820,
+   "high": 29820,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 29820,
+   "high": 29820,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 29820,
+   "high": 29820,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:23.718Z"
+}

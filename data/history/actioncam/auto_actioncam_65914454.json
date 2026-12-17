@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_65914454",
+ "name": "고프로 히어로13 블랙 (정품)",
+ "slug": "gopro-hero-13-black-65914454",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/gopro-hero-13-black-65914454",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 598000,
+  "period_low": 529200,
+  "period_high": 599000,
+  "median": 598000,
+  "q1": 529200,
+  "q3": 598500,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 599000,
+   "high": 599000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 599000,
+   "high": 599000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 598000,
+   "high": 598000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 529200,
+   "high": 529200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 529200,
+   "high": 529200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 529200,
+   "high": 529200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 598000,
+   "high": 598000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:56.629Z"
+}

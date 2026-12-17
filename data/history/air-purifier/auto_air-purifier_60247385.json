@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_60247385",
+ "name": "삼성 전자 비스포크 큐브 Air 인피니트 라인 전용 CFX-L1005D 일체형 S필터",
+ "slug": "삼성-전자-비스포크-큐브-air-인피니트-라인-전용-cfx-l1005d-일체형-s필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20%ED%81%90%EB%B8%8C%20Air%20%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8A%B8%20%EB%9D%BC%EC%9D%B8%20%EC%A0%84%EC%9A%A9%20CFX-L1005D%20%EC%9D%BC%EC%B2%B4%ED%98%95%20S%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 150230,
+  "period_low": 150230,
+  "period_high": 150230,
+  "median": 150230,
+  "q1": 150230,
+  "q3": 150230,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 150230,
+   "high": 150230,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 150230,
+   "high": 150230,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 150230,
+   "high": 150230,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:35.236Z"
+}

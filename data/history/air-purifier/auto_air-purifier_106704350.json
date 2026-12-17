@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_106704350",
+ "name": "삼성 전자 Infinite AI AP90H10198EDD",
+ "slug": "삼성-전자-infinite-ai-ap90h10198edd",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20Infinite%20AI%20AP90H10198EDD",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-10",
+  "last_day": "2026-12-13",
+  "last_low": 1273010,
+  "period_low": 1273010,
+  "period_high": 1383400,
+  "median": 1295410,
+  "q1": 1273310,
+  "q3": 1350000,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": -1.7,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-10",
+   "low": 1380000,
+   "high": 1380000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 1350000,
+   "high": 1350000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 1295410,
+   "high": 1295410,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 1383400,
+   "high": 1383400,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1295810,
+   "high": 1295810,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1273460,
+   "high": 1273460,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1273310,
+   "high": 1273310,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1273230,
+   "high": 1273230,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1273010,
+   "high": 1273010,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:07.077Z"
+}

@@ -1,0 +1,361 @@
+{
+ "product_id": "cooler_aio_arctic_lf3pro_360_argb_black",
+ "name": "ARCTIC Liquid Freezer III PRO 360 A-RGB 피씨디렉트 (블랙)",
+ "slug": "arctic-liquid-freezer-iii-pro-360-argb-black",
+ "category": "cooler",
+ "url": "https://jigumbuy.com/p/arctic-liquid-freezer-iii-pro-360-argb-black",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 55,
+ "summary": {
+  "observed_days": 55,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 177000,
+  "period_low": 177000,
+  "period_high": 189500,
+  "median": 177080,
+  "q1": 177080,
+  "q3": 185984,
+  "trimmed_days": 55,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-19",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 177080,
+   "high": 177080,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-22",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-23",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-24",
+   "low": 177080,
+   "high": 177080,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-25",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-26",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-27",
+   "low": 177080,
+   "high": 177080,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-28",
+   "low": 177080,
+   "high": 177080,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-29",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-30",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-01",
+   "low": 177080,
+   "high": 177080,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-02",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-15",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-17",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 177080,
+   "high": 177080,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 177080,
+   "high": 177080,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 179705,
+   "high": 179705,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 179705,
+   "high": 179705,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 182468,
+   "high": 189500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 182460,
+   "high": 189500,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-03",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 189500,
+   "high": 189500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 189500,
+   "high": 189500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 177000,
+   "high": 177000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 177000,
+   "high": 177000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 177000,
+   "high": 177000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 177000,
+   "high": 177000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 177000,
+   "high": 177000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:31.125Z"
+}

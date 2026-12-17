@@ -1,0 +1,145 @@
+{
+ "product_id": "air_purifier_lg_hy856rsaa",
+ "name": "LG전자 퓨리케어 AI 오브제컬렉션 하이드로타워 Max HY856RSAA",
+ "slug": "lg-hy856rsaa-124567006",
+ "category": "other",
+ "url": "https://jigumbuy.com/p/lg-hy856rsaa-124567006",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 19,
+ "summary": {
+  "observed_days": 19,
+  "first_day": "2026-11-06",
+  "last_day": "2026-12-14",
+  "last_low": 2179880,
+  "period_low": 2179880,
+  "period_high": 2295990,
+  "median": 2269990,
+  "q1": 2180405,
+  "q3": 2279990,
+  "trimmed_days": 19,
+  "excluded_days": 0,
+  "vs_median_pct": -4,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-06",
+   "low": 2295990,
+   "high": 2295990,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 2295990,
+   "high": 2295990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 2295990,
+   "high": 2295990,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2295990,
+   "high": 2295990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2289990,
+   "high": 2289990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 2269990,
+   "high": 2269990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2269990,
+   "high": 2269990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2269990,
+   "high": 2269990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2269990,
+   "high": 2269990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2269990,
+   "high": 2269990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 2181590,
+   "high": 2181590,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2181170,
+   "high": 2181170,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 2181020,
+   "high": 2181020,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 2180460,
+   "high": 2180460,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 2180350,
+   "high": 2180350,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 2180100,
+   "high": 2180290,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 2180070,
+   "high": 2180070,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 2180060,
+   "high": 2180060,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 2179880,
+   "high": 2179880,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:47.944Z"
+}

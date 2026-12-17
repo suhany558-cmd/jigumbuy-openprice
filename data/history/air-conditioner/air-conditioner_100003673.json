@@ -1,0 +1,79 @@
+{
+ "product_id": "air-conditioner_100003673",
+ "name": "삼성전자 AP230DAPDHH1 (기본설치비 별도)",
+ "slug": "samsung-ap230dapdhh1-100003673",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/p/samsung-ap230dapdhh1-100003673",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-12-04",
+  "last_day": "2026-12-14",
+  "last_low": 3426500,
+  "period_low": 3426500,
+  "period_high": 3426500,
+  "median": 3426500,
+  "q1": 3426500,
+  "q3": 3426500,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-04",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 3426500,
+   "high": 3426500,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:51.046Z"
+}

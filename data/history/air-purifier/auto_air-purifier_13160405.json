@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_13160405",
+ "name": "삼성 전자 블루스카이 5000 펫케어 AX57A5550WFD",
+ "slug": "삼성-전자-블루스카이-5000-펫케어-ax57a5550wfd",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20%EB%B8%94%EB%A3%A8%EC%8A%A4%EC%B9%B4%EC%9D%B4%205000%20%ED%8E%AB%EC%BC%80%EC%96%B4%20AX57A5550WFD",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-12",
+  "last_day": "2026-12-14",
+  "last_low": 97900,
+  "period_low": 94900,
+  "period_high": 102890,
+  "median": 97900,
+  "q1": 97900,
+  "q3": 97900,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-12",
+   "low": 94910,
+   "high": 94910,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 98910,
+   "high": 98910,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 102890,
+   "high": 102890,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 94900,
+   "high": 94900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 97900,
+   "high": 97900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 97900,
+   "high": 97900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 97900,
+   "high": 97900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 97900,
+   "high": 97900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 97900,
+   "high": 97900,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:23.007Z"
+}

@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_18041750",
+ "name": "위닉스 타워 Q 전용 CAF-X3 플러스케어필터",
+ "slug": "위닉스-타워-q-전용-caf-x3-플러스케어필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20Q%20%EC%A0%84%EC%9A%A9%20CAF-X3%20%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%BC%80%EC%96%B4%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-13",
+  "last_low": 9200,
+  "period_low": 9200,
+  "period_high": 9350,
+  "median": 9280,
+  "q1": 9240,
+  "q3": 9315,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -0.9,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 9350,
+   "high": 9350,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 9280,
+   "high": 9280,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 9200,
+   "high": 9200,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:41.229Z"
+}

@@ -1,0 +1,301 @@
+{
+ "product_id": "cooler_air_phantom_spirit120se",
+ "name": "Thermalright Phantom Spirit 120 SE",
+ "slug": "thermalright-phantom-spirit-120-se",
+ "category": "cooler",
+ "url": "https://jigumbuy.com/p/thermalright-phantom-spirit-120-se",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 45,
+ "summary": {
+  "observed_days": 45,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 64500,
+  "period_low": 57790,
+  "period_high": 69580,
+  "median": 62710,
+  "q1": 59500,
+  "q3": 62710,
+  "trimmed_days": 45,
+  "excluded_days": 0,
+  "vs_median_pct": 2.9,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-19",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 59500,
+   "high": 59500,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-22",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-23",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-24",
+   "low": 59500,
+   "high": 59500,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-25",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-26",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-27",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-29",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-30",
+   "low": 59500,
+   "high": 59500,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-01",
+   "low": 59500,
+   "high": 59500,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-02",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-03",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-17",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 62710,
+   "high": 62710,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 62710,
+   "high": 62710,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 62000,
+   "high": 62000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-03",
+   "low": 69580,
+   "high": 69580,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 57790,
+   "high": 57790,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 57790,
+   "high": 57790,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 59500,
+   "high": 59500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 59500,
+   "high": 59500,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 64500,
+   "high": 64500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 64500,
+   "high": 64500,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:37.471Z"
+}

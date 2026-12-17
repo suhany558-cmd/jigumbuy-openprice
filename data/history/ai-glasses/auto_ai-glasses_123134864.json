@@ -1,0 +1,43 @@
+{
+ "product_id": "auto_ai-glasses_123134864",
+ "name": "메타 레이밴 스카일러 RW4014 2세대 샤이니블랙/그린 (정품)",
+ "slug": "meta-ray-ban-skyler-rw4014-gen-2-shiny-black-green-123134864",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/p/meta-ray-ban-skyler-rw4014-gen-2-shiny-black-green-123134864",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 2,
+ "summary": {
+  "observed_days": 2,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-11",
+  "last_low": 715150,
+  "period_low": 690000,
+  "period_high": 715150,
+  "median": 702575,
+  "q1": 696288,
+  "q3": 708863,
+  "trimmed_days": 2,
+  "excluded_days": 0,
+  "vs_median_pct": 1.8,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 690000,
+   "high": 690000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 715150,
+   "high": 715150,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:35.482Z"
+}

@@ -1,0 +1,43 @@
+{
+ "product_id": "auto_ai-glasses_124569208",
+ "name": "메타 레이밴 에비에이터 3세대 RW4016 (하바나/브라운 렌즈) (정품)",
+ "slug": "meta-ray-ban-aviator-gen-3-rw4016-havana-brown-lens-124569208",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/p/meta-ray-ban-aviator-gen-3-rw4016-havana-brown-lens-124569208",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 2,
+ "summary": {
+  "observed_days": 2,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-11",
+  "last_low": 703000,
+  "period_low": 703000,
+  "period_high": 725000,
+  "median": 714000,
+  "q1": 708500,
+  "q3": 719500,
+  "trimmed_days": 2,
+  "excluded_days": 0,
+  "vs_median_pct": -1.5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 725000,
+   "high": 725000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 703000,
+   "high": 703000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:48.495Z"
+}

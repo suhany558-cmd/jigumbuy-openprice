@@ -1,0 +1,69 @@
+name: sync-prices
+
+# 지금사 OpenPrice 자동 동기화 — 하루 3회(03:10 / 11:10 / 19:10 KST)
+#  · 매 실행: /api/catalog 1회 → data/index.json
+#  · UTC 18시대(03:10 KST)만: 90일 이력 동기화 (호출 간 1.2초, 캐시 파괴 파라미터 없음)
+on:
+  schedule:
+    - cron: '10 18 * * *' # 03:10 KST — 이력 포함
+    - cron: '10 2 * * *'  # 11:10 KST — 현재가만
+    - cron: '10 10 * * *' # 19:10 KST — 현재가만
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'index | history | meta'
+        required: false
+        default: 'auto'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-prices
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync (catalog + optional history)
+        env:
+          MODE: ${{ github.event.inputs.mode || 'auto' }}
+        run: node scripts/sync_prices.mjs --mode="$MODE" --delay=1200 --limit=320
+
+      - name: Rebuild meta from files
+        run: node scripts/sync_prices.mjs --mode=meta
+
+      - name: Commit changed data
+        run: |
+          set -euo pipefail
+          git config user.name "jigumbuy-openprice-bot"
+          git config user.email "bot@jigumbuy.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            exit 0
+          fi
+          COUNT=$(git diff --cached --name-only | wc -l)
+          DATE=$(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M KST')
+          git commit -m "data: 가격 동기화 $DATE — 파일 $COUNT개 [skip ci]"
+          git push
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "### 지금사 OpenPrice 동기화" >> "$GITHUB_STEP_SUMMARY"
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, glob
+          idx = json.load(open('data/index.json'))
+          files = glob.glob('data/history/*/*.json')
+          print(f"- 카탈로그: **{idx['count']}**종 · 생성 {idx['generated_at_kst']}")
+          print(f"- 이력 파일: **{len(files)}**개")
+          PY

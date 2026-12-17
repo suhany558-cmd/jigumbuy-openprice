@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/suhany558-cmd/jigumbuy-openprice/schema/index.schema.json",
+  "title": "지금사 OpenPrice — 카탈로그 현재가",
+  "type": "object",
+  "required": ["generated_at", "source", "license", "count", "products"],
+  "properties": {
+    "generated_at": { "type": "string", "format": "date-time" },
+    "generated_at_kst": { "type": "string" },
+    "source": { "type": "string", "format": "uri" },
+    "license": { "const": "CC BY 4.0" },
+    "attribution_required": { "type": "boolean" },
+    "attribution": { "type": "string" },
+    "currency": { "const": "KRW" },
+    "price_includes_shipping": { "type": "boolean" },
+    "price_note": { "type": "string" },
+    "count": { "type": "integer" },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["product_id", "name", "category"],
+        "properties": {
+          "product_id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "brand": { "type": "string" },
+          "pcode": { "type": "string", "description": "다나와 상품 코드(있을 때)" },
+          "slug": { "type": "string" },
+          "url": { "type": "string", "format": "uri", "description": "사람이 여는 링크(검색 페이지)" },
+          "api_product": { "type": "string", "format": "uri" },
+          "price_history_api": { "type": "string", "format": "uri" },
+          "price_krw": { "type": "integer", "minimum": 0, "description": "배송비 포함 확인가(0 = 확인 전)" },
+          "observed_day": { "type": "string", "description": "관측일(KST). 값이 없으면 확인 전" },
+          "offer_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

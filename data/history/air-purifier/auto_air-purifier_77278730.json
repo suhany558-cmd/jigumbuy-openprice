@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_77278730",
+ "name": "다이슨 핫앤쿨 HP2",
+ "slug": "다이슨-핫앤쿨-hp2",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%95%AB%EC%95%A4%EC%BF%A8%20HP2",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 728980,
+  "period_low": 724450,
+  "period_high": 780200,
+  "median": 751545,
+  "q1": 728980,
+  "q3": 773505,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": -3,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 780200,
+   "high": 780200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 780200,
+   "high": 780200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 749830,
+   "high": 749830,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 724450,
+   "high": 724450,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 780200,
+   "high": 780200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 753420,
+   "high": 753420,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 753260,
+   "high": 753260,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 728980,
+   "high": 728980,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 728980,
+   "high": 728980,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 728980,
+   "high": 728980,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:42.523Z"
+}

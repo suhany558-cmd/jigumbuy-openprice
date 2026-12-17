@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_7758670",
+ "name": "위닉스 제로 X 전용 CAF-L0S3 필터세트",
+ "slug": "위닉스-제로-x-전용-caf-l0s3-필터세트",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EB%A1%9C%20X%20%EC%A0%84%EC%9A%A9%20CAF-L0S3%20%ED%95%84%ED%84%B0%EC%84%B8%ED%8A%B8",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-12",
+  "last_day": "2026-12-14",
+  "last_low": 57000,
+  "period_low": 54060,
+  "period_high": 71280,
+  "median": 57000,
+  "q1": 54550,
+  "q3": 57000,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-12",
+   "low": 54550,
+   "high": 54550,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 54060,
+   "high": 54060,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 54060,
+   "high": 54060,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 71280,
+   "high": 71280,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 57000,
+   "high": 57000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 57000,
+   "high": 57000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 57000,
+   "high": 57000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 57000,
+   "high": 57000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 57000,
+   "high": 57000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:12.600Z"
+}

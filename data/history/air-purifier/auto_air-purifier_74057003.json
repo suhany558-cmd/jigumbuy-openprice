@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_74057003",
+ "name": "M1 텀블러 USB 미니 가습기",
+ "slug": "m1-텀블러-usb-미니-가습기",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=M1%20%ED%85%80%EB%B8%94%EB%9F%AC%20USB%20%EB%AF%B8%EB%8B%88%20%EA%B0%80%EC%8A%B5%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 17890,
+  "period_low": 17890,
+  "period_high": 17890,
+  "median": 17890,
+  "q1": 17890,
+  "q3": 17890,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 17890,
+   "high": 17890,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 17890,
+   "high": 17890,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 17890,
+   "high": 17890,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:24.487Z"
+}

@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_6062066",
+ "name": "정인일렉텍 큐브온 에어크린 휴대용 공기 청정기 JI-1000W",
+ "slug": "정인일렉텍-큐브온-에어크린-휴대용-공기-청정기-ji-1000w",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%A0%95%EC%9D%B8%EC%9D%BC%EB%A0%89%ED%85%8D%20%ED%81%90%EB%B8%8C%EC%98%A8%20%EC%97%90%EC%96%B4%ED%81%AC%EB%A6%B0%20%ED%9C%B4%EB%8C%80%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20JI-1000W",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 33520,
+  "period_low": 33520,
+  "period_high": 33520,
+  "median": 33520,
+  "q1": 33520,
+  "q3": 33520,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 33520,
+   "high": 33520,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 33520,
+   "high": 33520,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 33520,
+   "high": 33520,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:58.197Z"
+}

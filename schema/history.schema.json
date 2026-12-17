@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/suhany558-cmd/jigumbuy-openprice/schema/history.schema.json",
+  "title": "지금사 OpenPrice — 제품별 90일 가격 이력",
+  "type": "object",
+  "required": ["product_id", "name", "category", "url", "license", "currency", "history"],
+  "properties": {
+    "product_id": { "type": "string", "description": "지금사 내부 제품 ID (예: gpu_5070)" },
+    "name": { "type": "string" },
+    "slug": { "type": "string", "description": "/p/ 주소의 슬러그 (예: rtx-5070)" },
+    "category": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "source": { "type": "string", "format": "uri" },
+    "license": { "const": "CC BY 4.0" },
+    "attribution": { "type": "string" },
+    "currency": { "const": "KRW" },
+    "price_includes_shipping": { "type": "boolean", "description": "가격은 배송비 포함 확인가" },
+    "observed_days": { "type": "integer", "description": "이 파일에 담긴 관측일 수" },
+    "summary": {
+      "type": ["object", "null"],
+      "description": "90일 요약. median 은 중위의 30% 미만·3배 초과 관측을 제외한 중위가.",
+      "properties": {
+        "median": { "type": "integer" },
+        "q1": { "type": "integer" },
+        "q3": { "type": "integer" },
+        "period_low": { "type": "integer" },
+        "period_high": { "type": "integer" },
+        "last_low": { "type": "integer" },
+        "last_day": { "type": "string", "format": "date" },
+        "observed_days": { "type": "integer" },
+        "vs_median_pct": { "type": "number" },
+        "at_period_low": { "type": "boolean" }
+      }
+    },
+    "history": {
+      "type": "array",
+      "description": "KST 관측일별 최저/최고 확인가. 관측이 없는 날은 배열에 없습니다(보간 없음).",
+      "items": {
+        "type": "object",
+        "required": ["day", "low", "high"],
+        "properties": {
+          "day": { "type": "string", "format": "date" },
+          "low": { "type": "integer", "minimum": 0 },
+          "high": { "type": "integer", "minimum": 0 },
+          "observations": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

@@ -1,0 +1,391 @@
+{
+ "product_id": "ssd_kioxia_g3_1tb",
+ "name": "KIOXIA EXCERIA PLUS G3 1TB",
+ "slug": "kioxia-exceria-plus-g3-1tb",
+ "category": "ssd",
+ "url": "https://jigumbuy.com/p/kioxia-exceria-plus-g3-1tb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 60,
+ "summary": {
+  "observed_days": 60,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 254000,
+  "period_low": 254000,
+  "period_high": 359000,
+  "median": 342010,
+  "q1": 295000,
+  "q3": 349695,
+  "trimmed_days": 60,
+  "excluded_days": 0,
+  "vs_median_pct": -25.7,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 295000,
+   "high": 295000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-19",
+   "low": 295000,
+   "high": 295000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 295000,
+   "high": 295000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-21",
+   "low": 295000,
+   "high": 295000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-22",
+   "low": 295000,
+   "high": 295000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-23",
+   "low": 295000,
+   "high": 295000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-24",
+   "low": 295000,
+   "high": 295000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 295000,
+   "high": 295000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-26",
+   "low": 294990,
+   "high": 295000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-27",
+   "low": 294990,
+   "high": 294990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 294990,
+   "high": 294990,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-29",
+   "low": 324570,
+   "high": 328990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-30",
+   "low": 348990,
+   "high": 348990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-01",
+   "low": 340300,
+   "high": 348990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 348840,
+   "high": 348910,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 348780,
+   "high": 348820,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 348770,
+   "high": 348770,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 348670,
+   "high": 348770,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-06",
+   "low": 348650,
+   "high": 348650,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-07",
+   "low": 348630,
+   "high": 348630,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 348620,
+   "high": 348620,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 342010,
+   "high": 342010,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 342010,
+   "high": 342010,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 342010,
+   "high": 342010,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 342010,
+   "high": 342010,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 342020,
+   "high": 342020,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-15",
+   "low": 342020,
+   "high": 342020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 342020,
+   "high": 342020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 333870,
+   "high": 333870,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 333870,
+   "high": 351820,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 347420,
+   "high": 351810,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-22",
+   "low": 351810,
+   "high": 351810,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 329210,
+   "high": 329210,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-28",
+   "low": 322450,
+   "high": 322450,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 332740,
+   "high": 332740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 322440,
+   "high": 325410,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 322370,
+   "high": 343470,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 343470,
+   "high": 343470,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 322020,
+   "high": 322020,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 343470,
+   "high": 343470,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 359000,
+   "high": 359000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 359000,
+   "high": 359000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-02",
+   "low": 359000,
+   "high": 359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 293970,
+   "high": 293970,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 254000,
+   "high": 254000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 254000,
+   "high": 254000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 254000,
+   "high": 254000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 254000,
+   "high": 254000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 254000,
+   "high": 254000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:11.451Z"
+}

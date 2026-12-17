@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_121030549",
+ "name": "3M PM2.5 활성탄 초미세 에어컨필터 6213 베라크루즈",
+ "slug": "3m-pm2-5-활성탄-초미세-에어컨필터-6213-베라크루즈",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=3M%20PM2.5%20%ED%99%9C%EC%84%B1%ED%83%84%20%EC%B4%88%EB%AF%B8%EC%84%B8%20%EC%97%90%EC%96%B4%EC%BB%A8%ED%95%84%ED%84%B0%206213%20%EB%B2%A0%EB%9D%BC%ED%81%AC%EB%A3%A8%EC%A6%88",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 12360,
+  "period_low": 12360,
+  "period_high": 12360,
+  "median": 12360,
+  "q1": 12360,
+  "q3": 12360,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 12360,
+   "high": 12360,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 12360,
+   "high": 12360,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 12360,
+   "high": 12360,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:53.842Z"
+}

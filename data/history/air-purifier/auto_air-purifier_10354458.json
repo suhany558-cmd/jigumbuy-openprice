@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_10354458",
+ "name": "다이슨 퓨어 휴미디파이 쿨 크립토믹 PH02",
+ "slug": "다이슨-퓨어-휴미디파이-쿨-크립토믹-ph02",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%93%A8%EC%96%B4%20%ED%9C%B4%EB%AF%B8%EB%94%94%ED%8C%8C%EC%9D%B4%20%EC%BF%A8%20%ED%81%AC%EB%A6%BD%ED%86%A0%EB%AF%B9%20PH02",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-14",
+  "last_low": 1370000,
+  "period_low": 1370000,
+  "period_high": 2201650,
+  "median": 1760295,
+  "q1": 1370000,
+  "q3": 2039550,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": -22.2,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 2039550,
+   "high": 2039550,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2039550,
+   "high": 2039550,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2039550,
+   "high": 2039550,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 1798970,
+   "high": 1798970,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2201650,
+   "high": 2201650,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1721620,
+   "high": 1721620,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1370000,
+   "high": 1370000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1370000,
+   "high": 1370000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1370000,
+   "high": 1370000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1370000,
+   "high": 1370000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:50.735Z"
+}

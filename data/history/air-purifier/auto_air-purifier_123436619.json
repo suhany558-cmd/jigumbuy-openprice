@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_123436619",
+ "name": "LG 전자 오브제컬렉션 퓨리케어 에어로타워 Hit FS065PSKA",
+ "slug": "lg-전자-오브제컬렉션-퓨리케어-에어로타워-hit-fs065pska",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20%EC%97%90%EC%96%B4%EB%A1%9C%ED%83%80%EC%9B%8C%20Hit%20FS065PSKA",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 723790,
+  "period_low": 723790,
+  "period_high": 768410,
+  "median": 723790,
+  "q1": 723790,
+  "q3": 746100,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 768410,
+   "high": 768410,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 723790,
+   "high": 723790,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 723790,
+   "high": 723790,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:52.967Z"
+}

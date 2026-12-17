@@ -1,0 +1,289 @@
+{
+ "product_id": "cooler_aio_msi_i360_white",
+ "name": "MSI MAG 코어리퀴드 I360 (화이트)",
+ "slug": "cooler-aio-msi-i360-white",
+ "category": "cooler",
+ "url": "https://jigumbuy.com/p/cooler-aio-msi-i360-white",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 43,
+ "summary": {
+  "observed_days": 43,
+  "first_day": "2026-10-07",
+  "last_day": "2026-12-14",
+  "last_low": 137700,
+  "period_low": 131320,
+  "period_high": 151500,
+  "median": 141190,
+  "q1": 137450,
+  "q3": 142660,
+  "trimmed_days": 43,
+  "excluded_days": 0,
+  "vs_median_pct": -2.5,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-07",
+   "low": 141180,
+   "high": 141180,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 141180,
+   "high": 141200,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 141180,
+   "high": 141180,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 141180,
+   "high": 141180,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 141180,
+   "high": 141180,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 141100,
+   "high": 146000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 141200,
+   "high": 141200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 141200,
+   "high": 141200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 141190,
+   "high": 141190,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 131320,
+   "high": 131320,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 141190,
+   "high": 141190,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 145000,
+   "high": 145000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 141190,
+   "high": 141190,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 131320,
+   "high": 131320,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-24",
+   "low": 131320,
+   "high": 131320,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-27",
+   "low": 132730,
+   "high": 132730,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-29",
+   "low": 141200,
+   "high": 141200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 132730,
+   "high": 141150,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 132730,
+   "high": 144150,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 144150,
+   "high": 144150,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 149000,
+   "high": 149000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 142160,
+   "high": 142160,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 142160,
+   "high": 142160,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 142160,
+   "high": 142160,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 142160,
+   "high": 142160,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 143160,
+   "high": 143160,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 149000,
+   "high": 151500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 149000,
+   "high": 149000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 151500,
+   "high": 151500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 141990,
+   "high": 141990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 151500,
+   "high": 151500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 151500,
+   "high": 151500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 151500,
+   "high": 151500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 151500,
+   "high": 151500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 136600,
+   "high": 136600,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 137200,
+   "high": 137200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 137700,
+   "high": 137700,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 137700,
+   "high": 137700,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 137200,
+   "high": 137700,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 137200,
+   "high": 137200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 137200,
+   "high": 137700,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-13",
+   "low": 137700,
+   "high": 137700,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 137700,
+   "high": 137700,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:33.213Z"
+}

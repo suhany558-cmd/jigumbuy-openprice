@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_16020305",
+ "name": "리예코퍼레이션 허리케인 차량용 공기 청정기",
+ "slug": "리예코퍼레이션-허리케인-차량용-공기-청정기",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%A6%AC%EC%98%88%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%ED%97%88%EB%A6%AC%EC%BC%80%EC%9D%B8%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 13180,
+  "period_low": 13180,
+  "period_high": 15780,
+  "median": 15470,
+  "q1": 14325,
+  "q3": 15625,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -14.8,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 15780,
+   "high": 15780,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 15470,
+   "high": 15470,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 13180,
+   "high": 13180,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:14.005Z"
+}

@@ -1,0 +1,361 @@
+{
+ "product_id": "cpu_ultra9_285",
+ "name": "Intel Core Ultra 9 285 정품",
+ "slug": "intel-core-ultra-9-285",
+ "category": "cpu",
+ "url": "https://jigumbuy.com/p/intel-core-ultra-9-285",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 55,
+ "summary": {
+  "observed_days": 55,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 827800,
+  "period_low": 827800,
+  "period_high": 1041500,
+  "median": 904000,
+  "q1": 904000,
+  "q3": 904000,
+  "trimmed_days": 55,
+  "excluded_days": 0,
+  "vs_median_pct": -8.4,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 904000,
+   "high": 904000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-19",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-20",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-21",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-22",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-23",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-24",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-25",
+   "low": 904000,
+   "high": 904000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-26",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-27",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-29",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-30",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-01",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 904000,
+   "high": 904000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-03",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-16",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 904000,
+   "high": 904000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 904000,
+   "high": 904000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 904000,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 907000,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 904000,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 907000,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 907000,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 1041500,
+   "high": 1041500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 827800,
+   "high": 907000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-12",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 882490,
+   "high": 882490,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-14",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 882470,
+   "high": 882470,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 882450,
+   "high": 882450,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 907000,
+   "high": 907000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 827800,
+   "high": 827800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 827800,
+   "high": 827800,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 827800,
+   "high": 827800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 827800,
+   "high": 827800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 827800,
+   "high": 827800,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:28.873Z"
+}

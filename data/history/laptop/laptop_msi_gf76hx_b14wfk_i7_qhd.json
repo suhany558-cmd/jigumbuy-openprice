@@ -1,0 +1,265 @@
+{
+ "product_id": "laptop_msi_gf76hx_b14wfk_i7_qhd",
+ "name": "MSI 소드 GF76 HX B14WFK-i7 QHD · RTX 5060 · 16GB/512GB",
+ "slug": "msi-sword-gf76-hx-b14wfk-i7-qhd",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/msi-sword-gf76-hx-b14wfk-i7-qhd",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 39,
+ "summary": {
+  "observed_days": 39,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-14",
+  "last_low": 2179000,
+  "period_low": 1849000,
+  "period_high": 2402200,
+  "median": 1900000,
+  "q1": 1900000,
+  "q3": 2069000,
+  "trimmed_days": 39,
+  "excluded_days": 0,
+  "vs_median_pct": 14.7,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-03",
+   "low": 1849000,
+   "high": 1849000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 1849000,
+   "high": 1849000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 1849000,
+   "high": 1849000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 1849000,
+   "high": 1849000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-24",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 1999000,
+   "high": 1999000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 1900000,
+   "high": 1900000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 1979000,
+   "high": 1979000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2069000,
+   "high": 2069000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2069000,
+   "high": 2069000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 1979000,
+   "high": 1979000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2069000,
+   "high": 2069000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2402200,
+   "high": 2402200,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-11",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 2179000,
+   "high": 2179000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:15.984Z"
+}

@@ -1,0 +1,355 @@
+{
+ "product_id": "monitor_lg_32gx870a",
+ "name": "LG 울트라기어 OLED 32GX870A",
+ "slug": "lg-32gx870a",
+ "category": "monitor",
+ "url": "https://jigumbuy.com/p/lg-32gx870a",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 54,
+ "summary": {
+  "observed_days": 54,
+  "first_day": "2026-10-02",
+  "last_day": "2026-12-14",
+  "last_low": 1601260,
+  "period_low": 1601260,
+  "period_high": 1725460,
+  "median": 1602740,
+  "q1": 1602628,
+  "q3": 1619600,
+  "trimmed_days": 54,
+  "excluded_days": 0,
+  "vs_median_pct": -0.1,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-02",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-03",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-08",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-15",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-16",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-17",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 1602740,
+   "high": 1602740,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 1602730,
+   "high": 1602730,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 1602680,
+   "high": 1602690,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-21",
+   "low": 1602610,
+   "high": 1602610,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 1602500,
+   "high": 1602560,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-23",
+   "low": 1602400,
+   "high": 1602500,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 1602310,
+   "high": 1602380,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1602280,
+   "high": 1602280,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1602210,
+   "high": 1602270,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1619600,
+   "high": 1619600,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1619600,
+   "high": 1619600,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1619600,
+   "high": 1619600,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1619600,
+   "high": 1619600,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1619590,
+   "high": 1619590,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1619580,
+   "high": 1725460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-05",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 1614000,
+   "high": 1614000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 1614000,
+   "high": 1614000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 1614000,
+   "high": 1614000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 1614000,
+   "high": 1614000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 1725460,
+   "high": 1725460,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1602280,
+   "high": 1602280,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 1602180,
+   "high": 1602180,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1601860,
+   "high": 1601860,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1601700,
+   "high": 1601810,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1601640,
+   "high": 1601640,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1601480,
+   "high": 1601580,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1601410,
+   "high": 1601410,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1601260,
+   "high": 1601340,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:49.998Z"
+}

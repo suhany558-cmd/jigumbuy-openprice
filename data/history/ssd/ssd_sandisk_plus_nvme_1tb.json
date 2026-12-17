@@ -1,0 +1,415 @@
+{
+ "product_id": "ssd_sandisk_plus_nvme_1tb",
+ "name": "SanDisk SSD PLUS M.2 NVMe 1TB",
+ "slug": "sandisk-ssd-plus-m-2-nvme-1tb",
+ "category": "ssd",
+ "url": "https://jigumbuy.com/p/sandisk-ssd-plus-m-2-nvme-1tb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 64,
+ "summary": {
+  "observed_days": 64,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 236610,
+  "period_low": 236610,
+  "period_high": 274540,
+  "median": 268760,
+  "q1": 264870,
+  "q3": 273690,
+  "trimmed_days": 64,
+  "excluded_days": 0,
+  "vs_median_pct": -12,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 274540,
+   "high": 274540,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-19",
+   "low": 274540,
+   "high": 274540,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 274540,
+   "high": 274540,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-21",
+   "low": 274540,
+   "high": 274540,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-22",
+   "low": 274540,
+   "high": 274540,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-23",
+   "low": 268760,
+   "high": 268760,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-24",
+   "low": 268760,
+   "high": 268760,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 268760,
+   "high": 268760,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-29",
+   "low": 268760,
+   "high": 268760,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-30",
+   "low": 268760,
+   "high": 268760,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-01",
+   "low": 268760,
+   "high": 274530,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 274530,
+   "high": 274530,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-03",
+   "low": 274530,
+   "high": 274530,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-04",
+   "low": 274530,
+   "high": 274530,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-05",
+   "low": 274530,
+   "high": 274530,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 274530,
+   "high": 274530,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 274530,
+   "high": 274530,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 274530,
+   "high": 274530,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 273690,
+   "high": 273700,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 273690,
+   "high": 273690,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 273690,
+   "high": 273690,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 273690,
+   "high": 273690,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-13",
+   "low": 273690,
+   "high": 273690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 273690,
+   "high": 273690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 264870,
+   "high": 273650,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-16",
+   "low": 264870,
+   "high": 264870,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 264870,
+   "high": 264870,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 264870,
+   "high": 264870,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-19",
+   "low": 264870,
+   "high": 264870,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 264870,
+   "high": 264870,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 264870,
+   "high": 264870,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 264870,
+   "high": 264870,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-24",
+   "low": 264870,
+   "high": 264870,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 264870,
+   "high": 267350,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 267350,
+   "high": 267350,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 269990,
+   "high": 269990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-28",
+   "low": 269990,
+   "high": 269990,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 269980,
+   "high": 269990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 269980,
+   "high": 269980,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 269790,
+   "high": 269800,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 269790,
+   "high": 272300,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 272300,
+   "high": 272300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 264880,
+   "high": 264880,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 272300,
+   "high": 272300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 272300,
+   "high": 272300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 268800,
+   "high": 268800,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 267300,
+   "high": 267300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 267300,
+   "high": 267300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 267100,
+   "high": 267100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 267000,
+   "high": 267100,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-12",
+   "low": 267000,
+   "high": 267000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 267000,
+   "high": 267000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 267000,
+   "high": 267000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 267000,
+   "high": 267000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-18",
+   "low": 267000,
+   "high": 267000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 265500,
+   "high": 265500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 236610,
+   "high": 236610,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 236610,
+   "high": 236610,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 236610,
+   "high": 236610,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 236610,
+   "high": 236610,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 236610,
+   "high": 236610,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 236610,
+   "high": 236610,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 236610,
+   "high": 236610,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 236610,
+   "high": 236610,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:14.446Z"
+}

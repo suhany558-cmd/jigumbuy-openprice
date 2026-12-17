@@ -1,0 +1,43 @@
+{
+ "product_id": "auto_ai-glasses_124569231",
+ "name": "메타 레이밴 웨이페어러 3세대 RW4011 (매트 블랙/투명 렌즈) (정품)",
+ "slug": "meta-ray-ban-wayfarer-gen-3-rw4011-matte-black-clear-lens-124569231",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/p/meta-ray-ban-wayfarer-gen-3-rw4011-matte-black-clear-lens-124569231",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 2,
+ "summary": {
+  "observed_days": 2,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-11",
+  "last_low": 703000,
+  "period_low": 703000,
+  "period_high": 740000,
+  "median": 721500,
+  "q1": 712250,
+  "q3": 730750,
+  "trimmed_days": 2,
+  "excluded_days": 0,
+  "vs_median_pct": -2.6,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 740000,
+   "high": 740000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 703000,
+   "high": 703000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:36.514Z"
+}

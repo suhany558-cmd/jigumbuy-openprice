@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_98231510",
+ "name": "DJI 오즈모 나노 64GB (러닝 콤보)",
+ "slug": "dji-osmo-nano-64gb-98231510",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/dji-osmo-nano-64gb-98231510",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 420300,
+  "period_low": 420300,
+  "period_high": 420300,
+  "median": 420300,
+  "q1": 420300,
+  "q3": 420300,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 420300,
+   "high": 420300,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:32.372Z"
+}

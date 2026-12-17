@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_12758381",
+ "name": "Actto 차량용 공기 청정기 ACL-08",
+ "slug": "actto-차량용-공기-청정기-acl-08",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=Actto%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20ACL-08",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 33200,
+  "period_low": 33200,
+  "period_high": 36900,
+  "median": 33950,
+  "q1": 33575,
+  "q3": 35425,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -2.2,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 36900,
+   "high": 36900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 33950,
+   "high": 33950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 33200,
+   "high": 33200,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:15.378Z"
+}

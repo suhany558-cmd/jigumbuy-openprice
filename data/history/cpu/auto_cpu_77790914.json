@@ -1,0 +1,235 @@
+{
+ "product_id": "auto_cpu_77790914",
+ "name": "AMD 라이젠9-6세대 9950X3D (그래니트 릿지)",
+ "slug": "ryzen-9-9950x3d",
+ "category": "cpu",
+ "url": "https://jigumbuy.com/p/ryzen-9-9950x3d",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 34,
+ "summary": {
+  "observed_days": 34,
+  "first_day": "2026-09-20",
+  "last_day": "2026-12-14",
+  "last_low": 841000,
+  "period_low": 841000,
+  "period_high": 939000,
+  "median": 928995,
+  "q1": 919911,
+  "q3": 937685,
+  "trimmed_days": 34,
+  "excluded_days": 0,
+  "vs_median_pct": -9.5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-20",
+   "low": 935720,
+   "high": 935720,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 935720,
+   "high": 935720,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-23",
+   "low": 938990,
+   "high": 939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 938990,
+   "high": 938990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 938990,
+   "high": 938990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 938990,
+   "high": 938990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 938980,
+   "high": 938980,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 938890,
+   "high": 938890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 937690,
+   "high": 937690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 937690,
+   "high": 937690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 937690,
+   "high": 937690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 937670,
+   "high": 937670,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 937670,
+   "high": 937670,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 937490,
+   "high": 937490,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-24",
+   "low": 929000,
+   "high": 937390,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-25",
+   "low": 928990,
+   "high": 928990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-26",
+   "low": 928990,
+   "high": 928990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-27",
+   "low": 928990,
+   "high": 928990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-28",
+   "low": 928990,
+   "high": 937380,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-30",
+   "low": 929000,
+   "high": 929000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 919881,
+   "high": 919881,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-01",
+   "low": 919881,
+   "high": 919881,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 929000,
+   "high": 929000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 920000,
+   "high": 920000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 920000,
+   "high": 920000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 920000,
+   "high": 920000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-30",
+   "low": 895550,
+   "high": 895550,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-03",
+   "low": 925700,
+   "high": 925700,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 841000,
+   "high": 841000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 841000,
+   "high": 841000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 841000,
+   "high": 841000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 841000,
+   "high": 841000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 844000,
+   "high": 844000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 841000,
+   "high": 841000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:12.214Z"
+}

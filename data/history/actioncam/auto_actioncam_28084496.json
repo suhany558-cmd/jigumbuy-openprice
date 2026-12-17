@@ -1,0 +1,43 @@
+{
+ "product_id": "auto_actioncam_28084496",
+ "name": "고프로 히어로12 블랙 (정품)",
+ "slug": "gopro-hero-12-black-28084496",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/gopro-hero-12-black-28084496",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 2,
+ "summary": {
+  "observed_days": 2,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-05",
+  "last_low": 1382730,
+  "period_low": 1372680,
+  "period_high": 1382730,
+  "median": 1377705,
+  "q1": 1375193,
+  "q3": 1380218,
+  "trimmed_days": 2,
+  "excluded_days": 0,
+  "vs_median_pct": 0.4,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 1372680,
+   "high": 1372680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 1382730,
+   "high": 1382730,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:31.336Z"
+}

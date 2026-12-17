@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_76157402",
+ "name": "LG 전자 퓨리케어 에어로시리즈 전용 PFSAYC01 퓨리청정 V 필터",
+ "slug": "lg-전자-퓨리케어-에어로시리즈-전용-pfsayc01-퓨리청정-v-필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20%EC%97%90%EC%96%B4%EB%A1%9C%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%A0%84%EC%9A%A9%20PFSAYC01%20%ED%93%A8%EB%A6%AC%EC%B2%AD%EC%A0%95%20V%20%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 52000,
+  "period_low": 52000,
+  "period_high": 52000,
+  "median": 52000,
+  "q1": 52000,
+  "q3": 52000,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 52000,
+   "high": 52000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 52000,
+   "high": 52000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 52000,
+   "high": 52000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:01.328Z"
+}

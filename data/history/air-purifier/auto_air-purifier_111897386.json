@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_111897386",
+ "name": "다이슨 다이슨 퓨어쿨 TP-04 호환 필터",
+ "slug": "다이슨-다이슨-퓨어쿨-tp-04-호환-필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%93%A8%EC%96%B4%EC%BF%A8%20TP-04%20%ED%98%B8%ED%99%98%20%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 25580,
+  "period_low": 25580,
+  "period_high": 25580,
+  "median": 25580,
+  "q1": 25580,
+  "q3": 25580,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 25580,
+   "high": 25580,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 25580,
+   "high": 25580,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 25580,
+   "high": 25580,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:20.289Z"
+}

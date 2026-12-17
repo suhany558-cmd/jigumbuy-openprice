@@ -1,0 +1,79 @@
+{
+ "product_id": "air-conditioner_106046996",
+ "name": "캐리어 OARP-0091GAWSD",
+ "slug": "carrier-oarp-0091gawsd-106046996",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/p/carrier-oarp-0091gawsd-106046996",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-12-04",
+  "last_day": "2026-12-14",
+  "last_low": 728650,
+  "period_low": 728650,
+  "period_high": 773520,
+  "median": 728650,
+  "q1": 728650,
+  "q3": 766990,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-04",
+   "low": 773520,
+   "high": 773520,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 766990,
+   "high": 766990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 766990,
+   "high": 766990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 728650,
+   "high": 728650,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 728650,
+   "high": 728650,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 728650,
+   "high": 728650,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 728650,
+   "high": 728650,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 728650,
+   "high": 728650,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:53.112Z"
+}

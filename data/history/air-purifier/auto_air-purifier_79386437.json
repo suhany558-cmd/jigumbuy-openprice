@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_79386437",
+ "name": "위닉스 타워 프라임 플러스 ATTG115-MGK",
+ "slug": "위닉스-타워-프라임-플러스-attg115-mgk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%ED%94%84%EB%9D%BC%EC%9E%84%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20ATTG115-MGK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 290220,
+  "period_low": 290220,
+  "period_high": 320220,
+  "median": 297800,
+  "q1": 290220,
+  "q3": 301750,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": -2.5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 309130,
+   "high": 309130,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 301750,
+   "high": 301750,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 297800,
+   "high": 297800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 320220,
+   "high": 320220,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 297800,
+   "high": 297800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 290220,
+   "high": 290220,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 290220,
+   "high": 290220,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 290220,
+   "high": 290220,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 290220,
+   "high": 290220,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:03.407Z"
+}

@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_30072236",
+ "name": "위닉스 타워 프라임 플러스 전용 S(KR)일체형필터",
+ "slug": "위닉스-타워-프라임-플러스-전용-s-kr-일체형필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%ED%94%84%EB%9D%BC%EC%9E%84%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%A0%84%EC%9A%A9%20S(KR)%EC%9D%BC%EC%B2%B4%ED%98%95%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-13",
+  "last_low": 107510,
+  "period_low": 96770,
+  "period_high": 107510,
+  "median": 96770,
+  "q1": 96770,
+  "q3": 102140,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 11.1,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 96770,
+   "high": 96770,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 96770,
+   "high": 96770,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 107510,
+   "high": 107510,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:07.425Z"
+}

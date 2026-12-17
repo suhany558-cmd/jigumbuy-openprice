@@ -1,0 +1,79 @@
+{
+ "product_id": "air-conditioner_82473602",
+ "name": "삼성전자 AI Q9000 AF60F17D11GRS (기본설치비 별도)",
+ "slug": "samsung-ai-q9000-af60f17d11grs-82473602",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/p/samsung-ai-q9000-af60f17d11grs-82473602",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-12-04",
+  "last_day": "2026-12-14",
+  "last_low": 1250200,
+  "period_low": 1250200,
+  "period_high": 1405000,
+  "median": 1250200,
+  "q1": 1250200,
+  "q3": 1250200,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-04",
+   "low": 1405000,
+   "high": 1405000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1250200,
+   "high": 1250200,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:44:03.485Z"
+}

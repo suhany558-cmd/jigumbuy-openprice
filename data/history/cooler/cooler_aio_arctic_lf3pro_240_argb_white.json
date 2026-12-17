@@ -1,0 +1,271 @@
+{
+ "product_id": "cooler_aio_arctic_lf3pro_240_argb_white",
+ "name": "ARCTIC Liquid Freezer III PRO 240 A-RGB 서린 (화이트)",
+ "slug": "cooler-aio-arctic-lf3pro-240-argb-white",
+ "category": "cooler",
+ "url": "https://jigumbuy.com/p/cooler-aio-arctic-lf3pro-240-argb-white",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 40,
+ "summary": {
+  "observed_days": 40,
+  "first_day": "2026-10-07",
+  "last_day": "2026-12-14",
+  "last_low": 153000,
+  "period_low": 153000,
+  "period_high": 164500,
+  "median": 158600,
+  "q1": 158600,
+  "q3": 161600,
+  "trimmed_days": 40,
+  "excluded_days": 0,
+  "vs_median_pct": -3.5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-07",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 158600,
+   "high": 158600,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-09",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 158600,
+   "high": 158600,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 158600,
+   "high": 158600,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 158600,
+   "high": 158600,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 158600,
+   "high": 158600,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-30",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 158600,
+   "high": 158600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-01",
+   "low": 158600,
+   "high": 161600,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 161600,
+   "high": 161600,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 157000,
+   "high": 161600,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 161600,
+   "high": 161600,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 161600,
+   "high": 161600,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 164500,
+   "high": 164500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 161600,
+   "high": 161600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 164500,
+   "high": 164500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 164500,
+   "high": 164500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 161990,
+   "high": 161990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 153000,
+   "high": 153000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 153500,
+   "high": 153500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 153000,
+   "high": 153000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 153000,
+   "high": 153000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 153500,
+   "high": 153500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 153000,
+   "high": 153000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 153000,
+   "high": 153000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:30.090Z"
+}

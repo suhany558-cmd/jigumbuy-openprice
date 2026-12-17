@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_124569278",
+ "name": "메타 레이밴 웨이페어러 3세대 RW4011 (샤이니 블랙/그레이 변색 렌즈) (정품)",
+ "slug": "meta-ray-ban-wayfarer-gen-3-rw4011-shiny-black-gray-photochromic-lens-124569278",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/p/meta-ray-ban-wayfarer-gen-3-rw4011-shiny-black-gray-photochromic-lens-124569278",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-11-17",
+  "last_day": "2026-11-17",
+  "last_low": 845000,
+  "period_low": 845000,
+  "period_high": 845000,
+  "median": 845000,
+  "q1": 845000,
+  "q3": 845000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 845000,
+   "high": 845000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:00.140Z"
+}

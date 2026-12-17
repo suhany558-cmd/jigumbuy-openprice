@@ -1,0 +1,79 @@
+{
+ "product_id": "auto_air-purifier_120125297",
+ "name": "위닉스 위닉스 제로2.0 CAF-G0S6 호환 필터",
+ "slug": "위닉스-위닉스-제로2-0-caf-g0s6-호환-필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EC%9C%84%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EB%A1%9C2.0%20CAF-G0S6%20%ED%98%B8%ED%99%98%20%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-11-10",
+  "last_day": "2026-12-13",
+  "last_low": 13120,
+  "period_low": 12350,
+  "period_high": 17300,
+  "median": 13120,
+  "q1": 12928,
+  "q3": 16250,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-10",
+   "low": 17300,
+   "high": 17300,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 17300,
+   "high": 17300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 15900,
+   "high": 15900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 12350,
+   "high": 12350,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 12350,
+   "high": 12350,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 13120,
+   "high": 13120,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 13120,
+   "high": 13120,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 13120,
+   "high": 13120,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:22.383Z"
+}

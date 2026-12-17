@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_20714066",
+ "name": "인스타360 GO3 64GB (표준 번들)",
+ "slug": "insta360-go3-64gb-20714066",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/insta360-go3-64gb-20714066",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 545000,
+  "period_low": 545000,
+  "period_high": 545000,
+  "median": 545000,
+  "q1": 545000,
+  "q3": 545000,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 545000,
+   "high": 545000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:30.284Z"
+}

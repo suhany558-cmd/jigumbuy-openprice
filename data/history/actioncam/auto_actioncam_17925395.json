@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_17925395",
+ "name": "고프로 히어로11 블랙 (해외구매)",
+ "slug": "gopro-hero-11-black-17925395",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/gopro-hero-11-black-17925395",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 519300,
+  "period_low": 519300,
+  "period_high": 519300,
+  "median": 519300,
+  "q1": 519300,
+  "q3": 519300,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 519300,
+   "high": 519300,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:26.572Z"
+}

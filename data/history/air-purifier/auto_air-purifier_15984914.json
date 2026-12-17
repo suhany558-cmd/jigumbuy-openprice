@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_15984914",
+ "name": "다이슨 휴미디파이 쿨 포름알데히드 PH04",
+ "slug": "다이슨-휴미디파이-쿨-포름알데히드-ph04",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%9C%B4%EB%AF%B8%EB%94%94%ED%8C%8C%EC%9D%B4%20%EC%BF%A8%20%ED%8F%AC%EB%A6%84%EC%95%8C%EB%8D%B0%ED%9E%88%EB%93%9C%20PH04",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 1133250,
+  "period_low": 1133250,
+  "period_high": 1804320,
+  "median": 1133250,
+  "q1": 1133250,
+  "q3": 1651028,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 1804320,
+   "high": 1804320,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 1803980,
+   "high": 1803980,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 1803740,
+   "high": 1803740,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 1192890,
+   "high": 1192890,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1133250,
+   "high": 1133250,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:04.315Z"
+}

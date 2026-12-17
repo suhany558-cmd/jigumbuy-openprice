@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_13983512",
+ "name": "다이슨 퓨어쿨 콤비네이션 필터",
+ "slug": "다이슨-퓨어쿨-콤비네이션-필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%93%A8%EC%96%B4%EC%BF%A8%20%EC%BD%A4%EB%B9%84%EB%84%A4%EC%9D%B4%EC%85%98%20%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 168080,
+  "period_low": 168080,
+  "period_high": 168080,
+  "median": 168080,
+  "q1": 168080,
+  "q3": 168080,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 168080,
+   "high": 168080,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 168080,
+   "high": 168080,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 168080,
+   "high": 168080,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:24.046Z"
+}

@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_99740384",
+ "name": "인스타360 X4 Air (표준 번들)",
+ "slug": "insta360-x4-air-99740384",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/insta360-x4-air-99740384",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 459000,
+  "period_low": 399000,
+  "period_high": 499000,
+  "median": 459000,
+  "q1": 459000,
+  "q3": 459000,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 399000,
+   "high": 459000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-05",
+   "low": 499000,
+   "high": 499000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 459000,
+   "high": 459000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 459000,
+   "high": 459000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 459000,
+   "high": 459000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 459000,
+   "high": 459000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 459000,
+   "high": 459000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:02.860Z"
+}

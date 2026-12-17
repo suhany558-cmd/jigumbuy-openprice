@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_19864475",
+ "name": "위닉스 타워 엣지 AT8E430-MSK",
+ "slug": "위닉스-타워-엣지-at8e430-msk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%EC%97%A3%EC%A7%80%20AT8E430-MSK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 186110,
+  "period_low": 175820,
+  "period_high": 208630,
+  "median": 186110,
+  "q1": 184665,
+  "q3": 205740,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 205900,
+   "high": 205900,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 205900,
+   "high": 205900,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 205260,
+   "high": 205260,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 175820,
+   "high": 175820,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 208630,
+   "high": 208630,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 184740,
+   "high": 184740,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 184640,
+   "high": 184640,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 184470,
+   "high": 184470,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 186110,
+   "high": 186110,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 186110,
+   "high": 186110,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:25.794Z"
+}

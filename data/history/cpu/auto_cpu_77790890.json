@@ -1,0 +1,235 @@
+{
+ "product_id": "auto_cpu_77790890",
+ "name": "AMD 라이젠9-6세대 9900X3D (그래니트 릿지) (멀티팩 정품)",
+ "slug": "ryzen-9-9900x3d",
+ "category": "cpu",
+ "url": "https://jigumbuy.com/p/ryzen-9-9900x3d",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 34,
+ "summary": {
+  "observed_days": 34,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-14",
+  "last_low": 769500,
+  "period_low": 769500,
+  "period_high": 853200,
+  "median": 815335,
+  "q1": 805560,
+  "q3": 829990,
+  "trimmed_days": 34,
+  "excluded_days": 0,
+  "vs_median_pct": -5.6,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-03",
+   "low": 809370,
+   "high": 809370,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 809370,
+   "high": 809370,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 809370,
+   "high": 809370,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 809370,
+   "high": 809370,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 809360,
+   "high": 809360,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 809340,
+   "high": 809340,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 809340,
+   "high": 809340,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 821300,
+   "high": 821300,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 809340,
+   "high": 809340,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-24",
+   "low": 829990,
+   "high": 829990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-25",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-26",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-27",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-28",
+   "low": 829990,
+   "high": 829990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-29",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 829990,
+   "high": 829990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-01",
+   "low": 853200,
+   "high": 853200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 853200,
+   "high": 853200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 853200,
+   "high": 853200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 853200,
+   "high": 853200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 853200,
+   "high": 853200,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 829800,
+   "high": 829800,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 804300,
+   "high": 804300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 772500,
+   "high": 772500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 772500,
+   "high": 772500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 769500,
+   "high": 769500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 772500,
+   "high": 772500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 769500,
+   "high": 769500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 772500,
+   "high": 772500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 769500,
+   "high": 769500,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 769500,
+   "high": 769500,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:11.052Z"
+}

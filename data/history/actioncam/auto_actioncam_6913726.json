@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_6913726",
+ "name": "니콘 키미션 80 (중고품)",
+ "slug": "nikon-80-6913726",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/nikon-80-6913726",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 417990,
+  "period_low": 417990,
+  "period_high": 417990,
+  "median": 417990,
+  "q1": 417990,
+  "q3": 417990,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 417990,
+   "high": 417990,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:58.047Z"
+}

@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_actioncam_28191797",
+ "name": "팅크웨어 아이나비 내셔널지오그래픽 AC10 (정품)",
+ "slug": "thinkware-inavi-national-geographic-ac10-28191797",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/p/thinkware-inavi-national-geographic-ac10-28191797",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 285000,
+  "period_low": 285000,
+  "period_high": 292950,
+  "median": 285000,
+  "q1": 285000,
+  "q3": 292950,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 292950,
+   "high": 292950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 292950,
+   "high": 292950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 292950,
+   "high": 292950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 285000,
+   "high": 285000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 285000,
+   "high": 285000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 285000,
+   "high": 285000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 285000,
+   "high": 285000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:27.619Z"
+}

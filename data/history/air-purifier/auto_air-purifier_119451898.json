@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_119451898",
+ "name": "다이슨 다이슨 크립토믹 호환 필터",
+ "slug": "다이슨-다이슨-크립토믹-호환-필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%81%AC%EB%A6%BD%ED%86%A0%EB%AF%B9%20%ED%98%B8%ED%99%98%20%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 36390,
+  "period_low": 33480,
+  "period_high": 36620,
+  "median": 36390,
+  "q1": 34935,
+  "q3": 36505,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 33480,
+   "high": 33480,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 36620,
+   "high": 36620,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 36390,
+   "high": 36390,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:38.577Z"
+}

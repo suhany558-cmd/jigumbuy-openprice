@@ -1,0 +1,457 @@
+{
+ "product_id": "mb_b860m_tuf_wifi",
+ "name": "ASUS TUF Gaming B860M-PLUS WIFI STCOM",
+ "slug": "asus-tuf-gaming-b860m-plus-wifi-stcom",
+ "category": "motherboard",
+ "url": "https://jigumbuy.com/p/asus-tuf-gaming-b860m-plus-wifi-stcom",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 71,
+ "summary": {
+  "observed_days": 71,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 263000,
+  "period_low": 261985,
+  "period_high": 286130,
+  "median": 270600,
+  "q1": 269965,
+  "q3": 275250,
+  "trimmed_days": 71,
+  "excluded_days": 0,
+  "vs_median_pct": -2.8,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 269990,
+   "high": 270000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-19",
+   "low": 269490,
+   "high": 269990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-20",
+   "low": 269990,
+   "high": 269990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-21",
+   "low": 270000,
+   "high": 270000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-22",
+   "low": 270000,
+   "high": 270000,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-23",
+   "low": 267710,
+   "high": 270000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-24",
+   "low": 269960,
+   "high": 269990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 269960,
+   "high": 269960,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-26",
+   "low": 269960,
+   "high": 269960,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-27",
+   "low": 269960,
+   "high": 269970,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 269970,
+   "high": 277000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-29",
+   "low": 276990,
+   "high": 276990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-30",
+   "low": 276990,
+   "high": 276990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-01",
+   "low": 276990,
+   "high": 277000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-02",
+   "low": 274000,
+   "high": 277000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 273990,
+   "high": 273990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 273970,
+   "high": 273990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 273970,
+   "high": 273970,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 273980,
+   "high": 273980,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 274000,
+   "high": 274000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-08",
+   "low": 273990,
+   "high": 273990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 273960,
+   "high": 273980,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 273960,
+   "high": 273960,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 273960,
+   "high": 273960,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 273950,
+   "high": 273950,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-13",
+   "low": 274000,
+   "high": 274000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 274000,
+   "high": 274000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-15",
+   "low": 274000,
+   "high": 274000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-16",
+   "low": 270630,
+   "high": 274000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-17",
+   "low": 270600,
+   "high": 270630,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 270580,
+   "high": 270580,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 270570,
+   "high": 270570,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 270570,
+   "high": 270570,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 270570,
+   "high": 270570,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-22",
+   "low": 270570,
+   "high": 270570,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-23",
+   "low": 270570,
+   "high": 270570,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 270560,
+   "high": 270560,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 270540,
+   "high": 270560,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 270550,
+   "high": 270550,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 270550,
+   "high": 270550,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 270550,
+   "high": 270550,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 270550,
+   "high": 273990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 273990,
+   "high": 273990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 261985,
+   "high": 273980,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 261985,
+   "high": 276500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 276500,
+   "high": 276500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 273990,
+   "high": 273990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 276500,
+   "high": 276500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-05",
+   "low": 276500,
+   "high": 276500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 276500,
+   "high": 276500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 276500,
+   "high": 276500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 276500,
+   "high": 276500,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 286130,
+   "high": 286130,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 277000,
+   "high": 277000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 279500,
+   "high": 279500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 262670,
+   "high": 262670,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 263000,
+   "high": 263000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 263000,
+   "high": 263000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 263000,
+   "high": 263000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 263000,
+   "high": 263000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:26.955Z"
+}

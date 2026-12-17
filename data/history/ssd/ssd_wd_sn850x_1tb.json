@@ -1,0 +1,361 @@
+{
+ "product_id": "ssd_wd_sn850x_1tb",
+ "name": "Western Digital WD BLACK SN850X 1TB",
+ "slug": "western-digital-wd-black-sn850x-1tb",
+ "category": "ssd",
+ "url": "https://jigumbuy.com/p/western-digital-wd-black-sn850x-1tb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 55,
+ "summary": {
+  "observed_days": 55,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 348020,
+  "period_low": 348020,
+  "period_high": 395000,
+  "median": 384380,
+  "q1": 380450,
+  "q3": 384990,
+  "trimmed_days": 55,
+  "excluded_days": 0,
+  "vs_median_pct": -9.5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 377990,
+   "high": 377990,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-19",
+   "low": 377990,
+   "high": 377990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 377990,
+   "high": 377990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-21",
+   "low": 377990,
+   "high": 377990,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-22",
+   "low": 377990,
+   "high": 384990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-23",
+   "low": 384980,
+   "high": 384980,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-24",
+   "low": 384890,
+   "high": 384960,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 384840,
+   "high": 384840,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-26",
+   "low": 384810,
+   "high": 384840,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-27",
+   "low": 384710,
+   "high": 384720,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 384680,
+   "high": 384680,
+   "observations": 1
+  },
+  {
+   "day": "2026-09-29",
+   "low": 384560,
+   "high": 384610,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-30",
+   "low": 384510,
+   "high": 384510,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-01",
+   "low": 384480,
+   "high": 384480,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 384410,
+   "high": 384480,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 384380,
+   "high": 384380,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 384380,
+   "high": 384990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-05",
+   "low": 384990,
+   "high": 384990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 384990,
+   "high": 384990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-07",
+   "low": 384990,
+   "high": 384990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 384990,
+   "high": 384990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 392990,
+   "high": 392990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 392990,
+   "high": 392990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 392990,
+   "high": 392990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-13",
+   "low": 393000,
+   "high": 393000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 392990,
+   "high": 393920,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-15",
+   "low": 393850,
+   "high": 393900,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-16",
+   "low": 393810,
+   "high": 393810,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 393760,
+   "high": 393760,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 393690,
+   "high": 393720,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 393640,
+   "high": 393890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-20",
+   "low": 393860,
+   "high": 393860,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 393830,
+   "high": 393830,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 354000,
+   "high": 382580,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 382580,
+   "high": 395000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 395000,
+   "high": 395000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 378450,
+   "high": 384150,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 384150,
+   "high": 384150,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 383500,
+   "high": 383500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 383000,
+   "high": 383000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 383000,
+   "high": 383000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 383000,
+   "high": 383000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 379500,
+   "high": 379500,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 382000,
+   "high": 382000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-12",
+   "low": 381450,
+   "high": 381450,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 381500,
+   "high": 381500,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-15",
+   "low": 381400,
+   "high": 381400,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 381400,
+   "high": 381400,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 381400,
+   "high": 381400,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 372000,
+   "high": 372000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 348190,
+   "high": 348280,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 348160,
+   "high": 348160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 348040,
+   "high": 348160,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 348030,
+   "high": 348030,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 348020,
+   "high": 348020,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:16.517Z"
+}

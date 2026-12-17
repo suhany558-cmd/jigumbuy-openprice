@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_29930438",
+ "name": "다이슨 쿨 Gen1 TP10",
+ "slug": "다이슨-쿨-gen1-tp10",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EC%BF%A8%20Gen1%20TP10",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-14",
+  "last_low": 512160,
+  "period_low": 512160,
+  "period_high": 610000,
+  "median": 526710,
+  "q1": 512160,
+  "q3": 556850,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": -2.8,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 582000,
+   "high": 582000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 556850,
+   "high": 556850,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 556850,
+   "high": 556850,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 541260,
+   "high": 541260,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 610000,
+   "high": 610000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 512160,
+   "high": 512160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 512160,
+   "high": 512160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 512160,
+   "high": 512160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 512160,
+   "high": 512160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 512160,
+   "high": 512160,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:57.119Z"
+}

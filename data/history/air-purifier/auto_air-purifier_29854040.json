@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_29854040",
+ "name": "위닉스 타워 엣지 컴팩트 AT5M200-MWK",
+ "slug": "위닉스-타워-엣지-컴팩트-at5m200-mwk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%EC%97%A3%EC%A7%80%20%EC%BB%B4%ED%8C%A9%ED%8A%B8%20AT5M200-MWK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 113330,
+  "period_low": 113330,
+  "period_high": 129200,
+  "median": 115850,
+  "q1": 113330,
+  "q3": 127100,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": -2.2,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 128000,
+   "high": 128000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 127100,
+   "high": 127100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 115850,
+   "high": 115850,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 129200,
+   "high": 129200,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 117010,
+   "high": 117010,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 113330,
+   "high": 113330,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 113330,
+   "high": 113330,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 113330,
+   "high": 113330,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 113330,
+   "high": 113330,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:29.002Z"
+}

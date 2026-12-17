@@ -1,0 +1,139 @@
+{
+ "product_id": "gpu_5060ti_16",
+ "name": "PALIT RTX 5060 Ti INFINITY 3 16GB",
+ "slug": "palit-rtx-5060-ti-infinity-3-16gb",
+ "category": "gpu",
+ "url": "https://jigumbuy.com/p/palit-rtx-5060-ti-infinity-3-16gb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 18,
+ "summary": {
+  "observed_days": 18,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 1689990,
+  "period_low": 1344430,
+  "period_high": 2375880,
+  "median": 2328720,
+  "q1": 1689990,
+  "q3": 2328720,
+  "trimmed_days": 17,
+  "excluded_days": 1,
+  "vs_median_pct": -27.4,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 1344430,
+   "high": 1414990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-19",
+   "low": 1414990,
+   "high": 1414990,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 1414990,
+   "high": 1414990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 1414990,
+   "high": 1414990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 2375880,
+   "high": 2375880,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 2375880,
+   "high": 2375880,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-16",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 2328720,
+   "high": 2328720,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1689990,
+   "high": 1689990,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1689990,
+   "high": 1689990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1689990,
+   "high": 1689990,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1689990,
+   "high": 1689990,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1689990,
+   "high": 1689990,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:33.142Z"
+}

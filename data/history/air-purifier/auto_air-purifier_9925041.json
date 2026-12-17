@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_9925041",
+ "name": "위닉스 타워 프라임 APRM833-JWK",
+ "slug": "위닉스-타워-프라임-aprm833-jwk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%ED%94%84%EB%9D%BC%EC%9E%84%20APRM833-JWK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 267610,
+  "period_low": 267610,
+  "period_high": 334950,
+  "median": 276700,
+  "q1": 267740,
+  "q3": 324330,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": -3.3,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 334950,
+   "high": 334950,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-14",
+   "low": 329000,
+   "high": 329000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-30",
+   "low": 283790,
+   "high": 283790,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 324330,
+   "high": 324330,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 276700,
+   "high": 276700,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 267860,
+   "high": 267860,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 267740,
+   "high": 267740,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 267620,
+   "high": 267620,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 267610,
+   "high": 267610,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:48.781Z"
+}

@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_15991760",
+ "name": "다이슨 쿨 공기 청정기 TP07",
+ "slug": "다이슨-쿨-공기-청정기-tp07",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EC%BF%A8%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20TP07",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-14",
+  "last_low": 530000,
+  "period_low": 530000,
+  "period_high": 764650,
+  "median": 530000,
+  "q1": 530000,
+  "q3": 764650,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 764650,
+   "high": 764650,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 764650,
+   "high": 764650,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 764650,
+   "high": 764650,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 669890,
+   "high": 669890,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 530000,
+   "high": 530000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 530000,
+   "high": 530000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 530000,
+   "high": 530000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 530000,
+   "high": 530000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 530000,
+   "high": 530000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:54.920Z"
+}

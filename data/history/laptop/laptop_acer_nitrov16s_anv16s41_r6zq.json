@@ -1,0 +1,265 @@
+{
+ "product_id": "laptop_acer_nitrov16s_anv16s41_r6zq",
+ "name": "Acer 니트로V16S AI ANV16S-41-R6ZQ · RTX5060",
+ "slug": "acer-nitro-v16s-anv16s-41-r6zq-rtx5060",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/acer-nitro-v16s-anv16s-41-r6zq-rtx5060",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 39,
+ "summary": {
+  "observed_days": 39,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-14",
+  "last_low": 1939000,
+  "period_low": 1939000,
+  "period_high": 2199000,
+  "median": 1939000,
+  "q1": 1939000,
+  "q3": 1939000,
+  "trimmed_days": 39,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-03",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-05",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-24",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 1939000,
+   "high": 2199000,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2199000,
+   "high": 2199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1939000,
+   "high": 1939000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:57.257Z"
+}

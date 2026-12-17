@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_9911232",
+ "name": "아이존아이앤디 LED 미니 공기 청정기 EZ-NEW CIRCLE",
+ "slug": "아이존아이앤디-led-미니-공기-청정기-ez-new-circle",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%A1%B4%EC%95%84%EC%9D%B4%EC%95%A4%EB%94%94%20LED%20%EB%AF%B8%EB%8B%88%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20EZ-NEW%20CIRCLE",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 16500,
+  "period_low": 16500,
+  "period_high": 16740,
+  "median": 16620,
+  "q1": 16560,
+  "q3": 16680,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -0.7,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 16740,
+   "high": 16740,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 16620,
+   "high": 16620,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 16500,
+   "high": 16500,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:44.337Z"
+}

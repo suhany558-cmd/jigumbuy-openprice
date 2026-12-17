@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_16198451",
+ "name": "포유컴퍼니 필터포유 다이슨 DP 전용 더스트 세이버 플러스",
+ "slug": "포유컴퍼니-필터포유-다이슨-dp-전용-더스트-세이버-플러스",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%ED%8F%AC%EC%9C%A0%EC%BB%B4%ED%8D%BC%EB%8B%88%20%ED%95%84%ED%84%B0%ED%8F%AC%EC%9C%A0%20%EB%8B%A4%EC%9D%B4%EC%8A%A8%20DP%20%EC%A0%84%EC%9A%A9%20%EB%8D%94%EC%8A%A4%ED%8A%B8%20%EC%84%B8%EC%9D%B4%EB%B2%84%20%ED%94%8C%EB%9F%AC%EC%8A%A4",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 11900,
+  "period_low": 11900,
+  "period_high": 11900,
+  "median": 11900,
+  "q1": 11900,
+  "q3": 11900,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 11900,
+   "high": 11900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 11900,
+   "high": 11900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 11900,
+   "high": 11900,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:40.193Z"
+}

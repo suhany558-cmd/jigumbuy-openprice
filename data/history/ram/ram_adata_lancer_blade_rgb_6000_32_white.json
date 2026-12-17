@@ -1,0 +1,193 @@
+{
+ "product_id": "ram_adata_lancer_blade_rgb_6000_32_white",
+ "name": "ADATA DDR5-6000 CL30 LANCER BLADE RGB 화이트 32GB(2x16)",
+ "slug": "adata-lancer-blade-rgb-ddr5-6000-cl30-32gb-white",
+ "category": "ram",
+ "url": "https://jigumbuy.com/p/adata-lancer-blade-rgb-ddr5-6000-cl30-32gb-white",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 27,
+ "summary": {
+  "observed_days": 27,
+  "first_day": "2026-10-09",
+  "last_day": "2026-11-30",
+  "last_low": 816430,
+  "period_low": 765000,
+  "period_high": 816430,
+  "median": 765000,
+  "q1": 765000,
+  "q3": 765000,
+  "trimmed_days": 27,
+  "excluded_days": 0,
+  "vs_median_pct": 6.7,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-09",
+   "low": 765000,
+   "high": 765000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-10",
+   "low": 765000,
+   "high": 765000,
+   "observations": 8
+  },
+  {
+   "day": "2026-10-11",
+   "low": 765000,
+   "high": 765000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-12",
+   "low": 765000,
+   "high": 765000,
+   "observations": 7
+  },
+  {
+   "day": "2026-10-13",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-14",
+   "low": 765000,
+   "high": 765000,
+   "observations": 8
+  },
+  {
+   "day": "2026-10-15",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-16",
+   "low": 765000,
+   "high": 765000,
+   "observations": 11
+  },
+  {
+   "day": "2026-10-17",
+   "low": 765000,
+   "high": 765000,
+   "observations": 8
+  },
+  {
+   "day": "2026-10-18",
+   "low": 765000,
+   "high": 765000,
+   "observations": 7
+  },
+  {
+   "day": "2026-10-19",
+   "low": 765000,
+   "high": 765000,
+   "observations": 7
+  },
+  {
+   "day": "2026-10-20",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-21",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-22",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-23",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-24",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-25",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-26",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-27",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-28",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-29",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-30",
+   "low": 765000,
+   "high": 765000,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-31",
+   "low": 765000,
+   "high": 765000,
+   "observations": 5
+  },
+  {
+   "day": "2026-11-01",
+   "low": 765000,
+   "high": 765000,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-02",
+   "low": 765000,
+   "high": 765000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 765000,
+   "high": 765000,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-30",
+   "low": 816430,
+   "high": 816430,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:52.824Z"
+}

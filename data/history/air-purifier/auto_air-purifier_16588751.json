@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_16588751",
+ "name": "다이슨 퓨어 핫앤쿨 포름알데히드 HP-09",
+ "slug": "다이슨-퓨어-핫앤쿨-포름알데히드-hp-09",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%93%A8%EC%96%B4%20%ED%95%AB%EC%95%A4%EC%BF%A8%20%ED%8F%AC%EB%A6%84%EC%95%8C%EB%8D%B0%ED%9E%88%EB%93%9C%20HP-09",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 758950,
+  "period_low": 758950,
+  "period_high": 1018430,
+  "median": 798785,
+  "q1": 758950,
+  "q3": 806570,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": -5,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 1000827,
+   "high": 1000827,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 806570,
+   "high": 806570,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 806570,
+   "high": 806570,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 791000,
+   "high": 791000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 1018430,
+   "high": 1018430,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 806570,
+   "high": 806570,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 758950,
+   "high": 758950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 758950,
+   "high": 758950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 758950,
+   "high": 758950,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 758950,
+   "high": 758950,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:20.593Z"
+}

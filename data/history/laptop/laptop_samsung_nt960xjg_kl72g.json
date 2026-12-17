@@ -1,0 +1,307 @@
+{
+ "product_id": "laptop_samsung_nt960xjg_kl72g",
+ "name": "삼성 갤럭시북6 프로 16 NT960XJG-KL72G · 32GB/512GB",
+ "slug": "samsung-galaxy-book6-pro-nt960xjg-kl72g",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/samsung-galaxy-book6-pro-nt960xjg-kl72g",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 46,
+ "summary": {
+  "observed_days": 46,
+  "first_day": "2026-10-12",
+  "last_day": "2026-12-14",
+  "last_low": 3119000,
+  "period_low": 3119000,
+  "period_high": 3585000,
+  "median": 3536190,
+  "q1": 3535000,
+  "q3": 3568750,
+  "trimmed_days": 46,
+  "excluded_days": 0,
+  "vs_median_pct": -11.8,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-12",
+   "low": 3585000,
+   "high": 3585000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 3585000,
+   "high": 3585000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 3585000,
+   "high": 3585000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 3585000,
+   "high": 3585000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-16",
+   "low": 3579000,
+   "high": 3585000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-17",
+   "low": 3578970,
+   "high": 3578980,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-18",
+   "low": 3577000,
+   "high": 3578970,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 3577000,
+   "high": 3577000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-20",
+   "low": 3536190,
+   "high": 3536200,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 3536190,
+   "high": 3536190,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-23",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-28",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-29",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 3535000,
+   "high": 3535000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 3535000,
+   "high": 3577000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 3569000,
+   "high": 3577000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-05",
+   "low": 3569000,
+   "high": 3569000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 3569000,
+   "high": 3569000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 3569000,
+   "high": 3569000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 3568000,
+   "high": 3569000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-09",
+   "low": 3568000,
+   "high": 3568000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 3568000,
+   "high": 3569000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 3559000,
+   "high": 3559000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 3559000,
+   "high": 3559000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 3559000,
+   "high": 3559000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 3559000,
+   "high": 3559000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 3540000,
+   "high": 3540000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 3559000,
+   "high": 3559000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-18",
+   "low": 3540000,
+   "high": 3540000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 3119000,
+   "high": 3119000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:24.342Z"
+}

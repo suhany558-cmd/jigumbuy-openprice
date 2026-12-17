@@ -1,0 +1,355 @@
+{
+ "product_id": "laptop_lenovo_loq15arp9_r7_4050",
+ "name": "레노버 LOQ 15ARP9 R7 4050 · 12GB/512GB · FreeDOS",
+ "slug": "lenovo-loq15arp9-r7-4050-12gb",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/lenovo-loq15arp9-r7-4050-12gb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 54,
+ "summary": {
+  "observed_days": 54,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-14",
+  "last_low": 2029100,
+  "period_low": 2006870,
+  "period_high": 2135890,
+  "median": 2029100,
+  "q1": 2029100,
+  "q3": 2135890,
+  "trimmed_days": 54,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-03",
+   "low": 2007000,
+   "high": 2007000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 2006970,
+   "high": 2006970,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 2006880,
+   "high": 2006880,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 2006870,
+   "high": 2006870,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 2082150,
+   "high": 2082150,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-08",
+   "low": 2082140,
+   "high": 2082140,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-09",
+   "low": 2082140,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-14",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-15",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-16",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-17",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-24",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 2135890,
+   "high": 2135890,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 2050460,
+   "high": 2135890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 2050460,
+   "high": 2050460,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 2050460,
+   "high": 2050460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 2050460,
+   "high": 2050460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 2029100,
+   "high": 2135890,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-05",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 2029100,
+   "high": 2029100,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:02.489Z"
+}

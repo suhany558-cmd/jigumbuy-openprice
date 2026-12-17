@@ -1,0 +1,415 @@
+{
+ "product_id": "gpu_5080",
+ "name": "GIGABYTE RTX 5080 GAMING OC 16GB",
+ "slug": "gigabyte-rtx-5080-gaming-oc-16gb",
+ "category": "gpu",
+ "url": "https://jigumbuy.com/p/gigabyte-rtx-5080-gaming-oc-16gb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 64,
+ "summary": {
+  "observed_days": 64,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 3199000,
+  "period_low": 2421100,
+  "period_high": 3620000,
+  "median": 2529040,
+  "q1": 2510000,
+  "q3": 3199000,
+  "trimmed_days": 64,
+  "excluded_days": 0,
+  "vs_median_pct": 26.5,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 2514020,
+   "high": 2544470,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-19",
+   "low": 2529040,
+   "high": 2529040,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 2529040,
+   "high": 2529040,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 2514020,
+   "high": 2528560,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-22",
+   "low": 2513970,
+   "high": 2514010,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-23",
+   "low": 2513970,
+   "high": 2513970,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-24",
+   "low": 2513970,
+   "high": 2513970,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 2510830,
+   "high": 2510830,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-26",
+   "low": 2510830,
+   "high": 2510830,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-27",
+   "low": 2510000,
+   "high": 2510830,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-28",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-29",
+   "low": 2451990,
+   "high": 2451990,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-30",
+   "low": 2451990,
+   "high": 2451990,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-01",
+   "low": 2468210,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-03",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-05",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-06",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-08",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-15",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-16",
+   "low": 2510000,
+   "high": 2510000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 2514970,
+   "high": 2514980,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-18",
+   "low": 2514960,
+   "high": 2514960,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 2514960,
+   "high": 2514960,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 2515150,
+   "high": 2515150,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 2421100,
+   "high": 2594700,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-22",
+   "low": 2554100,
+   "high": 2554100,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 2599000,
+   "high": 2599000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-28",
+   "low": 2986000,
+   "high": 2986000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 2986000,
+   "high": 2986000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 3086000,
+   "high": 3086000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 3154560,
+   "high": 3240000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 3240000,
+   "high": 3240000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 3121700,
+   "high": 3300000,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-04",
+   "low": 3300000,
+   "high": 3300000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 3480000,
+   "high": 3480000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 3480000,
+   "high": 3480000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 3480000,
+   "high": 3480000,
+   "observations": 4
+  },
+  {
+   "day": "2026-11-09",
+   "low": 3480000,
+   "high": 3480000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 3480000,
+   "high": 3480000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 3190000,
+   "high": 3190000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 3570000,
+   "high": 3570000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 3570000,
+   "high": 3570000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 3570000,
+   "high": 3570000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 3570000,
+   "high": 3570000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 3570000,
+   "high": 3570000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-23",
+   "low": 3620000,
+   "high": 3620000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 3609330,
+   "high": 3609330,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-09",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 3199000,
+   "high": 3199000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 3199000,
+   "high": 3200000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:38:41.479Z"
+}

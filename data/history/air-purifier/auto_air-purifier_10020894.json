@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_10020894",
+ "name": "벨류텍 차량 공기 청정 미니가습기 VMP-003",
+ "slug": "벨류텍-차량-공기-청정-미니가습기-vmp-003",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%B2%A8%EB%A5%98%ED%85%8D%20%EC%B0%A8%EB%9F%89%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%20%EB%AF%B8%EB%8B%88%EA%B0%80%EC%8A%B5%EA%B8%B0%20VMP-003",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 68490,
+  "period_low": 68490,
+  "period_high": 68490,
+  "median": 68490,
+  "q1": 68490,
+  "q3": 68490,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 68490,
+   "high": 68490,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 68490,
+   "high": 68490,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 68490,
+   "high": 68490,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:49.535Z"
+}

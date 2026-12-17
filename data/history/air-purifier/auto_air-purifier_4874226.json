@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_4874226",
+ "name": "LG 전자 시그니처 AW141YBW",
+ "slug": "lg-전자-시그니처-aw141ybw",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98%20AW141YBW",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 258290,
+  "period_low": 220490,
+  "period_high": 258290,
+  "median": 220490,
+  "q1": 220490,
+  "q3": 239390,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 17.1,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 220490,
+   "high": 220490,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 220490,
+   "high": 220490,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 258290,
+   "high": 258290,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:41.707Z"
+}

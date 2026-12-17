@@ -1,0 +1,1909 @@
+{
+ "history_products": [
+  {
+   "product_id": "air_purifier_lg_as076mwhc",
+   "category": "other",
+   "days": 19,
+   "fingerprint": "19:2026-12-14:246008"
+  },
+  {
+   "product_id": "air_purifier_lg_as156hwwc",
+   "category": "other",
+   "days": 20,
+   "fingerprint": "20:2026-12-14:295000"
+  },
+  {
+   "product_id": "air_purifier_lg_as305dwwa",
+   "category": "other",
+   "days": 21,
+   "fingerprint": "21:2026-12-14:697611"
+  },
+  {
+   "product_id": "air_purifier_lg_as336nslc",
+   "category": "other",
+   "days": 18,
+   "fingerprint": "18:2026-12-14:1045390"
+  },
+  {
+   "product_id": "air_purifier_lg_as356nsma",
+   "category": "other",
+   "days": 18,
+   "fingerprint": "18:2026-12-14:1389720"
+  },
+  {
+   "product_id": "air_purifier_lg_hy856rsaa",
+   "category": "other",
+   "days": 19,
+   "fingerprint": "19:2026-12-14:2269990"
+  },
+  {
+   "product_id": "air_purifier_samsung_ap90f08163edd",
+   "category": "other",
+   "days": 20,
+   "fingerprint": "20:2026-12-14:1089000"
+  },
+  {
+   "product_id": "air_purifier_samsung_ap90h10198udd",
+   "category": "other",
+   "days": 20,
+   "fingerprint": "20:2026-12-14:1545405"
+  },
+  {
+   "product_id": "air-conditioner_100003673",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:3426500"
+  },
+  {
+   "product_id": "air-conditioner_100695287",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:668410"
+  },
+  {
+   "product_id": "air-conditioner_106046996",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:728650"
+  },
+  {
+   "product_id": "air-conditioner_124567404",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:2470880"
+  },
+  {
+   "product_id": "air-conditioner_124568923",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1512000"
+  },
+  {
+   "product_id": "air-conditioner_124568980",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1835010"
+  },
+  {
+   "product_id": "air-conditioner_16757999",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1268000"
+  },
+  {
+   "product_id": "air-conditioner_18579644",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:2446050"
+  },
+  {
+   "product_id": "air-conditioner_18875066",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1658995"
+  },
+  {
+   "product_id": "air-conditioner_27755915",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1221580"
+  },
+  {
+   "product_id": "air-conditioner_79385465",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:314900"
+  },
+  {
+   "product_id": "air-conditioner_80151188",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1069675"
+  },
+  {
+   "product_id": "air-conditioner_82473602",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1250200"
+  },
+  {
+   "product_id": "air-conditioner_86380667",
+   "category": "air-conditioner",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:630900"
+  },
+  {
+   "product_id": "auto_actioncam_112972973",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:399000"
+  },
+  {
+   "product_id": "auto_actioncam_122628409",
+   "category": "actioncam",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:640000"
+  },
+  {
+   "product_id": "auto_actioncam_122697133",
+   "category": "actioncam",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:999000"
+  },
+  {
+   "product_id": "auto_actioncam_122716481",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:830000"
+  },
+  {
+   "product_id": "auto_actioncam_123844857",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:1054290"
+  },
+  {
+   "product_id": "auto_actioncam_124182170",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:860000"
+  },
+  {
+   "product_id": "auto_actioncam_124298644",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:1968000"
+  },
+  {
+   "product_id": "auto_actioncam_124423902",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:749000"
+  },
+  {
+   "product_id": "auto_actioncam_124697579",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:1168000"
+  },
+  {
+   "product_id": "auto_actioncam_12649286",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:265520"
+  },
+  {
+   "product_id": "auto_actioncam_14585057",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:318660"
+  },
+  {
+   "product_id": "auto_actioncam_17184836",
+   "category": "actioncam",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:630110"
+  },
+  {
+   "product_id": "auto_actioncam_17925395",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:519300"
+  },
+  {
+   "product_id": "auto_actioncam_18204836",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:196000"
+  },
+  {
+   "product_id": "auto_actioncam_20714066",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:545000"
+  },
+  {
+   "product_id": "auto_actioncam_28084496",
+   "category": "actioncam",
+   "days": 2,
+   "fingerprint": "2:2026-12-05:1377705"
+  },
+  {
+   "product_id": "auto_actioncam_28191797",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:285000"
+  },
+  {
+   "product_id": "auto_actioncam_29404166",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:520000"
+  },
+  {
+   "product_id": "auto_actioncam_30167636",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:377270"
+  },
+  {
+   "product_id": "auto_actioncam_48395216",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:469460"
+  },
+  {
+   "product_id": "auto_actioncam_56501177",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:419000"
+  },
+  {
+   "product_id": "auto_actioncam_65914454",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:598000"
+  },
+  {
+   "product_id": "auto_actioncam_6879319",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:950000"
+  },
+  {
+   "product_id": "auto_actioncam_6913726",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:417990"
+  },
+  {
+   "product_id": "auto_actioncam_69696167",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:514620"
+  },
+  {
+   "product_id": "auto_actioncam_88156409",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:699000"
+  },
+  {
+   "product_id": "auto_actioncam_90111644",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:167200"
+  },
+  {
+   "product_id": "auto_actioncam_95200727",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:585200"
+  },
+  {
+   "product_id": "auto_actioncam_96481931",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:555920"
+  },
+  {
+   "product_id": "auto_actioncam_98231492",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:449000"
+  },
+  {
+   "product_id": "auto_actioncam_98231510",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:420300"
+  },
+  {
+   "product_id": "auto_actioncam_99740384",
+   "category": "actioncam",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:459000"
+  },
+  {
+   "product_id": "auto_ai-glasses_123134363",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:690000"
+  },
+  {
+   "product_id": "auto_ai-glasses_123134436",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:552000"
+  },
+  {
+   "product_id": "auto_ai-glasses_123134864",
+   "category": "ai-glasses",
+   "days": 2,
+   "fingerprint": "2:2026-12-11:702575"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569044",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:845000"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569200",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:845000"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569208",
+   "category": "ai-glasses",
+   "days": 2,
+   "fingerprint": "2:2026-12-11:714000"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569231",
+   "category": "ai-glasses",
+   "days": 2,
+   "fingerprint": "2:2026-12-11:721500"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569250",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:775000"
+  },
+  {
+   "product_id": "auto_ai-glasses_124569278",
+   "category": "ai-glasses",
+   "days": 1,
+   "fingerprint": "1:2026-11-17:845000"
+  },
+  {
+   "product_id": "auto_air-purifier_10020894",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:68490"
+  },
+  {
+   "product_id": "auto_air-purifier_10272756",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:268225"
+  },
+  {
+   "product_id": "auto_air-purifier_10348743",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-13:50235"
+  },
+  {
+   "product_id": "auto_air-purifier_10354458",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:1760295"
+  },
+  {
+   "product_id": "auto_air-purifier_103809047",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:408265"
+  },
+  {
+   "product_id": "auto_air-purifier_10523607",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:56640"
+  },
+  {
+   "product_id": "auto_air-purifier_105967862",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:1095670"
+  },
+  {
+   "product_id": "auto_air-purifier_106512809",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:1293730"
+  },
+  {
+   "product_id": "auto_air-purifier_106688579",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:116300"
+  },
+  {
+   "product_id": "auto_air-purifier_106704350",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:1295410"
+  },
+  {
+   "product_id": "auto_air-purifier_10685814",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:54030"
+  },
+  {
+   "product_id": "auto_air-purifier_1072538",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:33220"
+  },
+  {
+   "product_id": "auto_air-purifier_10750296",
+   "category": "air-purifier",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:76100"
+  },
+  {
+   "product_id": "auto_air-purifier_10797315",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:631200"
+  },
+  {
+   "product_id": "auto_air-purifier_10950249",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:546700"
+  },
+  {
+   "product_id": "auto_air-purifier_10951017",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:463590"
+  },
+  {
+   "product_id": "auto_air-purifier_11123478",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:240170"
+  },
+  {
+   "product_id": "auto_air-purifier_111897386",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:25580"
+  },
+  {
+   "product_id": "auto_air-purifier_11265321",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:66580"
+  },
+  {
+   "product_id": "auto_air-purifier_114440753",
+   "category": "air-purifier",
+   "days": 7,
+   "fingerprint": "7:2026-12-13:13810"
+  },
+  {
+   "product_id": "auto_air-purifier_114580779",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:31200"
+  },
+  {
+   "product_id": "auto_air-purifier_116122045",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:90160"
+  },
+  {
+   "product_id": "auto_air-purifier_117228281",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:29360"
+  },
+  {
+   "product_id": "auto_air-purifier_118153465",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:8990"
+  },
+  {
+   "product_id": "auto_air-purifier_118477743",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:12350"
+  },
+  {
+   "product_id": "auto_air-purifier_119451898",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:36390"
+  },
+  {
+   "product_id": "auto_air-purifier_120125297",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-13:13120"
+  },
+  {
+   "product_id": "auto_air-purifier_121030549",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:12360"
+  },
+  {
+   "product_id": "auto_air-purifier_122622642",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:509190"
+  },
+  {
+   "product_id": "auto_air-purifier_122636303",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:62200"
+  },
+  {
+   "product_id": "auto_air-purifier_123436619",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:723790"
+  },
+  {
+   "product_id": "auto_air-purifier_123650639",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:615400"
+  },
+  {
+   "product_id": "auto_air-purifier_123695615",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:375000"
+  },
+  {
+   "product_id": "auto_air-purifier_123695642",
+   "category": "air-purifier",
+   "days": 11,
+   "fingerprint": "11:2026-12-14:198650"
+  },
+  {
+   "product_id": "auto_air-purifier_123695673",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:759040"
+  },
+  {
+   "product_id": "auto_air-purifier_123695721",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:375000"
+  },
+  {
+   "product_id": "auto_air-purifier_124011752",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:78000"
+  },
+  {
+   "product_id": "auto_air-purifier_124116227",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:461920"
+  },
+  {
+   "product_id": "auto_air-purifier_12423620",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:114000"
+  },
+  {
+   "product_id": "auto_air-purifier_12758381",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:33950"
+  },
+  {
+   "product_id": "auto_air-purifier_12810680",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:95000"
+  },
+  {
+   "product_id": "auto_air-purifier_13067036",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:66510"
+  },
+  {
+   "product_id": "auto_air-purifier_13079528",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:25400"
+  },
+  {
+   "product_id": "auto_air-purifier_13159745",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:54310"
+  },
+  {
+   "product_id": "auto_air-purifier_13160405",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:97900"
+  },
+  {
+   "product_id": "auto_air-purifier_13201049",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:59900"
+  },
+  {
+   "product_id": "auto_air-purifier_13349588",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:96740"
+  },
+  {
+   "product_id": "auto_air-purifier_13350050",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:63990"
+  },
+  {
+   "product_id": "auto_air-purifier_13983512",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:168080"
+  },
+  {
+   "product_id": "auto_air-purifier_14719775",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-13:16900"
+  },
+  {
+   "product_id": "auto_air-purifier_15571376",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:35590"
+  },
+  {
+   "product_id": "auto_air-purifier_15964130",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:536245"
+  },
+  {
+   "product_id": "auto_air-purifier_15984914",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:1133250"
+  },
+  {
+   "product_id": "auto_air-purifier_15991760",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:530000"
+  },
+  {
+   "product_id": "auto_air-purifier_16020305",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:15470"
+  },
+  {
+   "product_id": "auto_air-purifier_16198451",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:11900"
+  },
+  {
+   "product_id": "auto_air-purifier_16588751",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:798785"
+  },
+  {
+   "product_id": "auto_air-purifier_16655477",
+   "category": "air-purifier",
+   "days": 11,
+   "fingerprint": "11:2026-12-13:169000"
+  },
+  {
+   "product_id": "auto_air-purifier_16761896",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:54700"
+  },
+  {
+   "product_id": "auto_air-purifier_16762442",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:63250"
+  },
+  {
+   "product_id": "auto_air-purifier_16938200",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:29820"
+  },
+  {
+   "product_id": "auto_air-purifier_18041645",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:9890"
+  },
+  {
+   "product_id": "auto_air-purifier_18041750",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:9280"
+  },
+  {
+   "product_id": "auto_air-purifier_18149060",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:35960"
+  },
+  {
+   "product_id": "auto_air-purifier_18239939",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:49900"
+  },
+  {
+   "product_id": "auto_air-purifier_18634958",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:84900"
+  },
+  {
+   "product_id": "auto_air-purifier_19017989",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:33000"
+  },
+  {
+   "product_id": "auto_air-purifier_19247867",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:13490"
+  },
+  {
+   "product_id": "auto_air-purifier_19864358",
+   "category": "air-purifier",
+   "days": 15,
+   "fingerprint": "15:2026-12-14:171120"
+  },
+  {
+   "product_id": "auto_air-purifier_19864475",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:186110"
+  },
+  {
+   "product_id": "auto_air-purifier_20488820",
+   "category": "air-purifier",
+   "days": 11,
+   "fingerprint": "11:2026-12-14:783690"
+  },
+  {
+   "product_id": "auto_air-purifier_28091699",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:823780"
+  },
+  {
+   "product_id": "auto_air-purifier_29854040",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:115850"
+  },
+  {
+   "product_id": "auto_air-purifier_29857463",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:16570"
+  },
+  {
+   "product_id": "auto_air-purifier_29930438",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:526710"
+  },
+  {
+   "product_id": "auto_air-purifier_29951423",
+   "category": "air-purifier",
+   "days": 7,
+   "fingerprint": "7:2026-12-14:783680"
+  },
+  {
+   "product_id": "auto_air-purifier_30071963",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:366530"
+  },
+  {
+   "product_id": "auto_air-purifier_30072134",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:9900"
+  },
+  {
+   "product_id": "auto_air-purifier_30072236",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:96770"
+  },
+  {
+   "product_id": "auto_air-purifier_3442494",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:276420"
+  },
+  {
+   "product_id": "auto_air-purifier_3521947",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:241075"
+  },
+  {
+   "product_id": "auto_air-purifier_3764753",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:42110"
+  },
+  {
+   "product_id": "auto_air-purifier_44768531",
+   "category": "air-purifier",
+   "days": 11,
+   "fingerprint": "11:2026-12-13:346480"
+  },
+  {
+   "product_id": "auto_air-purifier_4874226",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:220490"
+  },
+  {
+   "product_id": "auto_air-purifier_4881191",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:37360"
+  },
+  {
+   "product_id": "auto_air-purifier_5774383",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:92000"
+  },
+  {
+   "product_id": "auto_air-purifier_5853928",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:1554790"
+  },
+  {
+   "product_id": "auto_air-purifier_5854887",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:334720"
+  },
+  {
+   "product_id": "auto_air-purifier_5997894",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:238590"
+  },
+  {
+   "product_id": "auto_air-purifier_60247385",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:150230"
+  },
+  {
+   "product_id": "auto_air-purifier_6062066",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:33520"
+  },
+  {
+   "product_id": "auto_air-purifier_6100036",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:47710"
+  },
+  {
+   "product_id": "auto_air-purifier_6110921",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-13:50515"
+  },
+  {
+   "product_id": "auto_air-purifier_6117706",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:53580"
+  },
+  {
+   "product_id": "auto_air-purifier_6138108",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:44980"
+  },
+  {
+   "product_id": "auto_air-purifier_6142491",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:23625"
+  },
+  {
+   "product_id": "auto_air-purifier_6447041",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:72900"
+  },
+  {
+   "product_id": "auto_air-purifier_6671998",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:20500"
+  },
+  {
+   "product_id": "auto_air-purifier_67622825",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-14:772770"
+  },
+  {
+   "product_id": "auto_air-purifier_68789528",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:852990"
+  },
+  {
+   "product_id": "auto_air-purifier_7031089",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:74800"
+  },
+  {
+   "product_id": "auto_air-purifier_7080919",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:58259"
+  },
+  {
+   "product_id": "auto_air-purifier_7237627",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:963600"
+  },
+  {
+   "product_id": "auto_air-purifier_73433450",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:11370"
+  },
+  {
+   "product_id": "auto_air-purifier_74056922",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:16920"
+  },
+  {
+   "product_id": "auto_air-purifier_74057003",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:17890"
+  },
+  {
+   "product_id": "auto_air-purifier_7441156",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:12000"
+  },
+  {
+   "product_id": "auto_air-purifier_76157402",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:52000"
+  },
+  {
+   "product_id": "auto_air-purifier_7620748",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-13:48740"
+  },
+  {
+   "product_id": "auto_air-purifier_77278493",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:460595"
+  },
+  {
+   "product_id": "auto_air-purifier_77278730",
+   "category": "air-purifier",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:751545"
+  },
+  {
+   "product_id": "auto_air-purifier_7758670",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-14:57000"
+  },
+  {
+   "product_id": "auto_air-purifier_79386437",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:297800"
+  },
+  {
+   "product_id": "auto_air-purifier_83297048",
+   "category": "air-purifier",
+   "days": 8,
+   "fingerprint": "8:2026-12-14:23695"
+  },
+  {
+   "product_id": "auto_air-purifier_8475063",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:37074"
+  },
+  {
+   "product_id": "auto_air-purifier_91494848",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:39900"
+  },
+  {
+   "product_id": "auto_air-purifier_9350712",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:51840"
+  },
+  {
+   "product_id": "auto_air-purifier_9555213",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:792000"
+  },
+  {
+   "product_id": "auto_air-purifier_9710205",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:158250"
+  },
+  {
+   "product_id": "auto_air-purifier_97123130",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:21230"
+  },
+  {
+   "product_id": "auto_air-purifier_9865101",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:21220"
+  },
+  {
+   "product_id": "auto_air-purifier_9911232",
+   "category": "air-purifier",
+   "days": 3,
+   "fingerprint": "3:2026-12-14:16620"
+  },
+  {
+   "product_id": "auto_air-purifier_9925041",
+   "category": "air-purifier",
+   "days": 9,
+   "fingerprint": "9:2026-12-13:276700"
+  },
+  {
+   "product_id": "auto_cpu_77790890",
+   "category": "cpu",
+   "days": 34,
+   "fingerprint": "34:2026-12-14:815335"
+  },
+  {
+   "product_id": "auto_cpu_77790914",
+   "category": "cpu",
+   "days": 34,
+   "fingerprint": "34:2026-12-14:928995"
+  },
+  {
+   "product_id": "case_antec_c5_mesh_argb_btf_black",
+   "category": "case",
+   "days": 56,
+   "fingerprint": "56:2026-12-14:141980"
+  },
+  {
+   "product_id": "case_darkflash_ds900_argb_black",
+   "category": "case",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:63530"
+  },
+  {
+   "product_id": "case_daven_aqua_diver_black",
+   "category": "case",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:39180"
+  },
+  {
+   "product_id": "case_fractal_north_tg_dark_tint_charcoal",
+   "category": "case",
+   "days": 62,
+   "fingerprint": "62:2026-12-14:242635"
+  },
+  {
+   "product_id": "case_nzxt_h6_flow_rgb_black",
+   "category": "case",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:169000"
+  },
+  {
+   "product_id": "cooler_aio_arctic_lf3pro_240_argb_white",
+   "category": "cooler",
+   "days": 40,
+   "fingerprint": "40:2026-12-14:158600"
+  },
+  {
+   "product_id": "cooler_aio_arctic_lf3pro_360_argb_black",
+   "category": "cooler",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:177080"
+  },
+  {
+   "product_id": "cooler_aio_lianli_hydroshift2_lcdc_360cl_white",
+   "category": "cooler",
+   "days": 39,
+   "fingerprint": "39:2026-12-14:311500"
+  },
+  {
+   "product_id": "cooler_aio_msi_i360_white",
+   "category": "cooler",
+   "days": 43,
+   "fingerprint": "43:2026-12-14:141190"
+  },
+  {
+   "product_id": "cooler_aio_titan360_rx_lcd_white",
+   "category": "cooler",
+   "days": 39,
+   "fingerprint": "39:2026-12-14:249680"
+  },
+  {
+   "product_id": "cooler_air_deepcool_ak620_digital_se_black",
+   "category": "cooler",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:67310"
+  },
+  {
+   "product_id": "cooler_air_pentawave_z06d_white",
+   "category": "cooler",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:64370"
+  },
+  {
+   "product_id": "cooler_air_phantom_spirit120se",
+   "category": "cooler",
+   "days": 45,
+   "fingerprint": "45:2026-12-14:62710"
+  },
+  {
+   "product_id": "cooler_air_rt400_black",
+   "category": "cooler",
+   "days": 69,
+   "fingerprint": "69:2026-12-14:22890"
+  },
+  {
+   "product_id": "cpu_7500f",
+   "category": "cpu",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:166320"
+  },
+  {
+   "product_id": "cpu_7800x3d",
+   "category": "cpu",
+   "days": 63,
+   "fingerprint": "63:2026-12-14:405730"
+  },
+  {
+   "product_id": "cpu_9600x",
+   "category": "cpu",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:266800"
+  },
+  {
+   "product_id": "cpu_9700x",
+   "category": "cpu",
+   "days": 58,
+   "fingerprint": "58:2026-12-14:392950"
+  },
+  {
+   "product_id": "cpu_9800x3d",
+   "category": "cpu",
+   "days": 64,
+   "fingerprint": "64:2026-12-14:729000"
+  },
+  {
+   "product_id": "cpu_ultra5_225",
+   "category": "cpu",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:269645"
+  },
+  {
+   "product_id": "cpu_ultra5_225f",
+   "category": "cpu",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:211240"
+  },
+  {
+   "product_id": "cpu_ultra5_245k",
+   "category": "cpu",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:313140"
+  },
+  {
+   "product_id": "cpu_ultra5_245kf",
+   "category": "cpu",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:251960"
+  },
+  {
+   "product_id": "cpu_ultra5_250k_plus",
+   "category": "cpu",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:331990"
+  },
+  {
+   "product_id": "cpu_ultra5_250kf_plus",
+   "category": "cpu",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:323390"
+  },
+  {
+   "product_id": "cpu_ultra7_265",
+   "category": "cpu",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:548500"
+  },
+  {
+   "product_id": "cpu_ultra7_265k",
+   "category": "cpu",
+   "days": 56,
+   "fingerprint": "56:2026-12-14:508000"
+  },
+  {
+   "product_id": "cpu_ultra7_265kf",
+   "category": "cpu",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:510000"
+  },
+  {
+   "product_id": "cpu_ultra7_270k_plus",
+   "category": "cpu",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:473750"
+  },
+  {
+   "product_id": "cpu_ultra9_285",
+   "category": "cpu",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:904000"
+  },
+  {
+   "product_id": "cpu_ultra9_285k",
+   "category": "cpu",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:914490"
+  },
+  {
+   "product_id": "gpu",
+   "category": "gpu",
+   "days": 44,
+   "fingerprint": "44:2026-12-11:1846050"
+  },
+  {
+   "product_id": "gpu_5060",
+   "category": "gpu",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:718500"
+  },
+  {
+   "product_id": "gpu_5060ti_16",
+   "category": "gpu",
+   "days": 18,
+   "fingerprint": "18:2026-12-14:2328720"
+  },
+  {
+   "product_id": "gpu_5070",
+   "category": "gpu",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:1299000"
+  },
+  {
+   "product_id": "gpu_5070_emtek_miracle_white",
+   "category": "gpu",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:1415000"
+  },
+  {
+   "product_id": "gpu_5070_galax_black_oc",
+   "category": "gpu",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:1289000"
+  },
+  {
+   "product_id": "gpu_5070_gigabyte_gaming_oc",
+   "category": "gpu",
+   "days": 62,
+   "fingerprint": "62:2026-12-14:1376480"
+  },
+  {
+   "product_id": "gpu_5070_msi_ventus3x_oc",
+   "category": "gpu",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:1288990"
+  },
+  {
+   "product_id": "gpu_5070_palit_infinity3",
+   "category": "gpu",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:1332990"
+  },
+  {
+   "product_id": "gpu_5070_zotac_solid_oc",
+   "category": "gpu",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:1289630"
+  },
+  {
+   "product_id": "gpu_5080",
+   "category": "gpu",
+   "days": 64,
+   "fingerprint": "64:2026-12-14:2529040"
+  },
+  {
+   "product_id": "gpu_5090",
+   "category": "gpu",
+   "days": 37,
+   "fingerprint": "37:2026-12-14:9606980"
+  },
+  {
+   "product_id": "gpu_arc_pro_b70_intel_32",
+   "category": "gpu",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:2716800"
+  },
+  {
+   "product_id": "gpu_rx9060xt_16",
+   "category": "gpu",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:799000"
+  },
+  {
+   "product_id": "gpu_rx9070",
+   "category": "gpu",
+   "days": 59,
+   "fingerprint": "59:2026-12-14:1159100"
+  },
+  {
+   "product_id": "gpu_rx9070gre",
+   "category": "gpu",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:971350"
+  },
+  {
+   "product_id": "gpu_rx9070xt",
+   "category": "gpu",
+   "days": 56,
+   "fingerprint": "56:2026-12-14:1429990"
+  },
+  {
+   "product_id": "laptop_acer_nitrov16s_anv16s41_r6zq",
+   "category": "laptop",
+   "days": 39,
+   "fingerprint": "39:2026-12-14:1939000"
+  },
+  {
+   "product_id": "laptop_asus_fx608jmr_qt040",
+   "category": "laptop",
+   "days": 38,
+   "fingerprint": "38:2026-12-14:2445000"
+  },
+  {
+   "product_id": "laptop_hp_aero13_bg0029au",
+   "category": "laptop",
+   "days": 49,
+   "fingerprint": "49:2026-12-14:2298000"
+  },
+  {
+   "product_id": "laptop_hp_victus16_r1711tx",
+   "category": "laptop",
+   "days": 47,
+   "fingerprint": "47:2026-12-14:1795000"
+  },
+  {
+   "product_id": "laptop_lenovo_83je00wrkr_5060",
+   "category": "laptop",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:1798000"
+  },
+  {
+   "product_id": "laptop_lenovo_loq15arp9_r7_4050",
+   "category": "laptop",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:2029100"
+  },
+  {
+   "product_id": "laptop_lg_15z90s_ga50k",
+   "category": "laptop",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:1638380"
+  },
+  {
+   "product_id": "laptop_lg_17z90s_ga5ck",
+   "category": "laptop",
+   "days": 52,
+   "fingerprint": "52:2026-12-14:1734955"
+  },
+  {
+   "product_id": "laptop_ms_surface_ultra_5120_32_1tb",
+   "category": "laptop",
+   "days": 2,
+   "fingerprint": "2:2026-11-02:5985000"
+  },
+  {
+   "product_id": "laptop_ms_surface_ultra_6144_128_1tb",
+   "category": "laptop",
+   "days": 3,
+   "fingerprint": "3:2026-11-02:9982000"
+  },
+  {
+   "product_id": "laptop_ms_surface_ultra_6144_32_1tb",
+   "category": "laptop",
+   "days": 2,
+   "fingerprint": "2:2026-11-02:6600000"
+  },
+  {
+   "product_id": "laptop_ms_surface_ultra_6144_64_1tb",
+   "category": "laptop",
+   "days": 2,
+   "fingerprint": "2:2026-10-21:7522000"
+  },
+  {
+   "product_id": "laptop_ms_surface_ultra_6144_64_2tb",
+   "category": "laptop",
+   "days": 3,
+   "fingerprint": "3:2026-11-02:8137000"
+  },
+  {
+   "product_id": "laptop_msi_gf76hx_b14wfk_i7_qhd",
+   "category": "laptop",
+   "days": 39,
+   "fingerprint": "39:2026-12-14:1900000"
+  },
+  {
+   "product_id": "laptop_samsung_nt750xgr_a51a",
+   "category": "laptop",
+   "days": 52,
+   "fingerprint": "52:2026-12-14:1164500"
+  },
+  {
+   "product_id": "laptop_samsung_nt750xqa_kc01b",
+   "category": "laptop",
+   "days": 51,
+   "fingerprint": "51:2026-12-14:1452230"
+  },
+  {
+   "product_id": "laptop_samsung_nt940xha_kc51g",
+   "category": "laptop",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:2320000"
+  },
+  {
+   "product_id": "laptop_samsung_nt940xjg_kc51s",
+   "category": "laptop",
+   "days": 44,
+   "fingerprint": "44:2026-12-14:2668000"
+  },
+  {
+   "product_id": "laptop_samsung_nt940xjg_kl72s",
+   "category": "laptop",
+   "days": 45,
+   "fingerprint": "45:2026-12-14:3649000"
+  },
+  {
+   "product_id": "laptop_samsung_nt960xha_kc51g",
+   "category": "laptop",
+   "days": 52,
+   "fingerprint": "52:2026-12-14:2498000"
+  },
+  {
+   "product_id": "laptop_samsung_nt960xjg_kc51g",
+   "category": "laptop",
+   "days": 44,
+   "fingerprint": "44:2026-12-14:2690000"
+  },
+  {
+   "product_id": "laptop_samsung_nt960xjg_kl72g",
+   "category": "laptop",
+   "days": 46,
+   "fingerprint": "46:2026-12-14:3536190"
+  },
+  {
+   "product_id": "laptop_samsung_nt960xjg_kl72g_1tb",
+   "category": "laptop",
+   "days": 44,
+   "fingerprint": "44:2026-12-14:3816000"
+  },
+  {
+   "product_id": "mac",
+   "category": "mac",
+   "days": 80,
+   "fingerprint": "80:2026-12-14:2026220"
+  },
+  {
+   "product_id": "mac_air15_m5",
+   "category": "mac",
+   "days": 64,
+   "fingerprint": "64:2026-12-13:2340600"
+  },
+  {
+   "product_id": "macbook_pro_14_m5_24_1",
+   "category": "mac",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:3362290"
+  },
+  {
+   "product_id": "macbook_pro_14_m5max_36_2",
+   "category": "mac",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:5989000"
+  },
+  {
+   "product_id": "macbook_pro_14_m5pro_24_1",
+   "category": "mac",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:3867000"
+  },
+  {
+   "product_id": "macbook_pro_16_m5max_36_2",
+   "category": "mac",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:6169000"
+  },
+  {
+   "product_id": "macbook_pro_16_m5pro_24_1",
+   "category": "mac",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:4572160"
+  },
+  {
+   "product_id": "macmini_m6_16_256",
+   "category": "mac",
+   "days": 48,
+   "fingerprint": "48:2026-12-14:1418995"
+  },
+  {
+   "product_id": "macmini_m6_16_512",
+   "category": "mac",
+   "days": 48,
+   "fingerprint": "48:2026-12-14:1779000"
+  },
+  {
+   "product_id": "macmini_m6_24_512",
+   "category": "mac",
+   "days": 10,
+   "fingerprint": "10:2026-12-13:2179000"
+  },
+  {
+   "product_id": "macmini_m6_32_1tb",
+   "category": "mac",
+   "days": 30,
+   "fingerprint": "30:2026-12-14:3029000"
+  },
+  {
+   "product_id": "mb_a620m_h_pcdirect",
+   "category": "motherboard",
+   "days": 71,
+   "fingerprint": "71:2026-12-14:96070"
+  },
+  {
+   "product_id": "mb_b650_steel_legend_wifi_dwc",
+   "category": "motherboard",
+   "days": 43,
+   "fingerprint": "43:2026-12-14:220490"
+  },
+  {
+   "product_id": "mb_b650m_k",
+   "category": "motherboard",
+   "days": 72,
+   "fingerprint": "72:2026-12-14:112430"
+  },
+  {
+   "product_id": "mb_b850_aorus_elite_wifi7_ice_pcd",
+   "category": "motherboard",
+   "days": 44,
+   "fingerprint": "44:2026-12-14:290225"
+  },
+  {
+   "product_id": "mb_b850_tomahawk_wifi",
+   "category": "motherboard",
+   "days": 69,
+   "fingerprint": "69:2026-12-14:325450"
+  },
+  {
+   "product_id": "mb_b850m_pro_rs_wifi_white_dwc",
+   "category": "motherboard",
+   "days": 44,
+   "fingerprint": "44:2026-12-14:198030"
+  },
+  {
+   "product_id": "mb_b850m_tuf_wifi7",
+   "category": "motherboard",
+   "days": 68,
+   "fingerprint": "68:2026-12-14:258270"
+  },
+  {
+   "product_id": "mb_b860a_rog_strix_wifi_intek",
+   "category": "motherboard",
+   "days": 41,
+   "fingerprint": "41:2026-12-14:398960"
+  },
+  {
+   "product_id": "mb_b860m_steel_legend_wifi_dnd",
+   "category": "motherboard",
+   "days": 42,
+   "fingerprint": "42:2026-12-14:265410"
+  },
+  {
+   "product_id": "mb_b860m_tuf_wifi",
+   "category": "motherboard",
+   "days": 71,
+   "fingerprint": "71:2026-12-14:270600"
+  },
+  {
+   "product_id": "mb_x870_tomahawk_wifi",
+   "category": "motherboard",
+   "days": 70,
+   "fingerprint": "70:2026-12-14:395430"
+  },
+  {
+   "product_id": "mb_z890_pro_wifi",
+   "category": "motherboard",
+   "days": 70,
+   "fingerprint": "70:2026-12-14:345990"
+  },
+  {
+   "product_id": "monitor_lg_27gs75q",
+   "category": "monitor",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:351000"
+  },
+  {
+   "product_id": "monitor_lg_27gs95qe",
+   "category": "monitor",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:1672600"
+  },
+  {
+   "product_id": "monitor_lg_27up850k",
+   "category": "monitor",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:399000"
+  },
+  {
+   "product_id": "monitor_lg_32gs94u",
+   "category": "monitor",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:1194640"
+  },
+  {
+   "product_id": "monitor_lg_32gx870a",
+   "category": "monitor",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:1602740"
+  },
+  {
+   "product_id": "monitor_lg_34gs95qe",
+   "category": "monitor",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:1509930"
+  },
+  {
+   "product_id": "monitor_lg_34wr50qk",
+   "category": "monitor",
+   "days": 45,
+   "fingerprint": "45:2026-12-05:478870"
+  },
+  {
+   "product_id": "monitor_msi_mpg274urdfw700e16m",
+   "category": "monitor",
+   "days": 53,
+   "fingerprint": "53:2026-12-14:699000"
+  },
+  {
+   "product_id": "monitor_samsung_s32dg800",
+   "category": "monitor",
+   "days": 52,
+   "fingerprint": "52:2026-12-14:1816165"
+  },
+  {
+   "product_id": "monitor_samsung_s49cg934",
+   "category": "monitor",
+   "days": 54,
+   "fingerprint": "54:2026-12-14:2160630"
+  },
+  {
+   "product_id": "ram",
+   "category": "ram",
+   "days": 68,
+   "fingerprint": "68:2026-12-14:349890"
+  },
+  {
+   "product_id": "ram_adata_lancer_blade_rgb_6000_32_white",
+   "category": "ram",
+   "days": 27,
+   "fingerprint": "27:2026-11-30:765000"
+  },
+  {
+   "product_id": "ram_corsair_vengeance_rgb_6000_32",
+   "category": "ram",
+   "days": 68,
+   "fingerprint": "68:2026-12-14:798590"
+  },
+  {
+   "product_id": "ram_crucial_5600_16",
+   "category": "ram",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:349000"
+  },
+  {
+   "product_id": "ram_gskill_flarex5_6000_32",
+   "category": "ram",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:1049995"
+  },
+  {
+   "product_id": "ram_gskill_tridentz5neo_rgb_6000_32",
+   "category": "ram",
+   "days": 70,
+   "fingerprint": "70:2026-12-14:1076450"
+  },
+  {
+   "product_id": "ram_hynix_5600_16",
+   "category": "ram",
+   "days": 72,
+   "fingerprint": "72:2026-12-14:370000"
+  },
+  {
+   "product_id": "ram_hynix_5600_32",
+   "category": "ram",
+   "days": 56,
+   "fingerprint": "56:2026-12-14:820995"
+  },
+  {
+   "product_id": "ram_kingston_fury_5600_16",
+   "category": "ram",
+   "days": 70,
+   "fingerprint": "70:2026-12-14:442000"
+  },
+  {
+   "product_id": "ram_klevv_crasv_rgb_6000_32",
+   "category": "ram",
+   "days": 70,
+   "fingerprint": "70:2026-12-14:833620"
+  },
+  {
+   "product_id": "ram_patriot_viper_venom_rgb_6000_32",
+   "category": "ram",
+   "days": 69,
+   "fingerprint": "69:2026-12-14:729600"
+  },
+  {
+   "product_id": "ram_samsung_5600_32",
+   "category": "ram",
+   "days": 56,
+   "fingerprint": "56:2026-12-14:790970"
+  },
+  {
+   "product_id": "ram_samsung_5600_8",
+   "category": "ram",
+   "days": 57,
+   "fingerprint": "57:2026-12-14:182580"
+  },
+  {
+   "product_id": "ram_teamgroup_5600_16",
+   "category": "ram",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:354050"
+  },
+  {
+   "product_id": "ram_teamgroup_delta_rgb_6000_32",
+   "category": "ram",
+   "days": 72,
+   "fingerprint": "72:2026-12-14:810000"
+  },
+  {
+   "product_id": "ssd",
+   "category": "ssd",
+   "days": 69,
+   "fingerprint": "69:2026-12-14:327490"
+  },
+  {
+   "product_id": "ssd_crucial_t500_1tb",
+   "category": "ssd",
+   "days": 68,
+   "fingerprint": "68:2026-12-14:399845"
+  },
+  {
+   "product_id": "ssd_hynix_p41_1tb",
+   "category": "ssd",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:452880"
+  },
+  {
+   "product_id": "ssd_hynix_p41_2tb",
+   "category": "ssd",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:669990"
+  },
+  {
+   "product_id": "ssd_kioxia_g3_1tb",
+   "category": "ssd",
+   "days": 60,
+   "fingerprint": "60:2026-12-14:342010"
+  },
+  {
+   "product_id": "ssd_samsung_990evo_2tb",
+   "category": "ssd",
+   "days": 65,
+   "fingerprint": "65:2026-12-14:609240"
+  },
+  {
+   "product_id": "ssd_samsung_990pro_2tb",
+   "category": "ssd",
+   "days": 61,
+   "fingerprint": "61:2026-12-14:704490"
+  },
+  {
+   "product_id": "ssd_sandisk_plus_nvme_1tb",
+   "category": "ssd",
+   "days": 64,
+   "fingerprint": "64:2026-12-14:268760"
+  },
+  {
+   "product_id": "ssd_solidigm_p44pro_2tb",
+   "category": "ssd",
+   "days": 67,
+   "fingerprint": "67:2026-12-14:736100"
+  },
+  {
+   "product_id": "ssd_wd_sn850x_1tb",
+   "category": "ssd",
+   "days": 55,
+   "fingerprint": "55:2026-12-14:384380"
+  }
+ ],
+ "updated_at": "2026-12-17T04:44:13.408Z",
+ "requests_this_run": 110,
+ "rebuilt_from_files": 317
+}

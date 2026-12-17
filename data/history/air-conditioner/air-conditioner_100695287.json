@@ -1,0 +1,79 @@
+{
+ "product_id": "air-conditioner_100695287",
+ "name": "롯데하이마트 플럭스 PLX-HAC0725CHWH (기본설치비 포함)",
+ "slug": "plx-hac0725chwh-100695287",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/p/plx-hac0725chwh-100695287",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 8,
+ "summary": {
+  "observed_days": 8,
+  "first_day": "2026-12-04",
+  "last_day": "2026-12-14",
+  "last_low": 668410,
+  "period_low": 641640,
+  "period_high": 697470,
+  "median": 668410,
+  "q1": 661718,
+  "q3": 668410,
+  "trimmed_days": 8,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-12-04",
+   "low": 697470,
+   "high": 697470,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 641640,
+   "high": 641640,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 641640,
+   "high": 641640,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 668410,
+   "high": 668410,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 668410,
+   "high": 668410,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 668410,
+   "high": 668410,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 668410,
+   "high": 668410,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 668410,
+   "high": 668410,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:52.082Z"
+}

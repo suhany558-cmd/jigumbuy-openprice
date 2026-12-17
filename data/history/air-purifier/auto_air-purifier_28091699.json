@@ -1,0 +1,91 @@
+{
+ "product_id": "auto_air-purifier_28091699",
+ "name": "다이슨 빅+콰이엇 포름알데히드 BP04",
+ "slug": "다이슨-빅-콰이엇-포름알데히드-bp04",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EB%B9%85%2B%EC%BD%B0%EC%9D%B4%EC%97%87%20%ED%8F%AC%EB%A6%84%EC%95%8C%EB%8D%B0%ED%9E%88%EB%93%9C%20BP04",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 10,
+ "summary": {
+  "observed_days": 10,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 820690,
+  "period_low": 808120,
+  "period_high": 878230,
+  "median": 823780,
+  "q1": 823780,
+  "q3": 846000,
+  "trimmed_days": 10,
+  "excluded_days": 0,
+  "vs_median_pct": -0.4,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 878230,
+   "high": 878230,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 878230,
+   "high": 878230,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 846000,
+   "high": 846000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 808120,
+   "high": 808120,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 846000,
+   "high": 846000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 823780,
+   "high": 823780,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 823780,
+   "high": 823780,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 823780,
+   "high": 823780,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 823780,
+   "high": 823780,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 820690,
+   "high": 820690,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:27.962Z"
+}

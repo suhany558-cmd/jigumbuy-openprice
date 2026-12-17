@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_116122045",
+ "name": "팅크웨어 아이나비 블루벤트 ACP-1000 PRO",
+ "slug": "팅크웨어-아이나비-블루벤트-acp-1000-pro",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%ED%8C%85%ED%81%AC%EC%9B%A8%EC%96%B4%20%EC%95%84%EC%9D%B4%EB%82%98%EB%B9%84%20%EB%B8%94%EB%A3%A8%EB%B2%A4%ED%8A%B8%20ACP-1000%20PRO",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 90160,
+  "period_low": 90160,
+  "period_high": 90160,
+  "median": 90160,
+  "q1": 90160,
+  "q3": 90160,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 90160,
+   "high": 90160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 90160,
+   "high": 90160,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 90160,
+   "high": 90160,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:18.836Z"
+}

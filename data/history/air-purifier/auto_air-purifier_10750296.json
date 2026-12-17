@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_air-purifier_10750296",
+ "name": "위닉스 타워 프라임 전용 CAF-N0S4 일체형필터",
+ "slug": "위닉스-타워-프라임-전용-caf-n0s4-일체형필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%ED%94%84%EB%9D%BC%EC%9E%84%20%EC%A0%84%EC%9A%A9%20CAF-N0S4%20%EC%9D%BC%EC%B2%B4%ED%98%95%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-17",
+  "last_day": "2026-12-14",
+  "last_low": 76100,
+  "period_low": 74400,
+  "period_high": 76100,
+  "median": 76100,
+  "q1": 75200,
+  "q3": 76100,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-17",
+   "low": 74400,
+   "high": 74400,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 75200,
+   "high": 75200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 75200,
+   "high": 75200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 76100,
+   "high": 76100,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 76100,
+   "high": 76100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 76100,
+   "high": 76100,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 76100,
+   "high": 76100,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:50.872Z"
+}

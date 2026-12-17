@@ -1,0 +1,85 @@
+{
+ "product_id": "auto_air-purifier_9710205",
+ "name": "위닉스 제로 S AZSE430-JWK",
+ "slug": "위닉스-제로-s-azse430-jwk",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EB%A1%9C%20S%20AZSE430-JWK",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 9,
+ "summary": {
+  "observed_days": 9,
+  "first_day": "2026-11-07",
+  "last_day": "2026-12-13",
+  "last_low": 158250,
+  "period_low": 151130,
+  "period_high": 169900,
+  "median": 158250,
+  "q1": 151430,
+  "q3": 165620,
+  "trimmed_days": 9,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-07",
+   "low": 169900,
+   "high": 169900,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-14",
+   "low": 165620,
+   "high": 165620,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-30",
+   "low": 160540,
+   "high": 160540,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 168990,
+   "high": 168990,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-06",
+   "low": 151490,
+   "high": 151490,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 151430,
+   "high": 151430,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 151250,
+   "high": 151250,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 151130,
+   "high": 151130,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 158250,
+   "high": 158250,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:45.649Z"
+}

@@ -1,0 +1,265 @@
+{
+ "product_id": "cooler_aio_titan360_rx_lcd_white",
+ "name": "CORSAIR iCUE LINK TITAN360 RX LCD (화이트)",
+ "slug": "cooler-aio-titan360-rx-lcd-white",
+ "category": "cooler",
+ "url": "https://jigumbuy.com/p/cooler-aio-titan360-rx-lcd-white",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 39,
+ "summary": {
+  "observed_days": 39,
+  "first_day": "2026-10-07",
+  "last_day": "2026-12-14",
+  "last_low": 247600,
+  "period_low": 241736,
+  "period_high": 269000,
+  "median": 249680,
+  "q1": 249670,
+  "q3": 257300,
+  "trimmed_days": 39,
+  "excluded_days": 0,
+  "vs_median_pct": -0.8,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-07",
+   "low": 262890,
+   "high": 262890,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 249690,
+   "high": 262890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-09",
+   "low": 249690,
+   "high": 249690,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 249670,
+   "high": 249670,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 249670,
+   "high": 249670,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-12",
+   "low": 249680,
+   "high": 249680,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 249670,
+   "high": 249680,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 249680,
+   "high": 249680,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 249680,
+   "high": 249680,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 249670,
+   "high": 249670,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-17",
+   "low": 249670,
+   "high": 249670,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 249670,
+   "high": 249670,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 249680,
+   "high": 249680,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 249670,
+   "high": 249670,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-21",
+   "low": 249670,
+   "high": 249680,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-31",
+   "low": 241736,
+   "high": 249650,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 241736,
+   "high": 250690,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 252180,
+   "high": 252180,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 250690,
+   "high": 262900,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 250690,
+   "high": 255930,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 250690,
+   "high": 250690,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-09",
+   "low": 262900,
+   "high": 262900,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 255930,
+   "high": 255930,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 250690,
+   "high": 250690,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 264390,
+   "high": 264390,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 258670,
+   "high": 258670,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-04",
+   "low": 269000,
+   "high": 269000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 247000,
+   "high": 247000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 247000,
+   "high": 247000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 247000,
+   "high": 247600,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-11",
+   "low": 247000,
+   "high": 247600,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 247000,
+   "high": 247000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 247000,
+   "high": 247000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 247600,
+   "high": 247600,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:34.249Z"
+}

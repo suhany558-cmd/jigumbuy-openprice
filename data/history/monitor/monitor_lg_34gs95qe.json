@@ -1,0 +1,355 @@
+{
+ "product_id": "monitor_lg_34gs95qe",
+ "name": "LG 울트라기어 OLED 34GS95QE",
+ "slug": "lg-34gs95qe",
+ "category": "monitor",
+ "url": "https://jigumbuy.com/p/lg-34gs95qe",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 54,
+ "summary": {
+  "observed_days": 54,
+  "first_day": "2026-10-02",
+  "last_day": "2026-12-14",
+  "last_low": 1485510,
+  "period_low": 1476390,
+  "period_high": 2385600,
+  "median": 1509930,
+  "q1": 1509610,
+  "q3": 2332448,
+  "trimmed_days": 54,
+  "excluded_days": 0,
+  "vs_median_pct": -1.6,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-02",
+   "low": 1509850,
+   "high": 1509930,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-03",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-04",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-08",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-09",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-10",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-11",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-12",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-13",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-14",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-15",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 5
+  },
+  {
+   "day": "2026-10-16",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 6
+  },
+  {
+   "day": "2026-10-17",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-19",
+   "low": 1509930,
+   "high": 1509930,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 1509850,
+   "high": 1509890,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-21",
+   "low": 1509830,
+   "high": 1509830,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-22",
+   "low": 1509790,
+   "high": 1509830,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-23",
+   "low": 1509670,
+   "high": 1509770,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 1509590,
+   "high": 1509650,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1509450,
+   "high": 1509570,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1509450,
+   "high": 1514380,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1525830,
+   "high": 1525830,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1525830,
+   "high": 1525830,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1497430,
+   "high": 1525830,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1497450,
+   "high": 1497450,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1497440,
+   "high": 1497460,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1497460,
+   "high": 2350000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-03",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-04",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-05",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 2350000,
+   "high": 2350000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2360750,
+   "high": 2360750,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2311050,
+   "high": 2311050,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2385600,
+   "high": 2385600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2385600,
+   "high": 2385600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 2385600,
+   "high": 2385600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2385600,
+   "high": 2385600,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2385600,
+   "high": 2385600,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2339580,
+   "high": 2339580,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 2014000,
+   "high": 2014000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 1476390,
+   "high": 1476390,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1486030,
+   "high": 1486030,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1485970,
+   "high": 1485970,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1485800,
+   "high": 1485880,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1485740,
+   "high": 1485740,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1485570,
+   "high": 1485640,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1485510,
+   "high": 1485510,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:51.036Z"
+}

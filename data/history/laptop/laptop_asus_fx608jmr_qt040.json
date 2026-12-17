@@ -1,0 +1,259 @@
+{
+ "product_id": "laptop_asus_fx608jmr_qt040",
+ "name": "ASUS TUF Gaming F16 FX608JMR-QT040 · RTX 5060",
+ "slug": "asus-tuf-f16-fx608jmr-qt040",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/asus-tuf-f16-fx608jmr-qt040",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 38,
+ "summary": {
+  "observed_days": 38,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-14",
+  "last_low": 2445000,
+  "period_low": 2200000,
+  "period_high": 2728960,
+  "median": 2445000,
+  "q1": 2276993,
+  "q3": 2445000,
+  "trimmed_days": 38,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-03",
+   "low": 2200000,
+   "high": 2200000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 2200000,
+   "high": 2200000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 2200000,
+   "high": 2200000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-06",
+   "low": 2200000,
+   "high": 2200000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 2249000,
+   "high": 2249000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-22",
+   "low": 2249000,
+   "high": 2249000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-23",
+   "low": 2249000,
+   "high": 2249000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-24",
+   "low": 2249000,
+   "high": 2249000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-25",
+   "low": 2249000,
+   "high": 2249000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-26",
+   "low": 2249000,
+   "high": 2360970,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-27",
+   "low": 2360970,
+   "high": 2360970,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-28",
+   "low": 2360970,
+   "high": 2360970,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 2360970,
+   "high": 2445000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-30",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-07",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 2728960,
+   "high": 2728960,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 2710880,
+   "high": 2710880,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 2710880,
+   "high": 2710880,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-14",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-18",
+   "low": 2728960,
+   "high": 2728960,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-11",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-13",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 2445000,
+   "high": 2445000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:58.300Z"
+}

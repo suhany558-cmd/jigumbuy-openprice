@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_114580779",
+ "name": "위닉스 AGX660W-W0 전용 마이크로집진필터",
+ "slug": "위닉스-agx660w-w0-전용-마이크로집진필터",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20AGX660W-W0%20%EC%A0%84%EC%9A%A9%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%A7%91%EC%A7%84%ED%95%84%ED%84%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-13",
+  "last_low": 31200,
+  "period_low": 31200,
+  "period_high": 31200,
+  "median": 31200,
+  "q1": 31200,
+  "q3": 31200,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 31200,
+   "high": 31200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 31200,
+   "high": 31200,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 31200,
+   "high": 31200,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:17.785Z"
+}

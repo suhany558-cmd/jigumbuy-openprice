@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_13067036",
+ "name": "이한선생활과학 차량용 공기 청정기 MACH 808",
+ "slug": "이한선생활과학-차량용-공기-청정기-mach-808",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9D%B4%ED%95%9C%EC%84%A0%EC%83%9D%ED%99%9C%EA%B3%BC%ED%95%99%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20MACH%20808",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 66510,
+  "period_low": 66510,
+  "period_high": 66510,
+  "median": 66510,
+  "q1": 66510,
+  "q3": 66510,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 66510,
+   "high": 66510,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 66510,
+   "high": 66510,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 66510,
+   "high": 66510,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:31.807Z"
+}

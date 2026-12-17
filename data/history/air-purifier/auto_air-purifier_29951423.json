@@ -1,0 +1,73 @@
+{
+ "product_id": "auto_air-purifier_29951423",
+ "name": "다이슨 퓨리파이어 쿨 오토리액트 TP7A",
+ "slug": "다이슨-퓨리파이어-쿨-오토리액트-tp7a",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%93%A8%EB%A6%AC%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EC%BF%A8%20%EC%98%A4%ED%86%A0%EB%A6%AC%EC%95%A1%ED%8A%B8%20TP7A",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 7,
+ "summary": {
+  "observed_days": 7,
+  "first_day": "2026-11-18",
+  "last_day": "2026-12-14",
+  "last_low": 783680,
+  "period_low": 783680,
+  "period_high": 783680,
+  "median": 783680,
+  "q1": 783680,
+  "q3": 783680,
+  "trimmed_days": 7,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-11-18",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 783680,
+   "high": 783680,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:39.630Z"
+}

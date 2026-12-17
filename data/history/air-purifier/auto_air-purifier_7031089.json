@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_7031089",
+ "name": "JM코리아 100Z 공기 청정기 JM-01",
+ "slug": "jm코리아-100z-공기-청정기-jm-01",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=JM%EC%BD%94%EB%A6%AC%EC%95%84%20100Z%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20JM-01",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 74800,
+  "period_low": 74800,
+  "period_high": 74800,
+  "median": 74800,
+  "q1": 74800,
+  "q3": 74800,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 74800,
+   "high": 74800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 74800,
+   "high": 74800,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 74800,
+   "high": 74800,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:42:55.961Z"
+}

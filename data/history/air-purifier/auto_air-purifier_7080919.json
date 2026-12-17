@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_7080919",
+ "name": "삼성 전자 큐브 94/90/47㎡ 전용 CFX-H170D 필터세트",
+ "slug": "삼성-전자-큐브-94-90-47-전용-cfx-h170d-필터세트",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20%ED%81%90%EB%B8%8C%2094%2F90%2F47%E3%8E%A1%20%EC%A0%84%EC%9A%A9%20CFX-H170D%20%ED%95%84%ED%84%B0%EC%84%B8%ED%8A%B8",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 58259,
+  "period_low": 58259,
+  "period_high": 58259,
+  "median": 58259,
+  "q1": 58259,
+  "q3": 58259,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 58259,
+   "high": 58259,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 58259,
+   "high": 58259,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 58259,
+   "high": 58259,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:40.438Z"
+}

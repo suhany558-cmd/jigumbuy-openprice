@@ -1,0 +1,361 @@
+{
+ "product_id": "case_darkflash_ds900_argb_black",
+ "name": "darkFlash DS900 ARGB 강화유리 (블랙)",
+ "slug": "darkflash-ds900-argb-black",
+ "category": "case",
+ "url": "https://jigumbuy.com/p/darkflash-ds900-argb-black",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 55,
+ "summary": {
+  "observed_days": 55,
+  "first_day": "2026-09-18",
+  "last_day": "2026-12-14",
+  "last_low": 60000,
+  "period_low": 60000,
+  "period_high": 66800,
+  "median": 63530,
+  "q1": 62870,
+  "q3": 64200,
+  "trimmed_days": 55,
+  "excluded_days": 0,
+  "vs_median_pct": -5.6,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-09-18",
+   "low": 62870,
+   "high": 62870,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-19",
+   "low": 62870,
+   "high": 62870,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-20",
+   "low": 62870,
+   "high": 62870,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-21",
+   "low": 62870,
+   "high": 62870,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-22",
+   "low": 62870,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-23",
+   "low": 64200,
+   "high": 64200,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-24",
+   "low": 60450,
+   "high": 60450,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-25",
+   "low": 60450,
+   "high": 60450,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-26",
+   "low": 60450,
+   "high": 60450,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-27",
+   "low": 60450,
+   "high": 60450,
+   "observations": 3
+  },
+  {
+   "day": "2026-09-28",
+   "low": 64200,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-29",
+   "low": 64200,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-09-30",
+   "low": 64200,
+   "high": 64200,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-01",
+   "low": 63530,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-02",
+   "low": 63600,
+   "high": 63600,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-03",
+   "low": 64200,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-04",
+   "low": 64200,
+   "high": 64200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-05",
+   "low": 64200,
+   "high": 64200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-07",
+   "low": 64200,
+   "high": 64200,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-08",
+   "low": 64200,
+   "high": 64200,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-09",
+   "low": 63050,
+   "high": 63050,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-10",
+   "low": 63040,
+   "high": 63040,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-11",
+   "low": 63020,
+   "high": 63040,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-13",
+   "low": 63020,
+   "high": 63020,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-14",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-15",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-16",
+   "low": 63020,
+   "high": 63020,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-17",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-18",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-19",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-20",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 63020,
+   "high": 63020,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-30",
+   "low": 64000,
+   "high": 64000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-31",
+   "low": 64000,
+   "high": 64000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-01",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-02",
+   "low": 64000,
+   "high": 66580,
+   "observations": 8
+  },
+  {
+   "day": "2026-11-03",
+   "low": 64000,
+   "high": 66580,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-04",
+   "low": 66580,
+   "high": 66580,
+   "observations": 5
+  },
+  {
+   "day": "2026-11-05",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-06",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 66580,
+   "high": 66580,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 66580,
+   "high": 66580,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 66800,
+   "high": 66800,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 66580,
+   "high": 66580,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 60000,
+   "high": 60000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 60000,
+   "high": 60000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 60000,
+   "high": 60000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 60000,
+   "high": 60000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 60000,
+   "high": 60000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 60000,
+   "high": 60000,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2026-12-17T04:39:40.615Z"
+}

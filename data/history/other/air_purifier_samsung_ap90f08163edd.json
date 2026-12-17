@@ -1,0 +1,151 @@
+{
+ "product_id": "air_purifier_samsung_ap90f08163edd",
+ "name": "삼성전자 비스포크 큐브 Air 인피니트 라인 AI AP90F08163EDD",
+ "slug": "samsung-ap90f08163edd-123695712",
+ "category": "other",
+ "url": "https://jigumbuy.com/p/samsung-ap90f08163edd-123695712",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 20,
+ "summary": {
+  "observed_days": 20,
+  "first_day": "2026-11-06",
+  "last_day": "2026-12-14",
+  "last_low": 1059000,
+  "period_low": 1016037,
+  "period_high": 1118990,
+  "median": 1089000,
+  "q1": 1059000,
+  "q3": 1115000,
+  "trimmed_days": 20,
+  "excluded_days": 0,
+  "vs_median_pct": -2.8,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-11-06",
+   "low": 1089000,
+   "high": 1089000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-07",
+   "low": 1089000,
+   "high": 1089000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-08",
+   "low": 1089000,
+   "high": 1089000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-10",
+   "low": 1089000,
+   "high": 1089000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-11",
+   "low": 1089000,
+   "high": 1089000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 1114000,
+   "high": 1114000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 1114000,
+   "high": 1114000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 1118990,
+   "high": 1118990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 1118990,
+   "high": 1118990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 1118990,
+   "high": 1118990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-19",
+   "low": 1118990,
+   "high": 1118990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-30",
+   "low": 1016037,
+   "high": 1016037,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 1115000,
+   "high": 1115000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-07",
+   "low": 1115000,
+   "high": 1115000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1059000,
+   "high": 1059000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:48.979Z"
+}

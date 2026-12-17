@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_123695673",
+ "name": "삼성 전자 Infinite AI AP90H03163EGD",
+ "slug": "삼성-전자-infinite-ai-ap90h03163egd",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20Infinite%20AI%20AP90H03163EGD",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 759040,
+  "period_low": 759040,
+  "period_high": 759040,
+  "median": 759040,
+  "q1": 759040,
+  "q3": 759040,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 759040,
+   "high": 759040,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 759040,
+   "high": 759040,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 759040,
+   "high": 759040,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:43:21.957Z"
+}

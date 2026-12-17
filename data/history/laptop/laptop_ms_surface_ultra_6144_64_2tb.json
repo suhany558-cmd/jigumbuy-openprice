@@ -1,0 +1,49 @@
+{
+ "product_id": "laptop_ms_surface_ultra_6144_64_2tb",
+ "name": "Microsoft 서피스 랩탑 울트라 6144코어 · 64GB/2TB",
+ "slug": "microsoft-surface-laptop-ultra-6144-64gb-2tb",
+ "category": "laptop",
+ "url": "https://jigumbuy.com/p/microsoft-surface-laptop-ultra-6144-64gb-2tb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-10-20",
+  "last_day": "2026-11-02",
+  "last_low": 8137000,
+  "period_low": 8137000,
+  "period_high": 8137000,
+  "median": 8137000,
+  "q1": 8137000,
+  "q3": 8137000,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-10-20",
+   "low": 8137000,
+   "high": 8137000,
+   "observations": 1
+  },
+  {
+   "day": "2026-10-21",
+   "low": 8137000,
+   "high": 8137000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 8137000,
+   "high": 8137000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:40:14.939Z"
+}

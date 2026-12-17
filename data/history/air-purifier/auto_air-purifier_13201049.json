@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_13201049",
+ "name": "알로코리아 차량용 공기 청정기 A8S",
+ "slug": "알로코리아-차량용-공기-청정기-a8s",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%95%8C%EB%A1%9C%EC%BD%94%EB%A6%AC%EC%95%84%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0%20A8S",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-10",
+  "last_day": "2026-12-14",
+  "last_low": 49000,
+  "period_low": 49000,
+  "period_high": 59900,
+  "median": 59900,
+  "q1": 54450,
+  "q3": 59900,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -18.2,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-10",
+   "low": 59900,
+   "high": 59900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-12",
+   "low": 59900,
+   "high": 59900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-14",
+   "low": 49000,
+   "high": 49000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-17T04:41:17.458Z"
+}
