@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_11921662",
+ "name": "3단 듀얼 차량용 트윈 카팬 선풍기",
+ "slug": "3단-듀얼-차량용-트윈-카팬-선풍기",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=3%EB%8B%A8%20%EB%93%80%EC%96%BC%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%ED%8A%B8%EC%9C%88%20%EC%B9%B4%ED%8C%AC%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 12860,
+  "period_low": 12860,
+  "period_high": 12860,
+  "median": 12860,
+  "q1": 12860,
+  "q3": 12860,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 12860,
+   "high": 12860,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:56.721Z"
+}

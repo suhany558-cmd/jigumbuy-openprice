@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_10683807",
+ "name": "뉴앤핫 켈리마 차량용 선풍기 R8037",
+ "slug": "뉴앤핫-켈리마-차량용-선풍기-r8037",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EB%89%B4%EC%95%A4%ED%95%AB%20%EC%BC%88%EB%A6%AC%EB%A7%88%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20R8037",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 16700,
+  "period_low": 16700,
+  "period_high": 16700,
+  "median": 16700,
+  "q1": 16700,
+  "q3": 16700,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 16700,
+   "high": 16700,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:53.887Z"
+}

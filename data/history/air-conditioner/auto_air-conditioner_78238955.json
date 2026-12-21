@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-conditioner_78238955",
+ "name": "삼성전자 무풍 에어컨 콤보 AR60F07C12WS",
+ "slug": "삼성전자-무풍-에어컨-콤보-ar60f07c12ws",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%BD%A4%EB%B3%B4%20AR60F07C12WS",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 945520,
+  "period_low": 945520,
+  "period_high": 945520,
+  "median": 945520,
+  "q1": 945520,
+  "q3": 945520,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 945520,
+   "high": 945520,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:49:46.051Z"
+}

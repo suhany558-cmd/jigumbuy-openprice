@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-conditioner_65352326",
+ "name": "삼성전자 무풍 에어컨 프리미엄 AC145BS4PHH7SY",
+ "slug": "삼성전자-무풍-에어컨-프리미엄-ac145bs4phh7sy",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20AC145BS4PHH7SY",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 2668490,
+  "period_low": 2668490,
+  "period_high": 2668490,
+  "median": 2668490,
+  "q1": 2668490,
+  "q3": 2668490,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 2668490,
+   "high": 2668490,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:52.476Z"
+}

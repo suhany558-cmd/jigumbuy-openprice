@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_19730444",
+ "name": "리예코퍼레이션 허리케인 차량용 선풍기 R-8037",
+ "slug": "리예코퍼레이션-허리케인-차량용-선풍기-r-8037",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EB%A6%AC%EC%98%88%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%ED%97%88%EB%A6%AC%EC%BC%80%EC%9D%B8%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20R-8037",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 13270,
+  "period_low": 13270,
+  "period_high": 13270,
+  "median": 13270,
+  "q1": 13270,
+  "q3": 13270,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 13270,
+   "high": 13270,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:48.199Z"
+}

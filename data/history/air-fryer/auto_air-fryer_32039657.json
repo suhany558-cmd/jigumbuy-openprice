@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fryer_32039657",
+ "name": "샤크닌자 닌자 푸디 맥스 스마트 에어 그릴 AG551KR",
+ "slug": "샤크닌자-닌자-푸디-맥스-스마트-에어-그릴-ag551kr",
+ "category": "air-fryer",
+ "url": "https://jigumbuy.com/search?q=%EC%83%A4%ED%81%AC%EB%8B%8C%EC%9E%90%20%EB%8B%8C%EC%9E%90%20%ED%91%B8%EB%94%94%20%EB%A7%A5%EC%8A%A4%20%EC%8A%A4%EB%A7%88%ED%8A%B8%20%EC%97%90%EC%96%B4%20%EA%B7%B8%EB%A6%B4%20AG551KR",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 338660,
+  "period_low": 338660,
+  "period_high": 338660,
+  "median": 338660,
+  "q1": 338660,
+  "q3": 338660,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 338660,
+   "high": 338660,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:49:53.126Z"
+}

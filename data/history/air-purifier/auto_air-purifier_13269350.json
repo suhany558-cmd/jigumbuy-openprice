@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_13269350",
+ "name": "이온키니 2in1 음이온 미니 공기 청정기",
+ "slug": "이온키니-2in1-음이온-미니-공기-청정기",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=%EC%9D%B4%EC%98%A8%ED%82%A4%EB%8B%88%202in1%20%EC%9D%8C%EC%9D%B4%EC%98%A8%20%EB%AF%B8%EB%8B%88%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-19",
+  "last_day": "2026-12-22",
+  "last_low": 41300,
+  "period_low": 41300,
+  "period_high": 41560,
+  "median": 41560,
+  "q1": 41430,
+  "q3": 41560,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": -0.6,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-19",
+   "low": 41560,
+   "high": 41560,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-20",
+   "low": 41560,
+   "high": 41560,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-22",
+   "low": 41300,
+   "high": 41300,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:50:21.397Z"
+}

@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_119357609",
+ "name": "셉터 흡착식 차량 트윈 선풍기 거치대",
+ "slug": "셉터-흡착식-차량-트윈-선풍기-거치대",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EC%85%89%ED%84%B0%20%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%20%ED%8A%B8%EC%9C%88%20%EC%84%A0%ED%92%8D%EA%B8%B0%20%EA%B1%B0%EC%B9%98%EB%8C%80",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 15680,
+  "period_low": 15680,
+  "period_high": 15680,
+  "median": 15680,
+  "q1": 15680,
+  "q3": 15680,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 15680,
+   "high": 15680,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:58.139Z"
+}

@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_11921398",
+ "name": "아이엠듀 차량용 슈퍼 에어 써큘레이터 선풍기 카팬",
+ "slug": "아이엠듀-차량용-슈퍼-에어-써큘레이터-선풍기-카팬",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%97%A0%EB%93%80%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%8A%88%ED%8D%BC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20%EC%84%A0%ED%92%8D%EA%B8%B0%20%EC%B9%B4%ED%8C%AC",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 17890,
+  "period_low": 17890,
+  "period_high": 17890,
+  "median": 17890,
+  "q1": 17890,
+  "q3": 17890,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 17890,
+   "high": 17890,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:22.643Z"
+}

@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_19869086",
+ "name": "트랜디 오싹 차량용 헤드레스트 선풍기",
+ "slug": "트랜디-오싹-차량용-헤드레스트-선풍기",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%ED%8A%B8%EB%9E%9C%EB%94%94%20%EC%98%A4%EC%8B%B9%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%ED%97%A4%EB%93%9C%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 13250,
+  "period_low": 13250,
+  "period_high": 13250,
+  "median": 13250,
+  "q1": 13250,
+  "q3": 13250,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 13250,
+   "high": 13250,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:25.468Z"
+}

@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_123436774",
+ "name": "LG 전자 퓨리케어 360˚ 플러스 AS185DWWD",
+ "slug": "lg-전자-퓨리케어-360-플러스-as185dwwd",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20360%CB%9A%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20AS185DWWD",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-19",
+  "last_day": "2026-12-22",
+  "last_low": 582660,
+  "period_low": 582660,
+  "period_high": 582660,
+  "median": 582660,
+  "q1": 582660,
+  "q3": 582660,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-19",
+   "low": 582660,
+   "high": 582660,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-20",
+   "low": 582660,
+   "high": 582660,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-22",
+   "low": 582660,
+   "high": 582660,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:50:10.056Z"
+}

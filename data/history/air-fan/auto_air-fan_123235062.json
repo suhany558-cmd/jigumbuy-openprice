@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_123235062",
+ "name": "스타일리스 에어 핏 써큘레이터 SSF-12RB",
+ "slug": "스타일리스-에어-핏-써큘레이터-ssf-12rb",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A6%AC%EC%8A%A4%20%EC%97%90%EC%96%B4%20%ED%95%8F%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20SSF-12RB",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 88000,
+  "period_low": 88000,
+  "period_high": 88000,
+  "median": 88000,
+  "q1": 88000,
+  "q3": 88000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 88000,
+   "high": 88000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:59.577Z"
+}

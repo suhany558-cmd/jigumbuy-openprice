@@ -9,47 +9,23 @@
  "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
  "currency": "KRW",
  "price_includes_shipping": true,
- "observed_days": 55,
+ "observed_days": 51,
  "summary": {
-  "observed_days": 55,
-  "first_day": "2026-09-18",
-  "last_day": "2026-12-14",
-  "last_low": 60000,
-  "period_low": 60000,
+  "observed_days": 51,
+  "first_day": "2026-09-22",
+  "last_day": "2026-12-21",
+  "last_low": 58600,
+  "period_low": 58600,
   "period_high": 66800,
-  "median": 63530,
-  "q1": 62870,
-  "q3": 64200,
-  "trimmed_days": 55,
+  "median": 64000,
+  "q1": 63020,
+  "q3": 65390,
+  "trimmed_days": 51,
   "excluded_days": 0,
-  "vs_median_pct": -5.6,
+  "vs_median_pct": -8.4,
   "at_period_low": true
  },
  "history": [
-  {
-   "day": "2026-09-18",
-   "low": 62870,
-   "high": 62870,
-   "observations": 2
-  },
-  {
-   "day": "2026-09-19",
-   "low": 62870,
-   "high": 62870,
-   "observations": 2
-  },
-  {
-   "day": "2026-09-20",
-   "low": 62870,
-   "high": 62870,
-   "observations": 3
-  },
-  {
-   "day": "2026-09-21",
-   "low": 62870,
-   "high": 62870,
-   "observations": 2
-  },
   {
    "day": "2026-09-22",
    "low": 62870,
@@ -321,12 +297,6 @@
    "observations": 1
   },
   {
-   "day": "2026-12-09",
-   "low": 60000,
-   "high": 60000,
-   "observations": 1
-  },
-  {
    "day": "2026-12-10",
    "low": 60000,
    "high": 60000,
@@ -339,23 +309,29 @@
    "observations": 2
   },
   {
-   "day": "2026-12-12",
-   "low": 60000,
-   "high": 60000,
-   "observations": 1
-  },
-  {
-   "day": "2026-12-13",
-   "low": 60000,
-   "high": 60000,
-   "observations": 1
-  },
-  {
    "day": "2026-12-14",
    "low": 60000,
    "high": 60000,
    "observations": 2
+  },
+  {
+   "day": "2026-12-19",
+   "low": 63570,
+   "high": 63570,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-20",
+   "low": 63570,
+   "high": 63570,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-21",
+   "low": 58600,
+   "high": 62290,
+   "observations": 2
   }
  ],
- "updated_at": "2026-12-17T04:39:40.615Z"
+ "updated_at": "2026-12-21T19:48:09.705Z"
 }

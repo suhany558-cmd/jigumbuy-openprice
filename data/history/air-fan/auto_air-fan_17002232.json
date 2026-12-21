@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_17002232",
+ "name": "바모코리아 타이어 서큘레이터 MSF-T15",
+ "slug": "바모코리아-타이어-서큘레이터-msf-t15",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EB%B0%94%EB%AA%A8%EC%BD%94%EB%A6%AC%EC%95%84%20%ED%83%80%EC%9D%B4%EC%96%B4%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20MSF-T15",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 15200,
+  "period_low": 15200,
+  "period_high": 15200,
+  "median": 15200,
+  "q1": 15200,
+  "q3": 15200,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 15200,
+   "high": 15200,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:15.182Z"
+}

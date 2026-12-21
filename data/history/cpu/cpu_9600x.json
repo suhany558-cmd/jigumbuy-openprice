@@ -12,44 +12,20 @@
  "observed_days": 60,
  "summary": {
   "observed_days": 60,
-  "first_day": "2026-09-18",
-  "last_day": "2026-12-14",
-  "last_low": 241500,
+  "first_day": "2026-09-22",
+  "last_day": "2026-12-21",
+  "last_low": 255740,
   "period_low": 239000,
-  "period_high": 274250,
-  "median": 266800,
-  "q1": 260920,
+  "period_high": 271650,
+  "median": 264520,
+  "q1": 260280,
   "q3": 269690,
   "trimmed_days": 60,
   "excluded_days": 0,
-  "vs_median_pct": -9.5,
+  "vs_median_pct": -3.3,
   "at_period_low": false
  },
  "history": [
-  {
-   "day": "2026-09-18",
-   "low": 273520,
-   "high": 274250,
-   "observations": 4
-  },
-  {
-   "day": "2026-09-19",
-   "low": 273520,
-   "high": 273520,
-   "observations": 2
-  },
-  {
-   "day": "2026-09-20",
-   "low": 273520,
-   "high": 273520,
-   "observations": 2
-  },
-  {
-   "day": "2026-09-21",
-   "low": 271660,
-   "high": 273520,
-   "observations": 2
-  },
   {
    "day": "2026-09-22",
    "low": 271650,
@@ -385,7 +361,31 @@
    "low": 241500,
    "high": 241500,
    "observations": 1
+  },
+  {
+   "day": "2026-12-18",
+   "low": 239000,
+   "high": 254050,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-19",
+   "low": 254440,
+   "high": 254440,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-20",
+   "low": 259300,
+   "high": 259300,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-21",
+   "low": 255740,
+   "high": 259220,
+   "observations": 2
   }
  ],
- "updated_at": "2026-12-17T04:38:15.387Z"
+ "updated_at": "2026-12-21T19:46:10.709Z"
 }

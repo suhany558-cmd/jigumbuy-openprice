@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_124588098",
+ "name": "메타 어드밴처러 리사에디션 문라이트스카이/블러시 렌즈",
+ "slug": "메타-어드밴처러-리사에디션-문라이트스카이-블러시-렌즈",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%EB%A6%AC%EC%82%AC%EC%97%90%EB%94%94%EC%85%98%20%EB%AC%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4%2F%EB%B8%94%EB%9F%AC%EC%8B%9C%20%EB%A0%8C%EC%A6%88",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 640000,
+  "period_low": 640000,
+  "period_high": 640000,
+  "median": 640000,
+  "q1": 640000,
+  "q3": 640000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 640000,
+   "high": 640000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:49.333Z"
+}

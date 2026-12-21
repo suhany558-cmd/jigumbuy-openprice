@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_125016503",
+ "name": "메타 어드밴처러 클래식 토터스/투명",
+ "slug": "메타-어드밴처러-클래식-토터스-투명",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%ED%86%A0%ED%84%B0%EC%8A%A4%2F%ED%88%AC%EB%AA%85",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 408000,
+  "period_low": 408000,
+  "period_high": 408000,
+  "median": 408000,
+  "q1": 408000,
+  "q3": 408000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 408000,
+   "high": 408000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:34.954Z"
+}

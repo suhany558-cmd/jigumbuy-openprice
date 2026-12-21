@@ -9,18 +9,18 @@
  "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
  "currency": "KRW",
  "price_includes_shipping": true,
- "observed_days": 3,
+ "observed_days": 6,
  "summary": {
-  "observed_days": 3,
+  "observed_days": 6,
   "first_day": "2026-12-10",
-  "last_day": "2026-12-14",
+  "last_day": "2026-12-21",
   "last_low": 78000,
   "period_low": 78000,
   "period_high": 78000,
   "median": 78000,
   "q1": 78000,
   "q3": 78000,
-  "trimmed_days": 3,
+  "trimmed_days": 6,
   "excluded_days": 0,
   "vs_median_pct": 0,
   "at_period_low": true
@@ -43,7 +43,25 @@
    "low": 78000,
    "high": 78000,
    "observations": 1
+  },
+  {
+   "day": "2026-12-18",
+   "low": 78000,
+   "high": 78000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-19",
+   "low": 78000,
+   "high": 78000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-21",
+   "low": 78000,
+   "high": 78000,
+   "observations": 1
   }
  ],
- "updated_at": "2026-12-17T04:41:13.293Z"
+ "updated_at": "2026-12-21T19:50:15.705Z"
 }

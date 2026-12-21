@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-conditioner_27637469",
+ "name": "삼성전자 무풍 에어컨 AC110CS4FBH2SS",
+ "slug": "삼성전자-무풍-에어컨-ac110cs4fbh2ss",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20AC110CS4FBH2SS",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 3369880,
+  "period_low": 3369880,
+  "period_high": 3369880,
+  "median": 3369880,
+  "q1": 3369880,
+  "q3": 3369880,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 3369880,
+   "high": 3369880,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:19.819Z"
+}

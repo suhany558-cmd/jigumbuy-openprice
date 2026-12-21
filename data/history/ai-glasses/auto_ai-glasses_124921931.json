@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_124921931",
+ "name": "이븐 리얼리티스 G2 AI글래스 A타입",
+ "slug": "이븐-리얼리티스-g2-ai글래스-a타입",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/search?q=%EC%9D%B4%EB%B8%90%20%EB%A6%AC%EC%96%BC%EB%A6%AC%ED%8B%B0%EC%8A%A4%20G2%20AI%EA%B8%80%EB%9E%98%EC%8A%A4%20A%ED%83%80%EC%9E%85",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 1099000,
+  "period_low": 1099000,
+  "period_high": 1099000,
+  "median": 1099000,
+  "q1": 1099000,
+  "q3": 1099000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 1099000,
+   "high": 1099000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:53:20.717Z"
+}

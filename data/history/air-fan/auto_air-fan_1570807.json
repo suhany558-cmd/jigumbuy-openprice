@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_1570807",
+ "name": "아이앤알 에코 유리흡착식 차량용 선풍기",
+ "slug": "아이앤알-에코-유리흡착식-차량용-선풍기",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%95%A4%EC%95%8C%20%EC%97%90%EC%BD%94%20%EC%9C%A0%EB%A6%AC%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 22320,
+  "period_low": 22320,
+  "period_high": 22320,
+  "median": 22320,
+  "q1": 22320,
+  "q3": 22320,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 22320,
+   "high": 22320,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:02.425Z"
+}

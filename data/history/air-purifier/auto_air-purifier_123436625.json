@@ -1,0 +1,49 @@
+{
+ "product_id": "auto_air-purifier_123436625",
+ "name": "LG 전자 오브제컬렉션 퓨리케어 AI 360˚ M5 AS206NSHA",
+ "slug": "lg-전자-오브제컬렉션-퓨리케어-ai-360-m5-as206nsha",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20AI%20360%CB%9A%20M5%20AS206NSHA",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 3,
+ "summary": {
+  "observed_days": 3,
+  "first_day": "2026-12-19",
+  "last_day": "2026-12-22",
+  "last_low": 995400,
+  "period_low": 995400,
+  "period_high": 995400,
+  "median": 995400,
+  "q1": 995400,
+  "q3": 995400,
+  "trimmed_days": 3,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-19",
+   "low": 995400,
+   "high": 995400,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-20",
+   "low": 995400,
+   "high": 995400,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-22",
+   "low": 995400,
+   "high": 995400,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:50:07.234Z"
+}

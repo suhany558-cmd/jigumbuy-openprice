@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_124805566",
+ "name": "바이미 블랙핑크 에어 써큘레이터 F203B",
+ "slug": "바이미-블랙핑크-에어-써큘레이터-f203b",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%EB%B0%94%EC%9D%B4%EB%AF%B8%20%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20F203B",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 10570,
+  "period_low": 10570,
+  "period_high": 10570,
+  "median": 10570,
+  "q1": 10570,
+  "q3": 10570,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 10570,
+   "high": 10570,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:00.992Z"
+}

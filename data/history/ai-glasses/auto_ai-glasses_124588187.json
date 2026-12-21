@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_124588187",
+ "name": "메타 퓨리 레이싱 그린/라이트블루 애틀랜틱",
+ "slug": "메타-퓨리-레이싱-그린-라이트블루-애틀랜틱",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%ED%93%A8%EB%A6%AC%20%EB%A0%88%EC%9D%B4%EC%8B%B1%20%EA%B7%B8%EB%A6%B0%2F%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%B8%94%EB%A3%A8%20%EC%95%A0%ED%8B%80%EB%9E%9C%ED%8B%B1",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 408000,
+  "period_low": 408000,
+  "period_high": 408000,
+  "median": 408000,
+  "q1": 408000,
+  "q3": 408000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 408000,
+   "high": 408000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:33.545Z"
+}

@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fryer_20557439",
+ "name": "린나이 에어 오븐 RCD-300",
+ "slug": "린나이-에어-오븐-rcd-300",
+ "category": "air-fryer",
+ "url": "https://jigumbuy.com/search?q=%EB%A6%B0%EB%82%98%EC%9D%B4%20%EC%97%90%EC%96%B4%20%EC%98%A4%EB%B8%90%20RCD-300",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 207000,
+  "period_low": 207000,
+  "period_high": 207000,
+  "median": 207000,
+  "q1": 207000,
+  "q3": 207000,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 207000,
+   "high": 207000,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:49:51.711Z"
+}

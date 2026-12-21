@@ -9,47 +9,23 @@
  "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
  "currency": "KRW",
  "price_includes_shipping": true,
- "observed_days": 60,
+ "observed_days": 55,
  "summary": {
-  "observed_days": 60,
-  "first_day": "2026-09-18",
-  "last_day": "2026-12-14",
-  "last_low": 324000,
-  "period_low": 324000,
+  "observed_days": 55,
+  "first_day": "2026-09-22",
+  "last_day": "2026-12-21",
+  "last_low": 375000,
+  "period_low": 331170,
   "period_high": 392520,
-  "median": 354050,
-  "q1": 339468,
-  "q3": 360088,
-  "trimmed_days": 60,
+  "median": 357000,
+  "q1": 347720,
+  "q3": 363410,
+  "trimmed_days": 55,
   "excluded_days": 0,
-  "vs_median_pct": -8.5,
-  "at_period_low": true
+  "vs_median_pct": 5,
+  "at_period_low": false
  },
  "history": [
-  {
-   "day": "2026-09-18",
-   "low": 350000,
-   "high": 350000,
-   "observations": 1
-  },
-  {
-   "day": "2026-09-19",
-   "low": 339470,
-   "high": 344190,
-   "observations": 2
-  },
-  {
-   "day": "2026-09-20",
-   "low": 344180,
-   "high": 344190,
-   "observations": 3
-  },
-  {
-   "day": "2026-09-21",
-   "low": 344180,
-   "high": 344180,
-   "observations": 1
-  },
   {
    "day": "2026-09-22",
    "low": 339470,
@@ -357,35 +333,29 @@
    "observations": 1
   },
   {
-   "day": "2026-12-10",
-   "low": 324000,
-   "high": 324000,
+   "day": "2026-12-18",
+   "low": 375000,
+   "high": 375000,
    "observations": 1
   },
   {
-   "day": "2026-12-11",
-   "low": 324000,
-   "high": 324000,
+   "day": "2026-12-19",
+   "low": 375000,
+   "high": 375000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-20",
+   "low": 375000,
+   "high": 375000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-21",
+   "low": 375000,
+   "high": 375000,
    "observations": 2
-  },
-  {
-   "day": "2026-12-12",
-   "low": 324000,
-   "high": 324000,
-   "observations": 1
-  },
-  {
-   "day": "2026-12-13",
-   "low": 324000,
-   "high": 324000,
-   "observations": 1
-  },
-  {
-   "day": "2026-12-14",
-   "low": 324000,
-   "high": 324000,
-   "observations": 1
   }
  ],
- "updated_at": "2026-12-17T04:39:05.224Z"
+ "updated_at": "2026-12-21T19:47:21.389Z"
 }

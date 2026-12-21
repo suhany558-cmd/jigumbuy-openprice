@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_ai-glasses_125015942",
+ "name": "메타 레이밴 웨이페어러 2세대 그레이/사파이어 변색",
+ "slug": "메타-레이밴-웨이페어러-2세대-그레이-사파이어-변색",
+ "category": "ai-glasses",
+ "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EA%B7%B8%EB%A0%88%EC%9D%B4%2F%EC%82%AC%ED%8C%8C%EC%9D%B4%EC%96%B4%20%EB%B3%80%EC%83%89",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 577130,
+  "period_low": 577130,
+  "period_high": 577130,
+  "median": 577130,
+  "q1": 577130,
+  "q3": 577130,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 577130,
+   "high": 577130,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:51:51.042Z"
+}

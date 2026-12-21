@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-fan_14803565",
+ "name": "파보니 쿨링팬 차량용 선풍기",
+ "slug": "파보니-쿨링팬-차량용-선풍기",
+ "category": "air-fan",
+ "url": "https://jigumbuy.com/search?q=%ED%8C%8C%EB%B3%B4%EB%8B%88%20%EC%BF%A8%EB%A7%81%ED%8C%AC%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "last_low": 12420,
+  "period_low": 12420,
+  "period_high": 12420,
+  "median": 12420,
+  "q1": 12420,
+  "q3": 12420,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-21",
+   "low": 12420,
+   "high": 12420,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2026-12-21T19:52:39.206Z"
+}
