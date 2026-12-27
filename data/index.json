@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T16:54:52.569Z",
- "generated_at_kst": "2026-12-28T01:54:52.569+09:00",
+ "generated_at": "2026-12-27T22:08:24.866Z",
+ "generated_at_kst": "2026-12-28T07:08:24.866+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -8,7 +8,7 @@
  "currency": "KRW",
  "price_includes_shipping": true,
  "price_note": "판매처에서 확인한 배송비 포함 확인가입니다. 쿠폰·카드·재고에 따라 결제 금액은 달라집니다.",
- "count": 892,
+ "count": 893,
  "products": [
   {
    "product_id": "auto_actioncam_122697133",
@@ -515,16 +515,16 @@
    "offer_count": 7
   },
   {
-   "product_id": "auto_ai-glasses_125016110",
-   "name": "메타 레이밴 웨이페어러 2세대 매트블랙/그라데이션 그래파이트 편광",
+   "product_id": "auto_ai-glasses_125015571",
+   "name": "메타 레이밴 스카일러 2세대 피치/브라운 변색",
    "category": "ai-glasses",
    "brand": "",
-   "pcode": "125016110",
-   "slug": "메타-레이밴-웨이페어러-2세대-매트블랙-그라데이션-그래파이트-편광",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EB%A7%A4%ED%8A%B8%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98%20%EA%B7%B8%EB%9E%98%ED%8C%8C%EC%9D%B4%ED%8A%B8%20%ED%8E%B8%EA%B4%91",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125016110",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125016110",
-   "price_krw": 527250,
+   "pcode": "125015571",
+   "slug": "메타-레이밴-스카일러-2세대-피치-브라운-변색",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%8A%A4%EC%B9%B4%EC%9D%BC%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%ED%94%BC%EC%B9%98%2F%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EB%B3%80%EC%83%89",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125015571",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125015571",
+   "price_krw": 577130,
    "observed_day": "2026-12-26",
    "offer_count": 6
   },
@@ -543,16 +543,16 @@
    "offer_count": 6
   },
   {
-   "product_id": "auto_ai-glasses_125015571",
-   "name": "메타 레이밴 스카일러 2세대 피치/브라운 변색",
+   "product_id": "auto_ai-glasses_125016110",
+   "name": "메타 레이밴 웨이페어러 2세대 매트블랙/그라데이션 그래파이트 편광",
    "category": "ai-glasses",
    "brand": "",
-   "pcode": "125015571",
-   "slug": "메타-레이밴-스카일러-2세대-피치-브라운-변색",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%8A%A4%EC%B9%B4%EC%9D%BC%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%ED%94%BC%EC%B9%98%2F%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EB%B3%80%EC%83%89",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125015571",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125015571",
-   "price_krw": 577130,
+   "pcode": "125016110",
+   "slug": "메타-레이밴-웨이페어러-2세대-매트블랙-그라데이션-그래파이트-편광",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EB%A7%A4%ED%8A%B8%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98%20%EA%B7%B8%EB%9E%98%ED%8C%8C%EC%9D%B4%ED%8A%B8%20%ED%8E%B8%EA%B4%91",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125016110",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125016110",
+   "price_krw": 527250,
    "observed_day": "2026-12-26",
    "offer_count": 6
   },
@@ -571,6 +571,20 @@
    "offer_count": 5
   },
   {
+   "product_id": "auto_ai-glasses_124588037",
+   "name": "메타 카프리 리사 에디션 이클립스/그레이 렌즈",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588037",
+   "slug": "메타-카프리-리사-에디션-이클립스-그레이-렌즈",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%B9%B4%ED%94%84%EB%A6%AC%20%EB%A6%AC%EC%82%AC%20%EC%97%90%EB%94%94%EC%85%98%20%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4%2F%EA%B7%B8%EB%A0%88%EC%9D%B4%20%EB%A0%8C%EC%A6%88",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588037",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588037",
+   "price_krw": 640000,
+   "observed_day": "2026-12-28",
+   "offer_count": 4
+  },
+  {
    "product_id": "auto_ai-glasses_124951323",
    "name": "오클리 메타 하우스틴 블랙/애머시스트 변색",
    "category": "ai-glasses",
@@ -582,48 +596,6 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124951323",
    "price_krw": 659630,
    "observed_day": "2026-12-26",
-   "offer_count": 4
-  },
-  {
-   "product_id": "auto_ai-glasses_124588110",
-   "name": "메타 어드밴처러 클래식 블랙/ 그레이 편광",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588110",
-   "slug": "메타-어드밴처러-클래식-블랙-그레이-편광",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%20%EA%B7%B8%EB%A0%88%EC%9D%B4%20%ED%8E%B8%EA%B4%91",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588110",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588110",
-   "price_krw": 446250,
-   "observed_day": "2026-12-26",
-   "offer_count": 4
-  },
-  {
-   "product_id": "auto_ai-glasses_124588031",
-   "name": "메타 노바 클래식 블랙/그레이 편광",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588031",
-   "slug": "메타-노바-클래식-블랙-그레이-편광",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%85%B8%EB%B0%94%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A0%88%EC%9D%B4%20%ED%8E%B8%EA%B4%91",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588031",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588031",
-   "price_krw": 446250,
-   "observed_day": "2026-12-26",
-   "offer_count": 4
-  },
-  {
-   "product_id": "auto_ai-glasses_124569200",
-   "name": "메타 레이밴 에비에이터 3세대 샤이니블랙/그래파이트그린 변색",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124569200",
-   "slug": "메타-레이밴-에비에이터-3세대-샤이니블랙-그래파이트그린-변색",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%97%90%EB%B9%84%EC%97%90%EC%9D%B4%ED%84%B0%203%EC%84%B8%EB%8C%80%20%EC%83%A4%EC%9D%B4%EB%8B%88%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%9E%98%ED%8C%8C%EC%9D%B4%ED%8A%B8%EA%B7%B8%EB%A6%B0%20%EB%B3%80%EC%83%89",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124569200",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124569200",
-   "price_krw": 0,
-   "observed_day": "2026-11-17",
    "offer_count": 4
   },
   {
@@ -655,73 +627,59 @@
    "offer_count": 4
   },
   {
-   "product_id": "auto_ai-glasses_125016503",
-   "name": "메타 어드밴처러 클래식 토터스/투명",
+   "product_id": "auto_ai-glasses_124569200",
+   "name": "메타 레이밴 에비에이터 3세대 샤이니블랙/그래파이트그린 변색",
    "category": "ai-glasses",
    "brand": "",
-   "pcode": "125016503",
-   "slug": "메타-어드밴처러-클래식-토터스-투명",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%ED%86%A0%ED%84%B0%EC%8A%A4%2F%ED%88%AC%EB%AA%85",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125016503",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125016503",
+   "pcode": "124569200",
+   "slug": "메타-레이밴-에비에이터-3세대-샤이니블랙-그래파이트그린-변색",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%97%90%EB%B9%84%EC%97%90%EC%9D%B4%ED%84%B0%203%EC%84%B8%EB%8C%80%20%EC%83%A4%EC%9D%B4%EB%8B%88%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%9E%98%ED%8C%8C%EC%9D%B4%ED%8A%B8%EA%B7%B8%EB%A6%B0%20%EB%B3%80%EC%83%89",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124569200",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124569200",
+   "price_krw": 0,
+   "observed_day": "2026-11-17",
+   "offer_count": 4
+  },
+  {
+   "product_id": "auto_ai-glasses_124588110",
+   "name": "메타 어드밴처러 클래식 블랙/ 그레이 편광",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588110",
+   "slug": "메타-어드밴처러-클래식-블랙-그레이-편광",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%20%EA%B7%B8%EB%A0%88%EC%9D%B4%20%ED%8E%B8%EA%B4%91",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588110",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588110",
+   "price_krw": 446250,
+   "observed_day": "2026-12-26",
+   "offer_count": 4
+  },
+  {
+   "product_id": "auto_ai-glasses_124588031",
+   "name": "메타 노바 클래식 블랙/그레이 편광",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588031",
+   "slug": "메타-노바-클래식-블랙-그레이-편광",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%85%B8%EB%B0%94%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A0%88%EC%9D%B4%20%ED%8E%B8%EA%B4%91",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588031",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588031",
+   "price_krw": 446250,
+   "observed_day": "2026-12-26",
+   "offer_count": 4
+  },
+  {
+   "product_id": "auto_ai-glasses_124588088",
+   "name": "메타 어드밴처러 클래식 토터스/브라운 렌즈",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588088",
+   "slug": "메타-어드밴처러-클래식-토터스-브라운-렌즈",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%ED%86%A0%ED%84%B0%EC%8A%A4%2F%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EB%A0%8C%EC%A6%88",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588088",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588088",
    "price_krw": 408000,
-   "observed_day": "2026-12-26",
-   "offer_count": 3
-  },
-  {
-   "product_id": "auto_ai-glasses_124588187",
-   "name": "메타 퓨리 레이싱 그린/라이트블루 애틀랜틱",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588187",
-   "slug": "메타-퓨리-레이싱-그린-라이트블루-애틀랜틱",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%ED%93%A8%EB%A6%AC%20%EB%A0%88%EC%9D%B4%EC%8B%B1%20%EA%B7%B8%EB%A6%B0%2F%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%B8%94%EB%A3%A8%20%EC%95%A0%ED%8B%80%EB%9E%9C%ED%8B%B1",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588187",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588187",
-   "price_krw": 408000,
-   "observed_day": "2026-12-26",
-   "offer_count": 3
-  },
-  {
-   "product_id": "auto_ai-glasses_124588106",
-   "name": "메타 어드밴처러 클래식 블랙/그레이 변색",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588106",
-   "slug": "메타-어드밴처러-클래식-블랙-그레이-변색",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A0%88%EC%9D%B4%20%EB%B3%80%EC%83%89",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588106",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588106",
-   "price_krw": 514250,
-   "observed_day": "2026-12-26",
-   "offer_count": 3
-  },
-  {
-   "product_id": "auto_ai-glasses_124588098",
-   "name": "메타 어드밴처러 리사에디션 문라이트스카이/블러시 렌즈",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588098",
-   "slug": "메타-어드밴처러-리사에디션-문라이트스카이-블러시-렌즈",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%EB%A6%AC%EC%82%AC%EC%97%90%EB%94%94%EC%85%98%20%EB%AC%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4%2F%EB%B8%94%EB%9F%AC%EC%8B%9C%20%EB%A0%8C%EC%A6%88",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588098",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588098",
-   "price_krw": 640000,
-   "observed_day": "2026-12-26",
-   "offer_count": 3
-  },
-  {
-   "product_id": "auto_ai-glasses_124588050",
-   "name": "메타 노바 샌드 스톤/초콜렛",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "124588050",
-   "slug": "메타-노바-샌드-스톤-초콜렛",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%85%B8%EB%B0%94%20%EC%83%8C%EB%93%9C%20%EC%8A%A4%ED%86%A4%2F%EC%B4%88%EC%BD%9C%EB%A0%9B",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588050",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588050",
-   "price_krw": 408000,
-   "observed_day": "2026-12-26",
+   "observed_day": "2026-12-28",
    "offer_count": 3
   },
   {
@@ -753,6 +711,34 @@
    "offer_count": 3
   },
   {
+   "product_id": "auto_ai-glasses_124588098",
+   "name": "메타 어드밴처러 리사에디션 문라이트스카이/블러시 렌즈",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588098",
+   "slug": "메타-어드밴처러-리사에디션-문라이트스카이-블러시-렌즈",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%EB%A6%AC%EC%82%AC%EC%97%90%EB%94%94%EC%85%98%20%EB%AC%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4%2F%EB%B8%94%EB%9F%AC%EC%8B%9C%20%EB%A0%8C%EC%A6%88",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588098",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588098",
+   "price_krw": 640000,
+   "observed_day": "2026-12-26",
+   "offer_count": 3
+  },
+  {
+   "product_id": "auto_ai-glasses_124588050",
+   "name": "메타 노바 샌드 스톤/초콜렛",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588050",
+   "slug": "메타-노바-샌드-스톤-초콜렛",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%85%B8%EB%B0%94%20%EC%83%8C%EB%93%9C%20%EC%8A%A4%ED%86%A4%2F%EC%B4%88%EC%BD%9C%EB%A0%9B",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588050",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588050",
+   "price_krw": 408000,
+   "observed_day": "2026-12-26",
+   "offer_count": 3
+  },
+  {
    "product_id": "auto_ai-glasses_124569278",
    "name": "메타 레이밴 웨이페어러 3세대 샤이니블랙/그레이 변색",
    "category": "ai-glasses",
@@ -765,6 +751,62 @@
    "price_krw": 0,
    "observed_day": "2026-11-17",
    "offer_count": 3
+  },
+  {
+   "product_id": "auto_ai-glasses_124588106",
+   "name": "메타 어드밴처러 클래식 블랙/그레이 변색",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588106",
+   "slug": "메타-어드밴처러-클래식-블랙-그레이-변색",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A0%88%EC%9D%B4%20%EB%B3%80%EC%83%89",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588106",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588106",
+   "price_krw": 514250,
+   "observed_day": "2026-12-26",
+   "offer_count": 3
+  },
+  {
+   "product_id": "auto_ai-glasses_125016503",
+   "name": "메타 어드밴처러 클래식 토터스/투명",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "125016503",
+   "slug": "메타-어드밴처러-클래식-토터스-투명",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EC%96%B4%EB%93%9C%EB%B0%B4%EC%B2%98%EB%9F%AC%20%ED%81%B4%EB%9E%98%EC%8B%9D%20%ED%86%A0%ED%84%B0%EC%8A%A4%2F%ED%88%AC%EB%AA%85",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125016503",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125016503",
+   "price_krw": 408000,
+   "observed_day": "2026-12-26",
+   "offer_count": 3
+  },
+  {
+   "product_id": "auto_ai-glasses_124588187",
+   "name": "메타 퓨리 레이싱 그린/라이트블루 애틀랜틱",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "124588187",
+   "slug": "메타-퓨리-레이싱-그린-라이트블루-애틀랜틱",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%ED%93%A8%EB%A6%AC%20%EB%A0%88%EC%9D%B4%EC%8B%B1%20%EA%B7%B8%EB%A6%B0%2F%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%B8%94%EB%A3%A8%20%EC%95%A0%ED%8B%80%EB%9E%9C%ED%8B%B1",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_124588187",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124588187",
+   "price_krw": 408000,
+   "observed_day": "2026-12-26",
+   "offer_count": 3
+  },
+  {
+   "product_id": "auto_ai-glasses_126509312",
+   "name": "Ray Ban Meta 스마트 글래스 모델 2 Wayfarer 케이블",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "126509312",
+   "slug": "ray-ban-meta-스마트-글래스-모델-2-wayfarer-케이블",
+   "url": "https://jigumbuy.com/search?q=Ray%20Ban%20Meta%20%EC%8A%A4%EB%A7%88%ED%8A%B8%20%EA%B8%80%EB%9E%98%EC%8A%A4%20%EB%AA%A8%EB%8D%B8%202%20Wayfarer%20%EC%BC%80%EC%9D%B4%EB%B8%94",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_126509312",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_126509312",
+   "price_krw": 22590,
+   "observed_day": "2026-12-28",
+   "offer_count": 2
   },
   {
    "product_id": "auto_ai-glasses_125015872",
@@ -795,20 +837,6 @@
    "offer_count": 2
   },
   {
-   "product_id": "auto_ai-glasses_125460514",
-   "name": "메타 레이밴 웨이페어러 2세대 매트블랙/투명",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "125460514",
-   "slug": "메타-레이밴-웨이페어러-2세대-매트블랙-투명",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EB%A7%A4%ED%8A%B8%EB%B8%94%EB%9E%99%2F%ED%88%AC%EB%AA%85",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125460514",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125460514",
-   "price_krw": 690000,
-   "observed_day": "2026-12-26",
-   "offer_count": 1
-  },
-  {
    "product_id": "auto_ai-glasses_124921931",
    "name": "이븐 리얼리티스 G2 AI글래스 A타입",
    "category": "ai-glasses",
@@ -820,34 +848,6 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124921931",
    "price_krw": 1099000,
    "observed_day": "2026-12-26",
-   "offer_count": 1
-  },
-  {
-   "product_id": "auto_ai-glasses_114515950",
-   "name": "아펙스 Mryok UV400 교체용 렌즈 레이밴 메타 웨이페어러 RW4008 53mm와 호환 HD 투명",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "114515950",
-   "slug": "아펙스-mryok-uv400-교체용-렌즈-레이밴-메타-웨이페어러-rw4008-53mm와-호환-hd-투명",
-   "url": "https://jigumbuy.com/search?q=%EC%95%84%ED%8E%99%EC%8A%A4%20Mryok%20UV400%20%EA%B5%90%EC%B2%B4%EC%9A%A9%20%EB%A0%8C%EC%A6%88%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EB%A9%94%ED%83%80%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%20RW4008%2053mm%EC%99%80%20%ED%98%B8%ED%99%98%20HD%20%ED%88%AC%EB%AA%85",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_114515950",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_114515950",
-   "price_krw": 104700,
-   "observed_day": "2026-12-26",
-   "offer_count": 1
-  },
-  {
-   "product_id": "auto_ai-glasses_123134363",
-   "name": "메타 레이밴 웨이페어러 2세대 샤이니블랙/그린",
-   "category": "ai-glasses",
-   "brand": "",
-   "pcode": "123134363",
-   "slug": "메타-레이밴-웨이페어러-2세대-샤이니블랙-그린",
-   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EC%83%A4%EC%9D%B4%EB%8B%88%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A6%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_123134363",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_123134363",
-   "price_krw": 0,
-   "observed_day": "2026-11-17",
    "offer_count": 1
   },
   {
@@ -865,6 +865,34 @@
    "offer_count": 1
   },
   {
+   "product_id": "auto_ai-glasses_123134363",
+   "name": "메타 레이밴 웨이페어러 2세대 샤이니블랙/그린",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "123134363",
+   "slug": "메타-레이밴-웨이페어러-2세대-샤이니블랙-그린",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EC%83%A4%EC%9D%B4%EB%8B%88%EB%B8%94%EB%9E%99%2F%EA%B7%B8%EB%A6%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_123134363",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_123134363",
+   "price_krw": 0,
+   "observed_day": "2026-11-17",
+   "offer_count": 1
+  },
+  {
+   "product_id": "auto_ai-glasses_125460514",
+   "name": "메타 레이밴 웨이페어러 2세대 매트블랙/투명",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "125460514",
+   "slug": "메타-레이밴-웨이페어러-2세대-매트블랙-투명",
+   "url": "https://jigumbuy.com/search?q=%EB%A9%94%ED%83%80%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%202%EC%84%B8%EB%8C%80%20%EB%A7%A4%ED%8A%B8%EB%B8%94%EB%9E%99%2F%ED%88%AC%EB%AA%85",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_125460514",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_125460514",
+   "price_krw": 690000,
+   "observed_day": "2026-12-26",
+   "offer_count": 1
+  },
+  {
    "product_id": "auto_ai-glasses_124569231",
    "name": "메타 레이밴 웨이페어러 3세대 매트블랙/투명",
    "category": "ai-glasses",
@@ -876,6 +904,20 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_124569231",
    "price_krw": 0,
    "observed_day": "2026-11-17",
+   "offer_count": 1
+  },
+  {
+   "product_id": "auto_ai-glasses_114515950",
+   "name": "아펙스 Mryok UV400 교체용 렌즈 레이밴 메타 웨이페어러 RW4008 53mm와 호환 HD 투명",
+   "category": "ai-glasses",
+   "brand": "",
+   "pcode": "114515950",
+   "slug": "아펙스-mryok-uv400-교체용-렌즈-레이밴-메타-웨이페어러-rw4008-53mm와-호환-hd-투명",
+   "url": "https://jigumbuy.com/search?q=%EC%95%84%ED%8E%99%EC%8A%A4%20Mryok%20UV400%20%EA%B5%90%EC%B2%B4%EC%9A%A9%20%EB%A0%8C%EC%A6%88%20%EB%A0%88%EC%9D%B4%EB%B0%B4%20%EB%A9%94%ED%83%80%20%EC%9B%A8%EC%9D%B4%ED%8E%98%EC%96%B4%EB%9F%AC%20RW4008%2053mm%EC%99%80%20%ED%98%B8%ED%99%98%20HD%20%ED%88%AC%EB%AA%85",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_ai-glasses_114515950",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_ai-glasses_114515950",
+   "price_krw": 104700,
+   "observed_day": "2026-12-26",
    "offer_count": 1
   },
   {
@@ -893,17 +935,17 @@
    "offer_count": 1
   },
   {
-   "product_id": "auto_air-conditioner_78781604",
-   "name": "삼성전자 무풍 에어컨 콤보 AR60F07C11WS",
+   "product_id": "auto_air-conditioner_78781448",
+   "name": "삼성전자 무풍 에어컨 콤보 AR60F16C14WS",
    "category": "air-conditioner",
    "brand": "Samsung",
-   "pcode": "78781604",
-   "slug": "삼성전자-무풍-에어컨-콤보-ar60f07c11ws",
-   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%BD%A4%EB%B3%B4%20AR60F07C11WS",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_78781604",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_78781604",
-   "price_krw": 1167990,
-   "observed_day": "2026-12-26",
+   "pcode": "78781448",
+   "slug": "삼성전자-무풍-에어컨-콤보-ar60f16c14ws",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%BD%A4%EB%B3%B4%20AR60F16C14WS",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_78781448",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_78781448",
+   "price_krw": 1338820,
+   "observed_day": "2026-12-28",
    "offer_count": 10
   },
   {
@@ -917,6 +959,20 @@
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_78238955",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_78238955",
    "price_krw": 946590,
+   "observed_day": "2026-12-26",
+   "offer_count": 10
+  },
+  {
+   "product_id": "auto_air-conditioner_78781604",
+   "name": "삼성전자 무풍 에어컨 콤보 AR60F07C11WS",
+   "category": "air-conditioner",
+   "brand": "Samsung",
+   "pcode": "78781604",
+   "slug": "삼성전자-무풍-에어컨-콤보-ar60f07c11ws",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%BD%A4%EB%B3%B4%20AR60F07C11WS",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_78781604",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_78781604",
+   "price_krw": 1167990,
    "observed_day": "2026-12-26",
    "offer_count": 10
   },
@@ -963,6 +1019,34 @@
    "offer_count": 8
   },
   {
+   "product_id": "auto_air-conditioner_65354861",
+   "name": "삼성전자 무풍 에어컨 프리미엄 AC130BS4PBH7SY",
+   "category": "air-conditioner",
+   "brand": "Samsung",
+   "pcode": "65354861",
+   "slug": "삼성전자-무풍-에어컨-프리미엄-ac130bs4pbh7sy",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20AC130BS4PBH7SY",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_65354861",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_65354861",
+   "price_krw": 2520890,
+   "observed_day": "2026-12-28",
+   "offer_count": 7
+  },
+  {
+   "product_id": "auto_air-conditioner_19109429",
+   "name": "삼성전자 무풍 에어컨 슬림 AR07C9150HZS",
+   "category": "air-conditioner",
+   "brand": "Samsung",
+   "pcode": "19109429",
+   "slug": "삼성전자-무풍-에어컨-슬림-ar07c9150hzs",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%8A%AC%EB%A6%BC%20AR07C9150HZS",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_19109429",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_19109429",
+   "price_krw": 802260,
+   "observed_day": "2026-12-28",
+   "offer_count": 7
+  },
+  {
    "product_id": "auto_air-conditioner_65352326",
    "name": "삼성전자 무풍 에어컨 프리미엄 AC145BS4PHH7SY",
    "category": "air-conditioner",
@@ -975,6 +1059,34 @@
    "price_krw": 2668490,
    "observed_day": "2026-12-26",
    "offer_count": 7
+  },
+  {
+   "product_id": "auto_air-conditioner_79403231",
+   "name": "삼성전자 무풍 에어컨 AR06T9170HNQ",
+   "category": "air-conditioner",
+   "brand": "Samsung",
+   "pcode": "79403231",
+   "slug": "삼성전자-무풍-에어컨-ar06t9170hnq",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20AR06T9170HNQ",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_79403231",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_79403231",
+   "price_krw": 689990,
+   "observed_day": "2026-12-28",
+   "offer_count": 5
+  },
+  {
+   "product_id": "auto_air-conditioner_78239981",
+   "name": "삼성전자 무풍 에어컨 콤보 AR60F09C13WS",
+   "category": "air-conditioner",
+   "brand": "Samsung",
+   "pcode": "78239981",
+   "slug": "삼성전자-무풍-에어컨-콤보-ar60f09c13ws",
+   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20%EC%BD%A4%EB%B3%B4%20AR60F09C13WS",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-conditioner_78239981",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-conditioner_78239981",
+   "price_krw": 1543810,
+   "observed_day": "2026-12-28",
+   "offer_count": 2
   },
   {
    "product_id": "auto_air-conditioner_6024018",
@@ -1005,16 +1117,16 @@
    "offer_count": 1
   },
   {
-   "product_id": "auto_air-fan_91562453",
-   "name": "서진네트웍스 지니큐 USB 타입 3단 3헤드 차량용 선풍기 FC-300A",
+   "product_id": "auto_air-fan_19869086",
+   "name": "트랜디 오싹 차량용 헤드레스트 선풍기",
    "category": "air-fan",
    "brand": "",
-   "pcode": "91562453",
-   "slug": "서진네트웍스-지니큐-usb-타입-3단-3헤드-차량용-선풍기-fc-300a",
-   "url": "https://jigumbuy.com/search?q=%EC%84%9C%EC%A7%84%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4%20%EC%A7%80%EB%8B%88%ED%81%90%20USB%20%ED%83%80%EC%9E%85%203%EB%8B%A8%203%ED%97%A4%EB%93%9C%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20FC-300A",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_91562453",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_91562453",
-   "price_krw": 16900,
+   "pcode": "19869086",
+   "slug": "트랜디-오싹-차량용-헤드레스트-선풍기",
+   "url": "https://jigumbuy.com/search?q=%ED%8A%B8%EB%9E%9C%EB%94%94%20%EC%98%A4%EC%8B%B9%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%ED%97%A4%EB%93%9C%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_19869086",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_19869086",
+   "price_krw": 10700,
    "observed_day": "2026-12-26",
    "offer_count": 10
   },
@@ -1033,34 +1145,6 @@
    "offer_count": 10
   },
   {
-   "product_id": "auto_air-fan_6453220",
-   "name": "더블윙 서큘레이터",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "6453220",
-   "slug": "더블윙-서큘레이터",
-   "url": "https://jigumbuy.com/search?q=%EB%8D%94%EB%B8%94%EC%9C%99%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_6453220",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_6453220",
-   "price_krw": 13400,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-fan_19869086",
-   "name": "트랜디 오싹 차량용 헤드레스트 선풍기",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "19869086",
-   "slug": "트랜디-오싹-차량용-헤드레스트-선풍기",
-   "url": "https://jigumbuy.com/search?q=%ED%8A%B8%EB%9E%9C%EB%94%94%20%EC%98%A4%EC%8B%B9%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%ED%97%A4%EB%93%9C%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EC%84%A0%ED%92%8D%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_19869086",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_19869086",
-   "price_krw": 10700,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
    "product_id": "auto_air-fan_115569637",
    "name": "8인치 대형 차량용 선풍기",
    "category": "air-fan",
@@ -1075,16 +1159,44 @@
    "offer_count": 10
   },
   {
-   "product_id": "auto_air-fan_89640221",
-   "name": "MACH 3구 헤드 차량용 선풍기 F4310",
+   "product_id": "auto_air-fan_91562453",
+   "name": "서진네트웍스 지니큐 USB 타입 3단 3헤드 차량용 선풍기 FC-300A",
    "category": "air-fan",
    "brand": "",
-   "pcode": "89640221",
-   "slug": "mach-3구-헤드-차량용-선풍기-f4310",
-   "url": "https://jigumbuy.com/search?q=MACH%203%EA%B5%AC%20%ED%97%A4%EB%93%9C%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20F4310",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_89640221",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_89640221",
-   "price_krw": 16650,
+   "pcode": "91562453",
+   "slug": "서진네트웍스-지니큐-usb-타입-3단-3헤드-차량용-선풍기-fc-300a",
+   "url": "https://jigumbuy.com/search?q=%EC%84%9C%EC%A7%84%EB%84%A4%ED%8A%B8%EC%9B%8D%EC%8A%A4%20%EC%A7%80%EB%8B%88%ED%81%90%20USB%20%ED%83%80%EC%9E%85%203%EB%8B%A8%203%ED%97%A4%EB%93%9C%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20FC-300A",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_91562453",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_91562453",
+   "price_krw": 16900,
+   "observed_day": "2026-12-26",
+   "offer_count": 10
+  },
+  {
+   "product_id": "auto_air-fan_6453220",
+   "name": "더블윙 서큘레이터",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "6453220",
+   "slug": "더블윙-서큘레이터",
+   "url": "https://jigumbuy.com/search?q=%EB%8D%94%EB%B8%94%EC%9C%99%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_6453220",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_6453220",
+   "price_krw": 13400,
+   "observed_day": "2026-12-26",
+   "offer_count": 10
+  },
+  {
+   "product_id": "auto_air-fan_11744054",
+   "name": "시엘 디월스 차량용 에어 써큘레이터 CLGXZ-F829",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "11744054",
+   "slug": "시엘-디월스-차량용-에어-써큘레이터-clgxz-f829",
+   "url": "https://jigumbuy.com/search?q=%EC%8B%9C%EC%97%98%20%EB%94%94%EC%9B%94%EC%8A%A4%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20CLGXZ-F829",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_11744054",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_11744054",
+   "price_krw": 13180,
    "observed_day": "2026-12-26",
    "offer_count": 9
   },
@@ -1103,16 +1215,16 @@
    "offer_count": 9
   },
   {
-   "product_id": "auto_air-fan_1570807",
-   "name": "아이앤알 에코 유리흡착식 차량용 선풍기",
+   "product_id": "auto_air-fan_89640221",
+   "name": "MACH 3구 헤드 차량용 선풍기 F4310",
    "category": "air-fan",
    "brand": "",
-   "pcode": "1570807",
-   "slug": "아이앤알-에코-유리흡착식-차량용-선풍기",
-   "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%95%A4%EC%95%8C%20%EC%97%90%EC%BD%94%20%EC%9C%A0%EB%A6%AC%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_1570807",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_1570807",
-   "price_krw": 19570,
+   "pcode": "89640221",
+   "slug": "mach-3구-헤드-차량용-선풍기-f4310",
+   "url": "https://jigumbuy.com/search?q=MACH%203%EA%B5%AC%20%ED%97%A4%EB%93%9C%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20F4310",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_89640221",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_89640221",
+   "price_krw": 16650,
    "observed_day": "2026-12-26",
    "offer_count": 9
   },
@@ -1131,116 +1243,18 @@
    "offer_count": 9
   },
   {
-   "product_id": "auto_air-fan_11744054",
-   "name": "시엘 디월스 차량용 에어 써큘레이터 CLGXZ-F829",
+   "product_id": "auto_air-fan_1570807",
+   "name": "아이앤알 에코 유리흡착식 차량용 선풍기",
    "category": "air-fan",
    "brand": "",
-   "pcode": "11744054",
-   "slug": "시엘-디월스-차량용-에어-써큘레이터-clgxz-f829",
-   "url": "https://jigumbuy.com/search?q=%EC%8B%9C%EC%97%98%20%EB%94%94%EC%9B%94%EC%8A%A4%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20CLGXZ-F829",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_11744054",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_11744054",
-   "price_krw": 13180,
+   "pcode": "1570807",
+   "slug": "아이앤알-에코-유리흡착식-차량용-선풍기",
+   "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%95%A4%EC%95%8C%20%EC%97%90%EC%BD%94%20%EC%9C%A0%EB%A6%AC%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_1570807",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_1570807",
+   "price_krw": 19570,
    "observed_day": "2026-12-26",
    "offer_count": 9
-  },
-  {
-   "product_id": "auto_air-fan_11061531",
-   "name": "MIMOA 차량용 무드등 서큘레이터 BZF30",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "11061531",
-   "slug": "mimoa-차량용-무드등-서큘레이터-bzf30",
-   "url": "https://jigumbuy.com/search?q=MIMOA%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EB%AC%B4%EB%93%9C%EB%93%B1%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20BZF30",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_11061531",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_11061531",
-   "price_krw": 9700,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_19730444",
-   "name": "리예코퍼레이션 허리케인 차량용 선풍기 R-8037",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "19730444",
-   "slug": "리예코퍼레이션-허리케인-차량용-선풍기-r-8037",
-   "url": "https://jigumbuy.com/search?q=%EB%A6%AC%EC%98%88%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%ED%97%88%EB%A6%AC%EC%BC%80%EC%9D%B8%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20R-8037",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_19730444",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_19730444",
-   "price_krw": 13270,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_1658219",
-   "name": "아이앤알 에코 8인치 차량용 선풍기 INR-108",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "1658219",
-   "slug": "아이앤알-에코-8인치-차량용-선풍기-inr-108",
-   "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%95%A4%EC%95%8C%20%EC%97%90%EC%BD%94%208%EC%9D%B8%EC%B9%98%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20INR-108",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_1658219",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_1658219",
-   "price_krw": 22430,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_13124324",
-   "name": "지티글로벌 아트로마 LED 무드램프 차량용 에어 서큘레이터 선풍기 F101",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "13124324",
-   "slug": "지티글로벌-아트로마-led-무드램프-차량용-에어-서큘레이터-선풍기-f101",
-   "url": "https://jigumbuy.com/search?q=%EC%A7%80%ED%8B%B0%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%95%84%ED%8A%B8%EB%A1%9C%EB%A7%88%20LED%20%EB%AC%B4%EB%93%9C%EB%9E%A8%ED%94%84%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%97%90%EC%96%B4%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20%EC%84%A0%ED%92%8D%EA%B8%B0%20F101",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_13124324",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_13124324",
-   "price_krw": 12400,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_124805566",
-   "name": "바이미 블랙핑크 에어 써큘레이터 F203B",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "124805566",
-   "slug": "바이미-블랙핑크-에어-써큘레이터-f203b",
-   "url": "https://jigumbuy.com/search?q=%EB%B0%94%EC%9D%B4%EB%AF%B8%20%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20F203B",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_124805566",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_124805566",
-   "price_krw": 10670,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_12097220",
-   "name": "지티글로벌 아트로마 블랙핑크 에어 써큘레이터 F203B",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "12097220",
-   "slug": "지티글로벌-아트로마-블랙핑크-에어-써큘레이터-f203b",
-   "url": "https://jigumbuy.com/search?q=%EC%A7%80%ED%8B%B0%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%95%84%ED%8A%B8%EB%A1%9C%EB%A7%88%20%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20F203B",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_12097220",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_12097220",
-   "price_krw": 10000,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
-  },
-  {
-   "product_id": "auto_air-fan_119994762",
-   "name": "더블윙 써큘레이터",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "119994762",
-   "slug": "더블윙-써큘레이터",
-   "url": "https://jigumbuy.com/search?q=%EB%8D%94%EB%B8%94%EC%9C%99%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_119994762",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_119994762",
-   "price_krw": 12230,
-   "observed_day": "2026-12-26",
-   "offer_count": 8
   },
   {
    "product_id": "auto_air-fan_11921398",
@@ -1271,46 +1285,102 @@
    "offer_count": 8
   },
   {
-   "product_id": "auto_air-fan_92888330",
-   "name": "제이에스글로벌 미니 스탠드 선풍기",
+   "product_id": "auto_air-fan_19730444",
+   "name": "리예코퍼레이션 허리케인 차량용 선풍기 R-8037",
    "category": "air-fan",
    "brand": "",
-   "pcode": "92888330",
-   "slug": "제이에스글로벌-미니-스탠드-선풍기",
-   "url": "https://jigumbuy.com/search?q=%EC%A0%9C%EC%9D%B4%EC%97%90%EC%8A%A4%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%AF%B8%EB%8B%88%20%EC%8A%A4%ED%83%A0%EB%93%9C%20%EC%84%A0%ED%92%8D%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_92888330",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_92888330",
-   "price_krw": 6480,
+   "pcode": "19730444",
+   "slug": "리예코퍼레이션-허리케인-차량용-선풍기-r-8037",
+   "url": "https://jigumbuy.com/search?q=%EB%A6%AC%EC%98%88%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98%20%ED%97%88%EB%A6%AC%EC%BC%80%EC%9D%B8%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20R-8037",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_19730444",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_19730444",
+   "price_krw": 13270,
    "observed_day": "2026-12-26",
-   "offer_count": 7
+   "offer_count": 8
   },
   {
-   "product_id": "auto_air-fan_123235062",
-   "name": "스타일리스 에어 핏 써큘레이터 SSF-12RB",
+   "product_id": "auto_air-fan_11061531",
+   "name": "MIMOA 차량용 무드등 서큘레이터 BZF30",
    "category": "air-fan",
    "brand": "",
-   "pcode": "123235062",
-   "slug": "스타일리스-에어-핏-써큘레이터-ssf-12rb",
-   "url": "https://jigumbuy.com/search?q=%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A6%AC%EC%8A%A4%20%EC%97%90%EC%96%B4%20%ED%95%8F%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20SSF-12RB",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_123235062",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_123235062",
-   "price_krw": 88000,
+   "pcode": "11061531",
+   "slug": "mimoa-차량용-무드등-서큘레이터-bzf30",
+   "url": "https://jigumbuy.com/search?q=MIMOA%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EB%AC%B4%EB%93%9C%EB%93%B1%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20BZF30",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_11061531",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_11061531",
+   "price_krw": 9700,
    "observed_day": "2026-12-26",
-   "offer_count": 7
+   "offer_count": 8
   },
   {
-   "product_id": "auto_air-fan_119357609",
-   "name": "셉터 흡착식 차량 트윈 선풍기 거치대",
+   "product_id": "auto_air-fan_12097220",
+   "name": "지티글로벌 아트로마 블랙핑크 에어 써큘레이터 F203B",
    "category": "air-fan",
    "brand": "",
-   "pcode": "119357609",
-   "slug": "셉터-흡착식-차량-트윈-선풍기-거치대",
-   "url": "https://jigumbuy.com/search?q=%EC%85%89%ED%84%B0%20%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%20%ED%8A%B8%EC%9C%88%20%EC%84%A0%ED%92%8D%EA%B8%B0%20%EA%B1%B0%EC%B9%98%EB%8C%80",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_119357609",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_119357609",
-   "price_krw": 15680,
+   "pcode": "12097220",
+   "slug": "지티글로벌-아트로마-블랙핑크-에어-써큘레이터-f203b",
+   "url": "https://jigumbuy.com/search?q=%EC%A7%80%ED%8B%B0%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%95%84%ED%8A%B8%EB%A1%9C%EB%A7%88%20%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20F203B",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_12097220",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_12097220",
+   "price_krw": 10000,
    "observed_day": "2026-12-26",
-   "offer_count": 7
+   "offer_count": 8
+  },
+  {
+   "product_id": "auto_air-fan_1658219",
+   "name": "아이앤알 에코 8인치 차량용 선풍기 INR-108",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "1658219",
+   "slug": "아이앤알-에코-8인치-차량용-선풍기-inr-108",
+   "url": "https://jigumbuy.com/search?q=%EC%95%84%EC%9D%B4%EC%95%A4%EC%95%8C%20%EC%97%90%EC%BD%94%208%EC%9D%B8%EC%B9%98%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%84%A0%ED%92%8D%EA%B8%B0%20INR-108",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_1658219",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_1658219",
+   "price_krw": 22430,
+   "observed_day": "2026-12-26",
+   "offer_count": 8
+  },
+  {
+   "product_id": "auto_air-fan_124805566",
+   "name": "바이미 블랙핑크 에어 써큘레이터 F203B",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "124805566",
+   "slug": "바이미-블랙핑크-에어-써큘레이터-f203b",
+   "url": "https://jigumbuy.com/search?q=%EB%B0%94%EC%9D%B4%EB%AF%B8%20%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20F203B",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_124805566",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_124805566",
+   "price_krw": 10670,
+   "observed_day": "2026-12-26",
+   "offer_count": 8
+  },
+  {
+   "product_id": "auto_air-fan_119994762",
+   "name": "더블윙 써큘레이터",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "119994762",
+   "slug": "더블윙-써큘레이터",
+   "url": "https://jigumbuy.com/search?q=%EB%8D%94%EB%B8%94%EC%9C%99%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_119994762",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_119994762",
+   "price_krw": 12230,
+   "observed_day": "2026-12-26",
+   "offer_count": 8
+  },
+  {
+   "product_id": "auto_air-fan_13124324",
+   "name": "지티글로벌 아트로마 LED 무드램프 차량용 에어 서큘레이터 선풍기 F101",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "13124324",
+   "slug": "지티글로벌-아트로마-led-무드램프-차량용-에어-서큘레이터-선풍기-f101",
+   "url": "https://jigumbuy.com/search?q=%EC%A7%80%ED%8B%B0%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%95%84%ED%8A%B8%EB%A1%9C%EB%A7%88%20LED%20%EB%AC%B4%EB%93%9C%EB%9E%A8%ED%94%84%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%97%90%EC%96%B4%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20%EC%84%A0%ED%92%8D%EA%B8%B0%20F101",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_13124324",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_13124324",
+   "price_krw": 12400,
+   "observed_day": "2026-12-26",
+   "offer_count": 8
   },
   {
    "product_id": "auto_air-fan_11921662",
@@ -1337,6 +1407,48 @@
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_10683807",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_10683807",
    "price_krw": 16700,
+   "observed_day": "2026-12-26",
+   "offer_count": 7
+  },
+  {
+   "product_id": "auto_air-fan_119357609",
+   "name": "셉터 흡착식 차량 트윈 선풍기 거치대",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "119357609",
+   "slug": "셉터-흡착식-차량-트윈-선풍기-거치대",
+   "url": "https://jigumbuy.com/search?q=%EC%85%89%ED%84%B0%20%ED%9D%A1%EC%B0%A9%EC%8B%9D%20%EC%B0%A8%EB%9F%89%20%ED%8A%B8%EC%9C%88%20%EC%84%A0%ED%92%8D%EA%B8%B0%20%EA%B1%B0%EC%B9%98%EB%8C%80",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_119357609",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_119357609",
+   "price_krw": 15680,
+   "observed_day": "2026-12-26",
+   "offer_count": 7
+  },
+  {
+   "product_id": "auto_air-fan_92888330",
+   "name": "제이에스글로벌 미니 스탠드 선풍기",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "92888330",
+   "slug": "제이에스글로벌-미니-스탠드-선풍기",
+   "url": "https://jigumbuy.com/search?q=%EC%A0%9C%EC%9D%B4%EC%97%90%EC%8A%A4%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%AF%B8%EB%8B%88%20%EC%8A%A4%ED%83%A0%EB%93%9C%20%EC%84%A0%ED%92%8D%EA%B8%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_92888330",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_92888330",
+   "price_krw": 6480,
+   "observed_day": "2026-12-26",
+   "offer_count": 7
+  },
+  {
+   "product_id": "auto_air-fan_123235062",
+   "name": "스타일리스 에어 핏 써큘레이터 SSF-12RB",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "123235062",
+   "slug": "스타일리스-에어-핏-써큘레이터-ssf-12rb",
+   "url": "https://jigumbuy.com/search?q=%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A6%AC%EC%8A%A4%20%EC%97%90%EC%96%B4%20%ED%95%8F%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20SSF-12RB",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_123235062",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_123235062",
+   "price_krw": 88000,
    "observed_day": "2026-12-26",
    "offer_count": 7
   },
@@ -1383,20 +1495,6 @@
    "offer_count": 5
   },
   {
-   "product_id": "auto_air-fan_14664584",
-   "name": "평생고객 차량용 써큘레이터 선풍기 PSG-612",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "14664584",
-   "slug": "평생고객-차량용-써큘레이터-선풍기-psg-612",
-   "url": "https://jigumbuy.com/search?q=%ED%8F%89%EC%83%9D%EA%B3%A0%EA%B0%9D%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20%EC%84%A0%ED%92%8D%EA%B8%B0%20PSG-612",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_14664584",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_14664584",
-   "price_krw": 45200,
-   "observed_day": "2026-12-26",
-   "offer_count": 5
-  },
-  {
    "product_id": "auto_air-fan_113658577",
    "name": "차량용 송풍구 선풍기 써큘레이터",
    "category": "air-fan",
@@ -1407,6 +1505,20 @@
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_113658577",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_113658577",
    "price_krw": 17500,
+   "observed_day": "2026-12-26",
+   "offer_count": 5
+  },
+  {
+   "product_id": "auto_air-fan_14664584",
+   "name": "평생고객 차량용 써큘레이터 선풍기 PSG-612",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "14664584",
+   "slug": "평생고객-차량용-써큘레이터-선풍기-psg-612",
+   "url": "https://jigumbuy.com/search?q=%ED%8F%89%EC%83%9D%EA%B3%A0%EA%B0%9D%20%EC%B0%A8%EB%9F%89%EC%9A%A9%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20%EC%84%A0%ED%92%8D%EA%B8%B0%20PSG-612",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_14664584",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_14664584",
+   "price_krw": 45200,
    "observed_day": "2026-12-26",
    "offer_count": 5
   },
@@ -1439,6 +1551,20 @@
    "offer_count": 3
   },
   {
+   "product_id": "auto_air-fan_18373817",
+   "name": "블랙홀릭 블랙팟 환기하카 서큘레이터 BHG020",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "18373817",
+   "slug": "블랙홀릭-블랙팟-환기하카-서큘레이터-bhg020",
+   "url": "https://jigumbuy.com/search?q=%EB%B8%94%EB%9E%99%ED%99%80%EB%A6%AD%20%EB%B8%94%EB%9E%99%ED%8C%9F%20%ED%99%98%EA%B8%B0%ED%95%98%EC%B9%B4%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0%20BHG020",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_18373817",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_18373817",
+   "price_krw": 18000,
+   "observed_day": "2026-12-28",
+   "offer_count": 2
+  },
+  {
    "product_id": "auto_air-fan_114744270",
    "name": "불스원 차량 멀티 무선 캠핑 선풍기 탁상거치 캠핑써큘레이터",
    "category": "air-fan",
@@ -1451,6 +1577,20 @@
    "price_krw": 21500,
    "observed_day": "2026-12-26",
    "offer_count": 2
+  },
+  {
+   "product_id": "auto_air-fan_14295923",
+   "name": "미루플러스 유니언 에어 써큘레이터",
+   "category": "air-fan",
+   "brand": "",
+   "pcode": "14295923",
+   "slug": "미루플러스-유니언-에어-써큘레이터",
+   "url": "https://jigumbuy.com/search?q=%EB%AF%B8%EB%A3%A8%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%9C%A0%EB%8B%88%EC%96%B8%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_14295923",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_14295923",
+   "price_krw": 12900,
+   "observed_day": "2026-12-26",
+   "offer_count": 1
   },
   {
    "product_id": "auto_air-fan_17113121",
@@ -1477,20 +1617,6 @@
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_16997057",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_16997057",
    "price_krw": 278560,
-   "observed_day": "2026-12-26",
-   "offer_count": 1
-  },
-  {
-   "product_id": "auto_air-fan_14295923",
-   "name": "미루플러스 유니언 에어 써큘레이터",
-   "category": "air-fan",
-   "brand": "",
-   "pcode": "14295923",
-   "slug": "미루플러스-유니언-에어-써큘레이터",
-   "url": "https://jigumbuy.com/search?q=%EB%AF%B8%EB%A3%A8%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%9C%A0%EB%8B%88%EC%96%B8%20%EC%97%90%EC%96%B4%20%EC%8D%A8%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fan_14295923",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fan_14295923",
-   "price_krw": 12900,
    "observed_day": "2026-12-26",
    "offer_count": 1
   },
@@ -1523,6 +1649,20 @@
    "offer_count": 10
   },
   {
+   "product_id": "auto_air-fryer_108462149",
+   "name": "중산물산 위즈웰 스테인리스 듀얼히팅 에어 프라이어 WA8206",
+   "category": "air-fryer",
+   "brand": "",
+   "pcode": "108462149",
+   "slug": "중산물산-위즈웰-스테인리스-듀얼히팅-에어-프라이어-wa8206",
+   "url": "https://jigumbuy.com/search?q=%EC%A4%91%EC%82%B0%EB%AC%BC%EC%82%B0%20%EC%9C%84%EC%A6%88%EC%9B%B0%20%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4%20%EB%93%80%EC%96%BC%ED%9E%88%ED%8C%85%20%EC%97%90%EC%96%B4%20%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%20WA8206",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fryer_108462149",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fryer_108462149",
+   "price_krw": 122550,
+   "observed_day": "2026-12-28",
+   "offer_count": 9
+  },
+  {
    "product_id": "auto_air-fryer_122616732",
    "name": "자일렉 글라스 에어 프라이어 5.5L",
    "category": "air-fryer",
@@ -1535,6 +1675,34 @@
    "price_krw": 79900,
    "observed_day": "2026-12-26",
    "offer_count": 6
+  },
+  {
+   "product_id": "auto_air-fryer_5349502",
+   "name": "이마트 더 에어 프라이어 플러스 AFG-1702T",
+   "category": "air-fryer",
+   "brand": "",
+   "pcode": "5349502",
+   "slug": "이마트-더-에어-프라이어-플러스-afg-1702t",
+   "url": "https://jigumbuy.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EB%8D%94%20%EC%97%90%EC%96%B4%20%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20AFG-1702T",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-fryer_5349502",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-fryer_5349502",
+   "price_krw": 120370,
+   "observed_day": "2026-12-28",
+   "offer_count": 2
+  },
+  {
+   "product_id": "auto_air-purifier_123436539",
+   "name": "LG 전자 퓨리케어360˚ Hit AS186HWWA",
+   "category": "air-purifier",
+   "brand": "",
+   "pcode": "123436539",
+   "slug": "lg-전자-퓨리케어360-hit-as186hwwa",
+   "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4360%CB%9A%20Hit%20AS186HWWA",
+   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123436539",
+   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123436539",
+   "price_krw": 345408,
+   "observed_day": "2026-12-28",
+   "offer_count": 10
   },
   {
    "product_id": "auto_air-purifier_7620748",
@@ -2181,160 +2349,6 @@
    "offer_count": 10
   },
   {
-   "product_id": "auto_air-purifier_77278730",
-   "name": "다이슨 핫앤쿨 HP2",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "77278730",
-   "slug": "다이슨-핫앤쿨-hp2",
-   "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%95%AB%EC%95%A4%EC%BF%A8%20HP2",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_77278730",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_77278730",
-   "price_krw": 727350,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_103809047",
-   "name": "다이슨 허쉬젯 컴팩트 공기 청정기",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "103809047",
-   "slug": "다이슨-허쉬젯-컴팩트-공기-청정기",
-   "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%ED%97%88%EC%89%AC%EC%A0%AF%20%EC%BB%B4%ED%8C%A9%ED%8A%B8%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_103809047",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_103809047",
-   "price_krw": 379040,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_28091699",
-   "name": "다이슨 빅+콰이엇 포름알데히드 BP04",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "28091699",
-   "slug": "다이슨-빅-콰이엇-포름알데히드-bp04",
-   "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EB%B9%85%2B%EC%BD%B0%EC%9D%B4%EC%97%87%20%ED%8F%AC%EB%A6%84%EC%95%8C%EB%8D%B0%ED%9E%88%EB%93%9C%20BP04",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_28091699",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_28091699",
-   "price_krw": 814540,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_20488820",
-   "name": "다이슨 빅+콰이엇 포름알데히드 BP03",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "20488820",
-   "slug": "다이슨-빅-콰이엇-포름알데히드-bp03",
-   "url": "https://jigumbuy.com/search?q=%EB%8B%A4%EC%9D%B4%EC%8A%A8%20%EB%B9%85%2B%EC%BD%B0%EC%9D%B4%EC%97%87%20%ED%8F%AC%EB%A6%84%EC%95%8C%EB%8D%B0%ED%9E%88%EB%93%9C%20BP03",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_20488820",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_20488820",
-   "price_krw": 779930,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_6138152",
-   "name": "LG 전자 퓨리케어360˚ 1단 전용 무빙휠 PWH8DBB",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "6138152",
-   "slug": "lg-전자-퓨리케어360-1단-전용-무빙휠-pwh8dbb",
-   "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4360%CB%9A%201%EB%8B%A8%20%EC%A0%84%EC%9A%A9%20%EB%AC%B4%EB%B9%99%ED%9C%A0%20PWH8DBB",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_6138152",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_6138152",
-   "price_krw": 45850,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_88132919",
-   "name": "차량용 크로스보더 공기 청정기",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "88132919",
-   "slug": "차량용-크로스보더-공기-청정기",
-   "url": "https://jigumbuy.com/search?q=%EC%B0%A8%EB%9F%89%EC%9A%A9%20%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B3%B4%EB%8D%94%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_88132919",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_88132919",
-   "price_krw": 29320,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_108352196",
-   "name": "삼성 전자 Infinite AI AP90F08163EDD + AP90H03163EGD",
-   "category": "air-purifier",
-   "brand": "Samsung",
-   "pcode": "108352196",
-   "slug": "삼성-전자-infinite-ai-ap90f08163edd-ap90h03163egd",
-   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20Infinite%20AI%20AP90F08163EDD%20%2B%20AP90H03163EGD",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_108352196",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_108352196",
-   "price_krw": 1422630,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_123436539",
-   "name": "LG 전자 퓨리케어360˚ Hit AS186HWWA",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "123436539",
-   "slug": "lg-전자-퓨리케어360-hit-as186hwwa",
-   "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4360%CB%9A%20Hit%20AS186HWWA",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123436539",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123436539",
-   "price_krw": 345408,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_16655477",
-   "name": "위닉스 제로 S AZSE430-LMK",
-   "category": "air-purifier",
-   "brand": "위닉스",
-   "pcode": "16655477",
-   "slug": "위닉스-제로-s-azse430-lmk",
-   "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EB%A1%9C%20S%20AZSE430-LMK",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_16655477",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_16655477",
-   "price_krw": 158420,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_106704350",
-   "name": "삼성 전자 Infinite AI AP90H10198EDD",
-   "category": "air-purifier",
-   "brand": "Samsung",
-   "pcode": "106704350",
-   "slug": "삼성-전자-infinite-ai-ap90h10198edd",
-   "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20Infinite%20AI%20AP90H10198EDD",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_106704350",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_106704350",
-   "price_krw": 1270210,
-   "observed_day": "2026-12-26",
-   "offer_count": 10
-  },
-  {
-   "product_id": "auto_air-purifier_72756365",
-   "name": "차량 컵홀더용 소형 가습기",
-   "category": "air-purifier",
-   "brand": "",
-   "pcode": "72756365",
-   "slug": "차량-컵홀더용-소형-가습기",
-   "url": "https://jigumbuy.com/search?q=%EC%B0%A8%EB%9F%89%20%EC%BB%B5%ED%99%80%EB%8D%94%EC%9A%A9%20%EC%86%8C%ED%98%95%20%EA%B0%80%EC%8A%B5%EA%B8%B0",
-   "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_72756365",
-   "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_72756365",
-   "price_krw": 18900,
-   "observed_day": "2026-12-27",
-   "offer_count": 9
-  },
-  {
    "product_id": "macbook_neo_256_silver",
    "name": "맥북 네오 13 (MacBook Neo) A18 Pro · 8GB / 256GB · 실버",
    "category": "mac",
@@ -2498,9 +2512,9 @@
    "url": "https://jigumbuy.com/search?q=AMD%20Ryzen%207%209700X%20%EB%A9%80%ED%8B%B0%ED%8C%A9%20%EC%A0%95%ED%92%88",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=cpu_9700x",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_9700x",
-   "price_krw": 318990,
+   "price_krw": 318890,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cpu_9800x3d",
@@ -2612,7 +2626,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_ultra5_250k_plus",
    "price_krw": 298200,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cpu_ultra5_250kf_plus",
@@ -2626,7 +2640,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_ultra5_250kf_plus",
    "price_krw": 273430,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cpu_ultra7_265",
@@ -2640,7 +2654,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_ultra7_265",
    "price_krw": 533560,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cpu_ultra7_265k",
@@ -2682,7 +2696,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_ultra7_270k_plus",
    "price_krw": 423260,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cpu_ultra9_285",
@@ -2696,7 +2710,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cpu_ultra9_285",
    "price_krw": 872150,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "cpu_ultra9_285k",
@@ -2752,7 +2766,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5060ti_16",
    "price_krw": 1571700,
    "observed_day": "",
-   "offer_count": 2
+   "offer_count": 0
   },
   {
    "product_id": "gpu_5070",
@@ -2836,7 +2850,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5070_palit_infinity3",
    "price_krw": 1453230,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "gpu_5070_zotac_solid_oc",
@@ -2864,7 +2878,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5080",
    "price_krw": 3484890,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 7
   },
   {
    "product_id": "gpu_5090",
@@ -2892,7 +2906,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_rx9060xt_16",
    "price_krw": 796690,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "gpu_rx9070",
@@ -2918,9 +2932,9 @@
    "url": "https://jigumbuy.com/search?q=SAPPHIRE%20%EB%9D%BC%EB%8D%B0%EC%98%A8%20RX%209070%20GRE%20PULSE%20OC%20D6%2012GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=gpu_rx9070gre",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_rx9070gre",
-   "price_krw": 935450,
+   "price_krw": 935330,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "gpu_rx9070xt",
@@ -2946,7 +2960,7 @@
    "url": "https://jigumbuy.com/search?q=Apple%20iPad%20A16%20%C2%B7%20Wi%E2%80%91Fi%20%2F%20128GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ipad_a16_128",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_a16_128",
-   "price_krw": 668510,
+   "price_krw": 668500,
    "observed_day": "",
    "offer_count": 9
   },
@@ -2962,7 +2976,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_air_m4_11_128",
    "price_krw": 1066740,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ipad_mini_a17_128",
@@ -2988,9 +3002,9 @@
    "url": "https://jigumbuy.com/search?q=Apple%20iPad%20Pro%2011%20M5%20%C2%B7%20Wi%E2%80%91Fi%20%2F%20256GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ipad_pro_m5_256",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_pro_m5_256",
-   "price_krw": 1705770,
+   "price_krw": 1705680,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 10
   },
   {
    "product_id": "mac",
@@ -3002,7 +3016,7 @@
    "url": "https://jigumbuy.com/search?q=MacBook%20Air%2013%20M5%20%C2%B7%208%EC%BD%94%EC%96%B4%20GPU%20%C2%B7%2016%2F512%20%C2%B7%20%EC%8B%A4%EB%B2%84",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mac",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mac",
-   "price_krw": 1989340,
+   "price_krw": 1989320,
    "observed_day": "",
    "offer_count": 9
   },
@@ -3018,7 +3032,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mac_air15_m5",
    "price_krw": 2290800,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "macbook_pro_14_m5_24_1",
@@ -3032,7 +3046,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_pro_14_m5_24_1",
    "price_krw": 3053560,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "macbook_pro_14_m5max_36_2",
@@ -3074,7 +3088,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_pro_16_m5max_36_2",
    "price_krw": 5992000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "macbook_pro_16_m5pro_24_1",
@@ -3088,7 +3102,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_pro_16_m5pro_24_1",
    "price_krw": 4569000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "macmini_m6_16_256",
@@ -3116,7 +3130,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macmini_m6_16_512",
    "price_krw": 1673490,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "mb_b650m_k",
@@ -3142,7 +3156,7 @@
    "url": "https://jigumbuy.com/search?q=MSI%20MAG%20B850%20%ED%86%A0%EB%A7%88%ED%98%B8%ED%81%AC%20%EB%A7%A5%EC%8A%A4%20WIFI7",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mb_b850_tomahawk_wifi",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mb_b850_tomahawk_wifi",
-   "price_krw": 326280,
+   "price_krw": 326180,
    "observed_day": "",
    "offer_count": 9
   },
@@ -3170,7 +3184,7 @@
    "url": "https://jigumbuy.com/search?q=ASUS%20TUF%20Gaming%20B860M-PLUS%20WIFI%20STCOM",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mb_b860m_tuf_wifi",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mb_b860m_tuf_wifi",
-   "price_krw": 271310,
+   "price_krw": 271500,
    "observed_day": "",
    "offer_count": 9
   },
@@ -3198,7 +3212,7 @@
    "url": "https://jigumbuy.com/search?q=MSI%20PRO%20Z890-P%20WIFI",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mb_z890_pro_wifi",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mb_z890_pro_wifi",
-   "price_krw": 351500,
+   "price_krw": 348990,
    "observed_day": "",
    "offer_count": 5
   },
@@ -3284,7 +3298,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_iphone18promax_256",
    "price_krw": 2080500,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "phone_iphone18promax_512",
@@ -3312,7 +3326,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_256",
    "price_krw": 2098600,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "phone_fold8_512",
@@ -3340,7 +3354,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram",
    "price_krw": 361990,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_adata_lancer_blade_rgb_6000_32",
@@ -3410,7 +3424,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_gskill_flarex5_6000_32",
    "price_krw": 1052480,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_gskill_tridentz5neo_rgb_6000_32",
@@ -3438,7 +3452,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_hynix_5600_16",
    "price_krw": 385020,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_hynix_5600_32",
@@ -3480,7 +3494,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_klevv_crasv_rgb_6000_32",
    "price_krw": 918460,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 9
   },
   {
    "product_id": "ram_patriot_viper_venom_rgb_6000_32",
@@ -3494,7 +3508,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_patriot_viper_venom_rgb_6000_32",
    "price_krw": 763000,
    "observed_day": "",
-   "offer_count": 2
+   "offer_count": 0
   },
   {
    "product_id": "ram_samsung_5600_32",
@@ -3508,7 +3522,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_samsung_5600_32",
    "price_krw": 786200,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_samsung_5600_8",
@@ -3522,7 +3536,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_samsung_5600_8",
    "price_krw": 184000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_teamgroup_5600_16",
@@ -3536,7 +3550,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_teamgroup_5600_16",
    "price_krw": 355500,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ram_teamgroup_delta_rgb_6000_32",
@@ -3550,7 +3564,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_teamgroup_delta_rgb_6000_32",
    "price_krw": 889090,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 5
   },
   {
    "product_id": "ssd",
@@ -3564,7 +3578,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd",
    "price_krw": 323480,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ssd_crucial_t500_1tb",
@@ -3590,9 +3604,9 @@
    "url": "https://jigumbuy.com/search?q=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20Platinum%20P41%201TB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ssd_hynix_p41_1tb",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_hynix_p41_1tb",
-   "price_krw": 427790,
+   "price_krw": 427770,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "ssd_hynix_p41_2tb",
@@ -3620,7 +3634,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_kioxia_g3_1tb",
    "price_krw": 341050,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "ssd_samsung_990evo_2tb",
@@ -3634,7 +3648,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_samsung_990evo_2tb",
    "price_krw": 728690,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ssd_samsung_990pro_2tb",
@@ -3648,7 +3662,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_samsung_990pro_2tb",
    "price_krw": 766290,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ssd_sandisk_plus_nvme_1tb",
@@ -3660,7 +3674,7 @@
    "url": "https://jigumbuy.com/search?q=SanDisk%20SSD%20PLUS%20M.2%20NVMe%201TB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ssd_sandisk_plus_nvme_1tb",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_sandisk_plus_nvme_1tb",
-   "price_krw": 225640,
+   "price_krw": 225630,
    "observed_day": "",
    "offer_count": 9
   },
@@ -3676,7 +3690,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_solidigm_p44pro_2tb",
    "price_krw": 695160,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ssd_wd_sn850x_1tb",
@@ -3760,7 +3774,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mb_b860m_steel_legend_wifi_dnd",
    "price_krw": 271910,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cooler_aio_titan360_rx_lcd_white",
@@ -3772,7 +3786,7 @@
    "url": "https://jigumbuy.com/search?q=CORSAIR%20iCUE%20LINK%20TITAN360%20RX%20LCD%20(%ED%99%94%EC%9D%B4%ED%8A%B8)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=cooler_aio_titan360_rx_lcd_white",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_aio_titan360_rx_lcd_white",
-   "price_krw": 251250,
+   "price_krw": 250750,
    "observed_day": "",
    "offer_count": 9
   },
@@ -3788,7 +3802,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_aio_msi_i360_white",
    "price_krw": 142500,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 5
   },
   {
    "product_id": "cooler_aio_lianli_hydroshift2_lcdc_360cl_white",
@@ -3816,7 +3830,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_aio_arctic_lf3pro_240_argb_white",
    "price_krw": 160250,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "macmini_m6_24_512",
@@ -3872,7 +3886,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_256",
    "price_krw": 2371190,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_256",
@@ -3928,7 +3942,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_512",
    "price_krw": 2551530,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "phone_fold8ultra_1tb",
@@ -3940,9 +3954,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20Z%20%ED%8F%B4%EB%93%9C8%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%EC%9E%90%EA%B8%89%EC%A0%9C%201TB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8ultra_1tb",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_1tb",
-   "price_krw": 3184500,
+   "price_krw": 3184450,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_512",
@@ -3984,7 +3998,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_air_pentawave_z06d_white",
    "price_krw": 64900,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cooler_air_deepcool_ak620_digital_se_black",
@@ -3998,7 +4012,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_air_deepcool_ak620_digital_se_black",
    "price_krw": 67920,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "cooler_aio_arctic_lf3pro_360_argb_black",
@@ -4012,7 +4026,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_aio_arctic_lf3pro_360_argb_black",
    "price_krw": 187000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "case_darkflash_ds900_argb_black",
@@ -4026,7 +4040,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=case_darkflash_ds900_argb_black",
    "price_krw": 63000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "case_nzxt_h6_flow_rgb_black",
@@ -4040,7 +4054,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=case_nzxt_h6_flow_rgb_black",
    "price_krw": 169450,
    "observed_day": "",
-   "offer_count": 3
+   "offer_count": 0
   },
   {
    "product_id": "case_antec_c5_mesh_argb_btf_black",
@@ -4054,7 +4068,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=case_antec_c5_mesh_argb_btf_black",
    "price_krw": 152000,
    "observed_day": "",
-   "offer_count": 3
+   "offer_count": 0
   },
   {
    "product_id": "case_fractal_north_tg_dark_tint_charcoal",
@@ -4068,7 +4082,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=case_fractal_north_tg_dark_tint_charcoal",
    "price_krw": 218470,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 0
   },
   {
    "product_id": "gpu_arc_b580_maxsun_milestone_12",
@@ -4096,7 +4110,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_arc_pro_b70_intel_32",
    "price_krw": 2679020,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "gpu_arc_b580_asrock_challenger_12",
@@ -4642,7 +4656,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air_purifier_lg_as076mwhc",
    "price_krw": 218280,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "peri_15794822",
@@ -4656,7 +4670,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_15794822",
    "price_krw": 7300,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "peri_18732806",
@@ -4684,7 +4698,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_20472245",
    "price_krw": 21290,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "peri_104967371",
@@ -4696,7 +4710,7 @@
    "url": "https://jigumbuy.com/search?q=JONSBO%20M202%20SSD%20HEATSINK%20(%EB%B8%94%EB%9E%99)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=peri_104967371",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_104967371",
-   "price_krw": 8790,
+   "price_krw": 8690,
    "observed_day": "",
    "offer_count": 6
   },
@@ -4710,7 +4724,7 @@
    "url": "https://jigumbuy.com/search?q=ARCTIC%20MX-7%20%EC%84%9C%EB%A6%B0%20(8g)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=peri_103066262",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_103066262",
-   "price_krw": 12770,
+   "price_krw": 12900,
    "observed_day": "",
    "offer_count": 9
   },
@@ -4740,7 +4754,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_108409373",
    "price_krw": 7670,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "peri_9723438",
@@ -4782,7 +4796,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_13509155",
    "price_krw": 29900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "peri_2836025",
@@ -4824,7 +4838,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=peri_8820068",
    "price_krw": 11750,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "peri_58915094",
@@ -4894,7 +4908,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_54696929",
    "price_krw": 71150,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "dock_91869917",
@@ -4908,7 +4922,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_91869917",
    "price_krw": 26900,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "dock_93860498",
@@ -4964,7 +4978,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_73949510",
    "price_krw": 221000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "dock_13345964",
@@ -4978,7 +4992,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_13345964",
    "price_krw": 112000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "dock_39251657",
@@ -5006,7 +5020,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_13347188",
    "price_krw": 248000,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "dock_31964567",
@@ -5020,7 +5034,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dock_31964567",
    "price_krw": 219900,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "dock_101069801",
@@ -5088,7 +5102,7 @@
    "url": "https://jigumbuy.com/search?q=TP-LINK%20Archer%20AX53%20%EC%9C%A0%EB%AC%B4%EC%84%A0%EA%B3%B5%EC%9C%A0%EA%B8%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=net_16570391",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_16570391",
-   "price_krw": 74000,
+   "price_krw": 71150,
    "observed_day": "",
    "offer_count": 9
   },
@@ -5132,7 +5146,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_106694339",
    "price_krw": 52720,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 10
   },
   {
    "product_id": "net_97471130",
@@ -5158,9 +5172,9 @@
    "url": "https://jigumbuy.com/search?q=TP-LINK%20Archer%20AX17%20%EC%9C%A0%EB%AC%B4%EC%84%A0%EA%B3%B5%EC%9C%A0%EA%B8%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=net_28954172",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_28954172",
-   "price_krw": 36660,
+   "price_krw": 34800,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "net_16305380",
@@ -5174,7 +5188,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_16305380",
    "price_krw": 167100,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "net_89650169",
@@ -5186,7 +5200,7 @@
    "url": "https://jigumbuy.com/search?q=EFM%20ipTIME%20BE5100M%20%EC%9C%A0%EB%AC%B4%EC%84%A0%EA%B3%B5%EC%9C%A0%EA%B8%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=net_89650169",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_89650169",
-   "price_krw": 108900,
+   "price_krw": 109000,
    "observed_day": "",
    "offer_count": 9
   },
@@ -5244,7 +5258,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_13415255",
    "price_krw": 50610,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "net_13414052",
@@ -5258,7 +5272,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_13414052",
    "price_krw": 39850,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "net_18880652",
@@ -5272,7 +5286,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_18880652",
    "price_krw": 37110,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "net_3005136",
@@ -5286,7 +5300,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_3005136",
    "price_krw": 14150,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "net_103480361",
@@ -5328,7 +5342,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_71218661",
    "price_krw": 15400,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "net_102489788",
@@ -5342,7 +5356,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_102489788",
    "price_krw": 20410,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "net_101079287",
@@ -5356,7 +5370,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_101079287",
    "price_krw": 22900,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 0
   },
   {
    "product_id": "net_97405865",
@@ -5384,7 +5398,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=net_124238646",
    "price_krw": 69900,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "tv_122641101",
@@ -5398,7 +5412,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122641101",
    "price_krw": 791720,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122627956",
@@ -5410,9 +5424,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20Mini%20LED%20KU55MH75AFXKR%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_122627956",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122627956",
-   "price_krw": 884360,
+   "price_krw": 882450,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "tv_122629024",
@@ -5426,7 +5440,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122629024",
    "price_krw": 1070370,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122616533",
@@ -5438,9 +5452,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20Mini%20LED%20KU65MH75AFXKR%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_122616533",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122616533",
-   "price_krw": 1056350,
+   "price_krw": 1062130,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "tv_122628974",
@@ -5452,9 +5466,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%84%A4%EC%98%A4QLED%20KQ65QNH70AFXKR%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_122628974",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122628974",
-   "price_krw": 1552760,
+   "price_krw": 1531200,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "tv_93702980",
@@ -5482,7 +5496,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122628074",
    "price_krw": 598470,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122689947",
@@ -5494,7 +5508,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20NANO%204K%20UHD%20AI%2055NU810BENA%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_122689947",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122689947",
-   "price_krw": 786120,
+   "price_krw": 802750,
    "observed_day": "",
    "offer_count": 10
   },
@@ -5510,7 +5524,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122623210",
    "price_krw": 806670,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122651716",
@@ -5522,9 +5536,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20QNED%20AI%2055QNED70BKA%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_122651716",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122651716",
-   "price_krw": 1055440,
+   "price_krw": 1055450,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "tv_45314609",
@@ -5536,9 +5550,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%AC%EB%A0%88%EB%93%9C%20OLED55B4KNA%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_45314609",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_45314609",
-   "price_krw": 1133320,
+   "price_krw": 1133330,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "tv_92376488",
@@ -5550,9 +5564,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%9A%B8%ED%8A%B8%EB%9D%BCHD%20AI%2065UA7500ENA%20(%EC%8A%A4%ED%83%A0%EB%93%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=tv_92376488",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_92376488",
-   "price_krw": 977060,
+   "price_krw": 977070,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "tv_122623095",
@@ -5566,7 +5580,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122623095",
    "price_krw": 978480,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122689577",
@@ -5580,7 +5594,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122689577",
    "price_krw": 1550190,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122689931",
@@ -5594,7 +5608,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122689931",
    "price_krw": 566720,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_122619211",
@@ -5678,7 +5692,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_122666627",
    "price_krw": 600000,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "tv_96258203",
@@ -5692,7 +5706,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_96258203",
    "price_krw": 1099000,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "tv_122666782",
@@ -5762,7 +5776,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_75374897",
    "price_krw": 1587360,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "tv_64377782",
@@ -5776,7 +5790,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=tv_64377782",
    "price_krw": 1290000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "ink_1704121",
@@ -5790,7 +5804,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_1704121",
    "price_krw": 84390,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_3403268",
@@ -5804,7 +5818,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_3403268",
    "price_krw": 32900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_3987522",
@@ -5832,7 +5846,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_4420028",
    "price_krw": 70900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_5606934",
@@ -5860,7 +5874,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6021455",
    "price_krw": 10840,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "ink_6169180",
@@ -5874,7 +5888,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6169180",
    "price_krw": 12540,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_6269672",
@@ -5888,7 +5902,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6269672",
    "price_krw": 13400,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_6290137",
@@ -5902,7 +5916,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6290137",
    "price_krw": 60590,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_6497481",
@@ -5916,7 +5930,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6497481",
    "price_krw": 10920,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "ink_6740869",
@@ -5930,7 +5944,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_6740869",
    "price_krw": 32000,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "ink_8048320",
@@ -5944,7 +5958,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_8048320",
    "price_krw": 12120,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "printer_9847101",
@@ -5958,7 +5972,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_9847101",
    "price_krw": 320300,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_10762551",
@@ -5972,7 +5986,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_10762551",
    "price_krw": 129440,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "printer_11099049",
@@ -5986,7 +6000,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_11099049",
    "price_krw": 284490,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "printer_13188239",
@@ -6000,7 +6014,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_13188239",
    "price_krw": 84900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "printer_13188494",
@@ -6014,7 +6028,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_13188494",
    "price_krw": 84900,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "printer_13289228",
@@ -6042,7 +6056,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_14092526",
    "price_krw": 339000,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 0
   },
   {
    "product_id": "printer_14092802",
@@ -6056,7 +6070,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_14092802",
    "price_krw": 359000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_14170781",
@@ -6084,7 +6098,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_14171189",
    "price_krw": 60371,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_14489153",
@@ -6098,7 +6112,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_14489153",
    "price_krw": 76890,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_15397400",
@@ -6110,9 +6124,9 @@
    "url": "https://jigumbuy.com/search?q=Epson%20%EC%A0%95%ED%92%88%20T03Y%20(T03Y670)%204%EC%83%89%20%EC%84%B8%ED%8A%B8",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ink_15397400",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_15397400",
-   "price_krw": 39440,
+   "price_krw": 39390,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 10
   },
   {
    "product_id": "printer_16908371",
@@ -6126,7 +6140,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_16908371",
    "price_krw": 247000,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 9
   },
   {
    "product_id": "printer_18007364",
@@ -6140,7 +6154,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_18007364",
    "price_krw": 376390,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "ink_18728039",
@@ -6152,7 +6166,7 @@
    "url": "https://jigumbuy.com/search?q=Canon%20%EC%A0%95%ED%92%88%20CRG-069BK%20%EA%B2%80%EC%A0%95",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ink_18728039",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_18728039",
-   "price_krw": 99060,
+   "price_krw": 99050,
    "observed_day": "",
    "offer_count": 7
   },
@@ -6168,7 +6182,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_29983955",
    "price_krw": 498990,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 9
   },
   {
    "product_id": "printer_30498626",
@@ -6182,7 +6196,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_30498626",
    "price_krw": 279000,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 0
   },
   {
    "product_id": "printer_30498845",
@@ -6196,7 +6210,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_30498845",
    "price_krw": 358990,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ink_30612629",
@@ -6210,7 +6224,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_30612629",
    "price_krw": 14900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ink_31394708",
@@ -6224,7 +6238,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_31394708",
    "price_krw": 314890,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "printer_31463999",
@@ -6238,7 +6252,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_31463999",
    "price_krw": 336480,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "ink_31464101",
@@ -6252,7 +6266,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ink_31464101",
    "price_krw": 88900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "printer_75470327",
@@ -6264,7 +6278,7 @@
    "url": "https://jigumbuy.com/search?q=Brother%20%EC%A0%95%ED%92%88%20%EB%AC%B4%ED%95%9C%20DCP-T730DW%20(%EB%AC%B4%ED%95%9C%EC%9E%89%ED%81%AC)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=printer_75470327",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_75470327",
-   "price_krw": 289000,
+   "price_krw": 294000,
    "observed_day": "",
    "offer_count": 9
   },
@@ -6280,7 +6294,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_75470762",
    "price_krw": 389000,
    "observed_day": "",
-   "offer_count": 13
+   "offer_count": 0
   },
   {
    "product_id": "printer_75471215",
@@ -6294,7 +6308,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_75471215",
    "price_krw": 249000,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 0
   },
   {
    "product_id": "printer_75990344",
@@ -6308,7 +6322,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_75990344",
    "price_krw": 78900,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "printer_96580025",
@@ -6322,7 +6336,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_96580025",
    "price_krw": 429000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "printer_122632262",
@@ -6336,7 +6350,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_122632262",
    "price_krw": 291530,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "printer_124021382",
@@ -6350,7 +6364,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=printer_124021382",
    "price_krw": 299900,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "label_2794885",
@@ -6364,7 +6378,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_2794885",
    "price_krw": 97100,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "label_5352422",
@@ -6378,7 +6392,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_5352422",
    "price_krw": 449000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "label_3229907",
@@ -6392,7 +6406,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_3229907",
    "price_krw": 198550,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_5570568",
@@ -6420,7 +6434,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_10825431",
    "price_krw": 159000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_4827109",
@@ -6434,7 +6448,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_4827109",
    "price_krw": 79000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_93633131",
@@ -6462,7 +6476,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_21467243",
    "price_krw": 208050,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_17430929",
@@ -6476,7 +6490,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_17430929",
    "price_krw": 194600,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_29888219",
@@ -6516,9 +6530,9 @@
    "url": "https://jigumbuy.com/search?q=Epson%20LabelWorks%20LW-C410",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=label_5392285",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_5392285",
-   "price_krw": 92000,
+   "price_krw": 87500,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "label_20118908",
@@ -6602,7 +6616,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=label_15371600",
    "price_krw": 466990,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "label_6351593",
@@ -6784,7 +6798,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_124167935",
    "price_krw": 1149000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_38451647",
@@ -6812,7 +6826,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_11551928",
    "price_krw": 614000,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_20077685",
@@ -6840,7 +6854,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_124167823",
    "price_krw": 1049000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_6490941",
@@ -6868,7 +6882,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_124130056",
    "price_krw": 1583100,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_11539025",
@@ -6896,7 +6910,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_101955638",
    "price_krw": 1094400,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_6984355",
@@ -6924,7 +6938,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_124129941",
    "price_krw": 1313100,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_96710027",
@@ -6980,7 +6994,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_123722095",
    "price_krw": 2598990,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_6422411",
@@ -7064,7 +7078,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_124129920",
    "price_krw": 1007100,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "motion-bed_11562914",
@@ -7078,7 +7092,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=motion-bed_11562914",
    "price_krw": 745580,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "air-fryer_12859949",
@@ -7090,7 +7104,7 @@
    "url": "https://jigumbuy.com/search?q=%ED%82%A4%EC%B9%9C%EC%95%84%ED%8A%B8%20KNOV-C40",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-fryer_12859949",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_12859949",
-   "price_krw": 158760,
+   "price_krw": 158640,
    "observed_day": "",
    "offer_count": 3
   },
@@ -7202,9 +7216,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%BF%A0%EC%BF%A0%EC%A0%84%EC%9E%90%20CAFO-C1810EDG",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-fryer_62164070",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_62164070",
-   "price_krw": 167200,
+   "price_krw": 171000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "air-fryer_67403135",
@@ -7216,7 +7230,7 @@
    "url": "https://jigumbuy.com/search?q=%ED%85%8C%ED%8C%94%20EY145AK0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-fryer_67403135",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_67403135",
-   "price_krw": 91430,
+   "price_krw": 91310,
    "observed_day": "",
    "offer_count": 10
   },
@@ -7260,7 +7274,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_72816731",
    "price_krw": 81000,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 9
   },
   {
    "product_id": "air-fryer_73560935",
@@ -7400,7 +7414,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_122625383",
    "price_krw": 239000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "air-fryer_124182087",
@@ -7426,7 +7440,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%88%EC%9D%B4%EC%96%B4%20MC-AF5503",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-fryer_124247932",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fryer_124247932",
-   "price_krw": 167880,
+   "price_krw": 167760,
    "observed_day": "",
    "offer_count": 10
   },
@@ -7510,7 +7524,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20FFS300-W3",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=fan-heater_4505053",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_4505053",
-   "price_krw": 164060,
+   "price_krw": 163610,
    "observed_day": "",
    "offer_count": 10
   },
@@ -7594,7 +7608,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%8B%A0%EC%9D%BC%EC%A0%84%EC%9E%90%20SFH-BH900%20(%EC%9D%BC%EB%B0%98%EA%B5%AC%EB%A7%A4)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=fan-heater_17843837",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_17843837",
-   "price_krw": 430950,
+   "price_krw": 430870,
    "observed_day": "",
    "offer_count": 9
   },
@@ -7638,7 +7652,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_18167363",
    "price_krw": 54900,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "fan-heater_18587141",
@@ -7678,7 +7692,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A3%A8%EB%A9%94%EB%82%98%20WARMER%20POT%20PRO%20%EB%AF%B8%EB%8B%88%20%EC%98%A8%ED%92%8D%EA%B8%B0%20(1%EA%B0%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=fan-heater_28888160",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_28888160",
-   "price_krw": 68980,
+   "price_krw": 68960,
    "observed_day": "",
    "offer_count": 10
   },
@@ -7694,7 +7708,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_29958284",
    "price_krw": 64760,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 4
   },
   {
    "product_id": "fan-heater_67976054",
@@ -7848,7 +7862,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_99712685",
    "price_krw": 113790,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "fan-heater_99734735",
@@ -7902,7 +7916,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A3%A8%EB%A9%94%EB%82%98%20WARMER%20FRAME%20(1%EA%B0%9C)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=fan-heater_100843157",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_100843157",
-   "price_krw": 127360,
+   "price_krw": 127000,
    "observed_day": "",
    "offer_count": 10
   },
@@ -7918,7 +7932,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_101015594",
    "price_krw": 63900,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 5
   },
   {
    "product_id": "fan-heater_101073515",
@@ -7958,7 +7972,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20FBHE150-PWK",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=fan-heater_124375915",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=fan-heater_124375915",
-   "price_krw": 109000,
+   "price_krw": 104400,
    "observed_day": "",
    "offer_count": 10
   },
@@ -8112,7 +8126,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EB%BD%80%EC%86%A1%20DN3E170-LWK%20(%EC%9D%BC%EB%B0%98%EA%B5%AC%EB%A7%A4)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=dehumidifier_16845077",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dehumidifier_16845077",
-   "price_krw": 258240,
+   "price_krw": 257280,
    "observed_day": "",
    "offer_count": 10
   },
@@ -8156,7 +8170,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dehumidifier_19395899",
    "price_krw": 215170,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "dehumidifier_19786703",
@@ -8210,7 +8224,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%EB%BD%80%EC%86%A1%20DXWE210-NGK",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=dehumidifier_43491230",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dehumidifier_43491230",
-   "price_krw": 397260,
+   "price_krw": 397170,
    "observed_day": "",
    "offer_count": 10
   },
@@ -8364,7 +8378,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%BA%90%EB%A6%AC%EC%96%B4%20CDHC-120AUNWOXH",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=dehumidifier_93697988",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dehumidifier_93697988",
-   "price_krw": 165790,
+   "price_krw": 160260,
    "observed_day": "",
    "offer_count": 6
   },
@@ -8532,7 +8546,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20DQ214MWGA",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=dehumidifier_123695395",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=dehumidifier_123695395",
-   "price_krw": 543280,
+   "price_krw": 537500,
    "observed_day": "",
    "offer_count": 10
   },
@@ -8604,7 +8618,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_3102683",
    "price_krw": 40900,
    "observed_day": "",
-   "offer_count": 6
+   "offer_count": 0
   },
   {
    "product_id": "vacuum_4743377",
@@ -8742,9 +8756,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%8C%8C%EC%9B%8C%EB%AA%A8%EC%85%98%20VC33M4141L4",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=vacuum_14632544",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_14632544",
-   "price_krw": 408290,
+   "price_krw": 399900,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 6
   },
   {
    "product_id": "vacuum_15052268",
@@ -8758,7 +8772,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_15052268",
    "price_krw": 199000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 10
   },
   {
    "product_id": "vacuum_15052307",
@@ -8854,7 +8868,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%8B%B8%EC%9D%B4%ED%82%B9%20C40WGY",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=vacuum_20722610",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_20722610",
-   "price_krw": 189890,
+   "price_krw": 189880,
    "observed_day": "",
    "offer_count": 10
   },
@@ -8868,7 +8882,7 @@
    "url": "https://jigumbuy.com/search?q=%ED%85%8C%EB%A0%8C%EC%B8%A0%20DK-4003A",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=vacuum_27549065",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_27549065",
-   "price_krw": 41730,
+   "price_krw": 41720,
    "observed_day": "",
    "offer_count": 8
   },
@@ -8996,7 +9010,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=vacuum_122678175",
    "price_krw": 45450,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 3
   },
   {
    "product_id": "vacuum_122699241",
@@ -9066,7 +9080,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_3366972",
    "price_krw": 1191100,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_3366993",
@@ -9080,7 +9094,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_3366993",
    "price_krw": 834400,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_4043641",
@@ -9108,7 +9122,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6685138",
    "price_krw": 64860,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6710383",
@@ -9122,7 +9136,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6710383",
    "price_krw": 136250,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6710425",
@@ -9136,7 +9150,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6710425",
    "price_krw": 64890,
    "observed_day": "",
-   "offer_count": 7
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6710503",
@@ -9150,7 +9164,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6710503",
    "price_krw": 65800,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6717343",
@@ -9178,7 +9192,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6717364",
    "price_krw": 140390,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6717400",
@@ -9192,7 +9206,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6717400",
    "price_krw": 178440,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6809674",
@@ -9206,7 +9220,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6809674",
    "price_krw": 275000,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "mattress_6809797",
@@ -9220,7 +9234,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6809797",
    "price_krw": 355680,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "mattress_12621476",
@@ -9260,7 +9274,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%8B%9C%EB%AA%AC%EC%8A%A4%20%EB%B7%B0%ED%8B%B0%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EC%9E%90%EC%8A%A4%EB%AF%BC%20%EB%A7%A4%ED%8A%B8%EB%A6%AC%EC%8A%A4%20Q%20(33cm)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mattress_14639810",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_14639810",
-   "price_krw": 2356000,
+   "price_krw": 2420600,
    "observed_day": "",
    "offer_count": 10
   },
@@ -9514,7 +9528,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_33330656",
    "price_krw": 441040,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_33330671",
@@ -9528,7 +9542,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_33330671",
    "price_krw": 389250,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "mattress_90154280",
@@ -9542,7 +9556,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_90154280",
    "price_krw": 493120,
    "observed_day": "",
-   "offer_count": 2
+   "offer_count": 0
   },
   {
    "product_id": "mattress_98084366",
@@ -9556,7 +9570,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_98084366",
    "price_krw": 91950,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 0
   },
   {
    "product_id": "mattress_98084684",
@@ -9570,7 +9584,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_98084684",
    "price_krw": 146790,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "mattress_122656523",
@@ -9764,7 +9778,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20AP230DAPDHH1%20(%EA%B8%B0%EB%B3%B8%EC%84%A4%EC%B9%98%EB%B9%84%20%EB%B3%84%EB%8F%84)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-conditioner_100003673",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-conditioner_100003673",
-   "price_krw": 3949180,
+   "price_krw": 3949080,
    "observed_day": "",
    "offer_count": 5
   },
@@ -9890,7 +9904,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%8B%A0%EC%9D%BC%EC%A0%84%EC%9E%90%20SIF-16JWK",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=air-fan_2537131",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=air-fan_2537131",
-   "price_krw": 53580,
+   "price_krw": 50900,
    "observed_day": "",
    "offer_count": 9
   },
@@ -10184,9 +10198,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20MW23GD",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_4627655",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_4627655",
-   "price_krw": 139880,
+   "price_krw": 139870,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_4627664",
@@ -10242,7 +10256,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_9570627",
    "price_krw": 52820,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_12504221",
@@ -10310,7 +10324,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MWJ25E",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_16623374",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_16623374",
-   "price_krw": 191530,
+   "price_krw": 190950,
    "observed_day": "",
    "offer_count": 10
   },
@@ -10324,9 +10338,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MWJ23E",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_16893962",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_16893962",
-   "price_krw": 167310,
+   "price_krw": 170320,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_18851288",
@@ -10338,9 +10352,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20MW20CDN",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_18851288",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_18851288",
-   "price_krw": 134430,
+   "price_krw": 134440,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_19006160",
@@ -10408,9 +10422,9 @@
    "url": "https://jigumbuy.com/search?q=%EB%A6%B0%EB%82%98%EC%9D%B4%20RMW-C20S",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_52370450",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_52370450",
-   "price_krw": 74820,
+   "price_krw": 76475,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_81716516",
@@ -10450,7 +10464,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%BF%A0%EC%BF%A0%EC%A0%84%EC%9E%90%20CMW-SF2310EW",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_91036967",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_91036967",
-   "price_krw": 109670,
+   "price_krw": 109480,
    "observed_day": "",
    "offer_count": 10
   },
@@ -10466,7 +10480,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_98088335",
    "price_krw": 85950,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 10
   },
   {
    "product_id": "microwave_99947780",
@@ -10494,7 +10508,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_101154698",
    "price_krw": 94340,
    "observed_day": "",
-   "offer_count": 8
+   "offer_count": 7
   },
   {
    "product_id": "microwave_106710491",
@@ -10506,9 +10520,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MWE25HD",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_106710491",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_106710491",
-   "price_krw": 221360,
+   "price_krw": 228120,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "microwave_106749122",
@@ -10576,7 +10590,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EB%94%94%EC%98%A4%EC%8A%A4%20MW23GDI",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=microwave_122706647",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=microwave_122706647",
-   "price_krw": 139350,
+   "price_krw": 139870,
    "observed_day": "",
    "offer_count": 10
   },
@@ -10620,7 +10634,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_12447203",
    "price_krw": 283950,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "oven_13930799",
@@ -10646,9 +10660,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC%20%ED%81%90%EC%BB%A4%20%EC%98%A4%EB%B8%90%20MC35A8599%20(%EA%B8%80%EB%9E%A8%ED%99%94%EC%9D%B4%ED%8A%B8)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=oven_13930961",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_13930961",
-   "price_krw": 861900,
+   "price_krw": 906390,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 6
   },
   {
    "product_id": "oven_13931021",
@@ -10690,7 +10704,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_15611609",
    "price_krw": 149000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "oven_15675770",
@@ -10816,7 +10830,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_17565221",
    "price_krw": 399110,
    "observed_day": "",
-   "offer_count": 5
+   "offer_count": 3
   },
   {
    "product_id": "oven_17565260",
@@ -10844,7 +10858,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_19005944",
    "price_krw": 392340,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 10
   },
   {
    "product_id": "oven_28650878",
@@ -10856,7 +10870,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MLJ39EWO",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=oven_28650878",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_28650878",
-   "price_krw": 322150,
+   "price_krw": 318390,
    "observed_day": "",
    "offer_count": 10
   },
@@ -10914,7 +10928,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_73253252",
    "price_krw": 179550,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "oven_76075619",
@@ -10982,9 +10996,9 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MLJ32HWS",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=oven_97112390",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_97112390",
-   "price_krw": 673730,
+   "price_krw": 673740,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "oven_97363820",
@@ -11010,7 +11024,7 @@
    "url": "https://jigumbuy.com/search?q=LG%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20MLJ39ER",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=oven_106767332",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=oven_106767332",
-   "price_krw": 446530,
+   "price_krw": 460420,
    "observed_day": "",
    "offer_count": 10
   },
@@ -11136,7 +11150,7 @@
    "url": "https://jigumbuy.com/search?q=%ED%95%84%EB%A6%BD%EC%8A%A4%202200%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EB%9D%BC%EB%96%BC%ED%81%B4%EB%9E%98%EC%8B%9D%20EP2220%2F13",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=coffee-machine_9427128",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_9427128",
-   "price_krw": 336190,
+   "price_krw": 335880,
    "observed_day": "",
    "offer_count": 5
   },
@@ -11220,9 +11234,9 @@
    "url": "https://jigumbuy.com/search?q=%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C%20%EC%8B%9C%ED%8B%B0%EC%A6%88%20D113%20(%ED%99%94%EC%9D%B4%ED%8A%B8)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=coffee-machine_13192118",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_13192118",
-   "price_krw": 199990,
+   "price_krw": 249000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "coffee-machine_13192295",
@@ -11332,9 +11346,9 @@
    "url": "https://jigumbuy.com/search?q=%EB%93%9C%EB%A1%B1%EA%B8%B0%20%EB%A7%88%EA%B7%B8%EB%8B%88%ED%94%BC%EC%B9%B4%20%EC%97%90%EB%B3%B4%20KRECAM290.31.SB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=coffee-machine_21205988",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_21205988",
-   "price_krw": 715440,
+   "price_krw": 720000,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 9
   },
   {
    "product_id": "coffee-machine_21526730",
@@ -11346,7 +11360,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C%20%EC%97%90%EC%84%BC%EC%9E%90%20%EB%AF%B8%EB%8B%88%20C30%20%EC%8A%A4%ED%83%80%ED%84%B0%ED%8C%A9",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=coffee-machine_21526730",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_21526730",
-   "price_krw": 140110,
+   "price_krw": 141690,
    "observed_day": "",
    "offer_count": 9
   },
@@ -11404,7 +11418,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_60321416",
    "price_krw": 175400,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 3
   },
   {
    "product_id": "coffee-machine_91909181",
@@ -11430,9 +11444,9 @@
    "url": "https://jigumbuy.com/search?q=%ED%95%84%EB%A6%BD%EC%8A%A4%20800%EC%8B%9C%EB%A6%AC%EC%A6%88%20EP0820%2F00",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=coffee-machine_99745514",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=coffee-machine_99745514",
-   "price_krw": 283940,
+   "price_krw": 219990,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 10
   },
   {
    "product_id": "coffee-machine_99837338",
@@ -11544,7 +11558,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=cooler_air_rt400_black",
    "price_krw": 22900,
    "observed_day": "",
-   "offer_count": 11
+   "offer_count": 0
   },
   {
    "product_id": "mb_a620m_h_pcdirect",
@@ -11556,7 +11570,7 @@
    "url": "https://jigumbuy.com/search?q=GIGABYTE%20A620M%20H%20%ED%94%BC%EC%94%A8%EB%94%94%EB%A0%89%ED%8A%B8",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mb_a620m_h_pcdirect",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mb_a620m_h_pcdirect",
-   "price_krw": 97350,
+   "price_krw": 96910,
    "observed_day": "",
    "offer_count": 9
   },
@@ -11572,7 +11586,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=case_daven_aqua_diver_black",
    "price_krw": 41050,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "monitor_lg_27gs75q",
@@ -11614,7 +11628,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=monitor_lg_32gs94u",
    "price_krw": 1200000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 3
   },
   {
    "product_id": "monitor_lg_32gx870a",
@@ -11626,9 +11640,9 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%EA%B8%B0%EC%96%B4%20OLED%2032GX870A",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=monitor_lg_32gx870a",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=monitor_lg_32gx870a",
-   "price_krw": 1613940,
+   "price_krw": 1613990,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "monitor_lg_34wr50qk",
@@ -11684,7 +11698,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=monitor_samsung_s32dg800",
    "price_krw": 2159620,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 3
   },
   {
    "product_id": "monitor_samsung_s49cg934",
@@ -11768,7 +11782,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_lg_15z90s_ga50k",
    "price_krw": 1750370,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 7
   },
   {
    "product_id": "laptop_lg_17z90s_ga5ck",
@@ -11796,7 +11810,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_hp_aero13_bg0029au",
    "price_krw": 2298000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "laptop_lenovo_loq15arp9_r7_4050",
@@ -11810,7 +11824,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_lenovo_loq15arp9_r7_4050",
    "price_krw": 2014600,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 4
   },
   {
    "product_id": "laptop_samsung_nt750xqa_kc01b",
@@ -11850,9 +11864,9 @@
    "url": "https://jigumbuy.com/search?q=MSI%20%EC%86%8C%EB%93%9C%20GF76%20HX%20B14WFK-i7%20QHD%20%C2%B7%20RTX%205060%20%C2%B7%2016GB%2F512GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=laptop_msi_gf76hx_b14wfk_i7_qhd",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_msi_gf76hx_b14wfk_i7_qhd",
-   "price_krw": 2240400,
+   "price_krw": 1900000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 5
   },
   {
    "product_id": "laptop_lenovo_83je00wrkr_5060",
@@ -11880,7 +11894,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_hp_victus16_r1711tx",
    "price_krw": 1800000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 2
   },
   {
    "product_id": "laptop_acer_nitrov16s_anv16s41_r6zq",
@@ -11894,7 +11908,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_acer_nitrov16s_anv16s41_r6zq",
    "price_krw": 2190000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 4
   },
   {
    "product_id": "laptop_samsung_nt940xjg_kc51s",
@@ -11922,7 +11936,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_samsung_nt940xjg_kl72s",
    "price_krw": 3648000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 7
   },
   {
    "product_id": "laptop_samsung_nt960xjg_kc51g",
@@ -11936,7 +11950,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_samsung_nt960xjg_kc51g",
    "price_krw": 2732990,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "laptop_samsung_nt960xjg_kl72g",
@@ -11950,7 +11964,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=laptop_samsung_nt960xjg_kl72g",
    "price_krw": 3551990,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "laptop_samsung_nt960xjg_kl72g_1tb",
@@ -12048,7 +12062,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_58849616",
    "price_krw": 524640,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "auto_robot-vacuum_103752161",
@@ -12118,7 +12132,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_106687076",
    "price_krw": 699000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 3
   },
   {
    "product_id": "auto_robot-vacuum_104320955",
@@ -12146,7 +12160,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_104320862",
    "price_krw": 1090000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 4
   },
   {
    "product_id": "auto_robot-vacuum_104320622",
@@ -12160,7 +12174,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_104320622",
    "price_krw": 890000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 4
   },
   {
    "product_id": "auto_robot-vacuum_108229415",
@@ -12216,7 +12230,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_96650210",
    "price_krw": 729000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 10
   },
   {
    "product_id": "auto_robot-vacuum_124468606",
@@ -12272,7 +12286,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_122638042",
    "price_krw": 536410,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "auto_robot-vacuum_56061341",
@@ -12300,7 +12314,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_123436403",
    "price_krw": 500960,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "auto_robot-vacuum_124034050",
@@ -12312,9 +12326,9 @@
    "url": "https://jigumbuy.com/search?q=%EB%A1%9C%EB%B3%B4%EB%9D%BD%20Qrevo%20L%20Pro",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_robot-vacuum_124034050",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_124034050",
-   "price_krw": 479000,
+   "price_krw": 499000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 10
   },
   {
    "product_id": "auto_robot-vacuum_74335256",
@@ -12398,7 +12412,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_90500882",
    "price_krw": 279000,
    "observed_day": "",
-   "offer_count": 4
+   "offer_count": 0
   },
   {
    "product_id": "auto_robot-vacuum_94569083",
@@ -12426,7 +12440,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_103877486",
    "price_krw": 830080,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 10
   },
   {
    "product_id": "auto_robot-vacuum_92104061",
@@ -12454,7 +12468,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_93805973",
    "price_krw": 579000,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "auto_robot-vacuum_107723801",
@@ -12482,7 +12496,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_105677849",
    "price_krw": 649000,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 9
   },
   {
    "product_id": "auto_robot-vacuum_66042014",
@@ -12496,7 +12510,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_66042014",
    "price_krw": 395200,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   }
  ]
 }
