@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T20:44:16.496Z",
- "generated_at_kst": "2026-12-29T05:44:16.496+09:00",
+ "generated_at": "2026-12-29T06:13:43.252Z",
+ "generated_at_kst": "2026-12-29T15:13:43.252+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -2344,7 +2344,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20256GB%20%C2%B7%20%EC%8B%A4%EB%B2%84",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_256_silver",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_256_silver",
-   "price_krw": 0,
+   "price_krw": 1154300,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2358,7 +2358,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20512GB%20%C2%B7%20%EC%8B%A4%EB%B2%84",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_512_silver",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_512_silver",
-   "price_krw": 0,
+   "price_krw": 1389990,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2372,7 +2372,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20256GB%20%C2%B7%20%EB%B8%94%EB%9F%AC%EC%8B%9C",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_256_blush",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_256_blush",
-   "price_krw": 0,
+   "price_krw": 1082880,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2386,7 +2386,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20512GB%20%C2%B7%20%EB%B8%94%EB%9F%AC%EC%8B%9C",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_512_blush",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_512_blush",
-   "price_krw": 0,
+   "price_krw": 1278800,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2400,7 +2400,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20256GB%20%C2%B7%20%EC%8B%9C%ED%8A%B8%EB%9F%AC%EC%8A%A4",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_256_citrus",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_256_citrus",
-   "price_krw": 0,
+   "price_krw": 1095090,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2414,7 +2414,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20512GB%20%C2%B7%20%EC%8B%9C%ED%8A%B8%EB%9F%AC%EC%8A%A4",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_512_citrus",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_512_citrus",
-   "price_krw": 0,
+   "price_krw": 1251000,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2428,7 +2428,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20256GB%20%C2%B7%20%EC%9D%B8%EB%94%94%EA%B3%A0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_256_indigo",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_256_indigo",
-   "price_krw": 0,
+   "price_krw": 1082880,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2442,7 +2442,7 @@
    "url": "https://jigumbuy.com/search?q=%EB%A7%A5%EB%B6%81%20%EB%84%A4%EC%98%A4%2013%20(MacBook%20Neo)%20A18%20Pro%20%C2%B7%208GB%20%2F%20512GB%20%C2%B7%20%EC%9D%B8%EB%94%94%EA%B3%A0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=macbook_neo_512_indigo",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=macbook_neo_512_indigo",
-   "price_krw": 0,
+   "price_krw": 1251000,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2752,7 +2752,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5060ti_16",
    "price_krw": 1571700,
    "observed_day": "",
-   "offer_count": 2
+   "offer_count": 0
   },
   {
    "product_id": "gpu_5070",
@@ -2962,7 +2962,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_air_m4_11_128",
    "price_krw": 1066740,
    "observed_day": "",
-   "offer_count": 9
+   "offer_count": 0
   },
   {
    "product_id": "ipad_mini_a17_128",
@@ -2976,7 +2976,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_mini_a17_128",
    "price_krw": 848350,
    "observed_day": "",
-   "offer_count": 10
+   "offer_count": 0
   },
   {
    "product_id": "ipad_pro_m5_256",
@@ -2990,7 +2990,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ipad_pro_m5_256",
    "price_krw": 1704870,
    "observed_day": "",
-   "offer_count": 12
+   "offer_count": 0
   },
   {
    "product_id": "mac",
@@ -11710,7 +11710,7 @@
    "url": "https://jigumbuy.com/search?q=MSI%20MPG%20274URDFW700%20E16M%20(%EB%AC%B4%EA%B2%B0%EC%A0%90)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=monitor_msi_mpg274urdfw700e16m",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=monitor_msi_mpg274urdfw700e16m",
-   "price_krw": 698990,
+   "price_krw": 0,
    "observed_day": "",
    "offer_count": 0
   },
