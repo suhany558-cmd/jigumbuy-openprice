@@ -43,7 +43,7 @@ async function getJson(url, tries = 3) {
   for (let i = 0; i < tries; i += 1) {
     try {
       const res = await fetch(url, {
-        headers: { accept: 'application/json', 'user-agent': USER_AGENT },
+        headers: { accept: 'application/json', 'user-agent': USER_AGENT, origin: API },
       });
       if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
       if (!res.ok) return null;
