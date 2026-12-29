@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T17:52:54.979Z",
- "generated_at_kst": "2026-12-30T02:52:54.979+09:00",
+ "generated_at": "2026-12-29T23:28:54.790Z",
+ "generated_at_kst": "2026-12-30T08:28:54.790+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -3018,7 +3018,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mac_air15_m5",
    "price_krw": 2415300,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "macbook_pro_14_m5_24_1",
@@ -3242,7 +3242,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_1tb",
    "price_krw": 3058000,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_iphone18pro_256",
@@ -3326,7 +3326,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_512",
    "price_krw": 2455100,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "ram",
@@ -3942,7 +3942,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_1tb",
    "price_krw": 3348200,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_512",
