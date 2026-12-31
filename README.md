@@ -53,9 +53,10 @@ curl -s https://raw.githubusercontent.com/suhany558-cmd/jigumbuy-openprice/main/
 | `GET https://jigumbuy.com/api/price-history?product_id=<id 또는 slug>` | 90일 일별 low/high + `summary`(중위가·사분위·기간 최저). |
 | `GET https://jigumbuy.com/api/ext/product?pid=<id>` | 현재 확인가·최근 90일 최저/최고·판매처 수. |
 | `GET https://jigumbuy.com/api/deals` | 오늘 실제로 내린 제품(의심가·단일 판매처 제외). |
-| `GET https://jigumbuy.com/api/catalog` | 등록 제품 전체와 현재가(이 저장소 index.json 의 원천). |
 | `GET https://jigumbuy.com/feed.xml` | 급락 RSS. |
 | `POST https://jigumbuy.com/mcp` | MCP(JSON-RPC). 공식 Registry `com.jigumbuy/price`. 도구: `search_products`·`compare_products`·`get_price_history`·`what_changed_since`·`recommend_3d_build`·`check_compatibility`. |
+
+> **전체 카탈로그 `GET https://jigumbuy.com/api/catalog` 은 2026-12-31(462차)부터 공개 호출이 닫혔습니다.** 지금사 페이지(브라우저) 내부용 bulk 목록이라 외부에서 그대로 부르면 `403 bulk_api_restricted` 가 돌아옵니다. 등록 제품 전체와 현재가는 이 저장소의 `data/index.json` 을 쓰세요 — 그 파일은 지금사 소유 동기화 파이프라인이 전용 파트너 키(`x-jigumbuy-key`)로 `/api/catalog` 을 하루 3회 받아 갱신합니다. 제품 단건 조회는 위의 공개 엔드포인트(`/api/search`·`/api/price-history`·`/api/ext/product`)를 쓰면 됩니다.
 
 ### 3) AI에게 물어보기
 
@@ -93,7 +94,7 @@ POST https://jigumbuy.com/mcp
 
 `.github/workflows/sync.yml` 이 하루 3회(03:10 / 11:10 / 19:10 KST) 실행됩니다.
 
-- 매 실행: `/api/catalog` 1회 → `data/index.json`
+- 매 실행: `/api/catalog` 1회(사이트 내부 bulk 목록 · GitHub Actions 시크릿 `JIGUMBUY_API_KEY` 를 `x-jigumbuy-key` 헤더로) → `data/index.json`
 - UTC 18시대 실행(03:10 KST)만: `/api/price-history` 로 90일 이력 동기화(호출 간 1.2초 간격, 캐시 파괴 파라미터 없음)
 - 변경분만 파일이 바뀌고 커밋 메시지에 `[skip ci]` 를 붙입니다.
 
@@ -113,7 +114,8 @@ node scripts/sync_prices.mjs --mode=meta   # 파일에서 meta.json 재구성(�
 
 - `data/index.json` — current price for all 890 catalog products
 - `data/history/<category>/<id>.json` — 90-day daily low/high + summary
-- Live, keyless, CORS-enabled API: `/api/search`, `/api/price-history`, `/api/ext/product`, `/api/deals`, `/api/catalog`, and an MCP server at `/mcp`
+- Live, keyless, CORS-enabled API: `/api/search`, `/api/price-history`, `/api/ext/product`, `/api/deals`, and an MCP server at `/mcp`
+- The full catalog dump `GET /api/catalog` is site-internal since 2026-12-31 (462nd deploy) and returns `403 bulk_api_restricted` to outside callers; use `data/index.json` in this repo instead (refreshed 3×/day by the owner's pipeline with a dedicated partner key)
 - License: **CC BY 4.0** — attribution to `jigumbuy.com` with a product link required; commercial use allowed
 - Prices include shipping as observed at the seller. Always show the observation date; never interpolate missing days or present a historical low as a current or future price.
 

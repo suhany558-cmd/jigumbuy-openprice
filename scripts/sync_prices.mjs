@@ -2,7 +2,9 @@
 /**
  * 지금사 OpenPrice — 동기화 스크립트
  *
- * 지금사 공개 API만 사용한다(로그인·키 없음). 워커 D1 부담을 줄이기 위해
+ * 지금사 API를 사용한다. 전체 카탈로그(/api/catalog)는 462차부터 사이트 내부(bulk) 전용이라
+ * GitHub Actions 시크릿 JIGUMBUY_API_KEY(지금사 워커의 파트너 키)를 x-jigumbuy-key 헤더로 보낸다.
+ * 나머지 공개 API(/api/price-history 등)는 키 없이도 열려 있다. 워커 D1 부담을 줄이기 위해
  *  ① 호출 간격을 두고(기본 1.2초) ② 캐시를 깨는 파라미터(?v=·타임스탬프)를 붙이지 않고
  *  ③ 하루 한 번만 90일 이력을, 나머지 실행은 카탈로그 현재가만 받는다.
  *
@@ -20,6 +22,7 @@ const API = 'https://jigumbuy.com';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const USER_AGENT = 'jigumbuy-openprice-sync/1.0 (+https://github.com/suhany558-cmd/jigumbuy-openprice)';
+const API_KEY = String(process.env.JIGUMBUY_API_KEY || '').trim();
 
 const args = Object.fromEntries(
   process.argv.slice(2).map((a) => {
@@ -43,10 +46,18 @@ async function getJson(url, tries = 3) {
   for (let i = 0; i < tries; i += 1) {
     try {
       const res = await fetch(url, {
-        headers: { accept: 'application/json', 'user-agent': USER_AGENT, origin: API },
+        headers: {
+          accept: 'application/json',
+          'user-agent': USER_AGENT,
+          origin: API,
+          ...(API_KEY ? { 'x-jigumbuy-key': API_KEY } : {}),
+        },
       });
       if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
-      if (!res.ok) return null;
+      if (!res.ok) {
+        console.warn(`! ${url} — HTTP ${res.status}`);
+        return null;
+      }
       return await res.json();
     } catch (e) {
       if (i === tries - 1) {

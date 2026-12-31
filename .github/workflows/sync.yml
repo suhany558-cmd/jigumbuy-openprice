@@ -10,7 +10,7 @@
       "steps": [
         {"uses": "actions/checkout@v4"},
         {"uses": "actions/setup-node@v4", "with": {"node-version": "20"}},
-        {"name": "sync prices", "env": {"MODE": "${{ github.event.inputs.mode || 'auto' }}"}, "run": "bash scripts/run_sync.sh"}
+        {"name": "sync prices", "env": {"MODE": "${{ github.event.inputs.mode || 'auto' }}", "JIGUMBUY_API_KEY": "${{ secrets.JIGUMBUY_API_KEY }}"}, "run": "bash scripts/run_sync.sh"}
       ]
     }
   }
