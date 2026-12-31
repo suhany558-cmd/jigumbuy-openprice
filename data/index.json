@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T23:31:30.569Z",
- "generated_at_kst": "2026-12-31T08:31:30.569+09:00",
+ "generated_at": "2026-12-31T12:04:38.505Z",
+ "generated_at_kst": "2026-12-31T21:04:38.505+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -356,7 +356,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9D%B8%EC%8A%A4%ED%83%80360%20ONE%20RS%20%ED%8A%B8%EC%9C%88%20%EC%97%90%EB%94%94%EC%85%98%20(%ED%95%B4%EC%99%B8%EA%B5%AC%EB%A7%A4)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_actioncam_17184836",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_actioncam_17184836",
-   "price_krw": 622800,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 2
   },
@@ -1994,7 +1994,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20Q%2FQS%20%EC%A0%84%EC%9A%A9%20CAF-D0S5%20%EC%9D%BC%EC%B2%B4%ED%98%95%ED%95%84%ED%84%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_7620748",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_7620748",
-   "price_krw": 47800,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2008,7 +2008,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9C%84%EB%8B%89%EC%8A%A4%20%ED%83%80%EC%9B%8C%20%EC%97%A3%EC%A7%80%20%EC%BB%B4%ED%8C%A9%ED%8A%B8%20%EC%A0%84%EC%9A%A9%20Q(KR)%20%EC%9D%BC%EC%B2%B4%ED%98%95%ED%95%84%ED%84%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_29857463",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_29857463",
-   "price_krw": 17200,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2022,7 +2022,7 @@
    "url": "https://jigumbuy.com/search?q=%ED%95%84%EB%A6%BD%EC%8A%A4%20%EA%B3%A0%ED%93%A8%EC%96%B4%207000%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20GP7101",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_5904379",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_5904379",
-   "price_krw": 114810,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2036,7 +2036,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%9D%B4%EC%98%A8%ED%82%A4%EB%8B%88%202in1%20%EC%9D%8C%EC%9D%B4%EC%98%A8%20%EB%AF%B8%EB%8B%88%20%EA%B3%B5%EA%B8%B0%20%EC%B2%AD%EC%A0%95%EA%B8%B0",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_13269350",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_13269350",
-   "price_krw": 41560,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2050,7 +2050,7 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20360%CB%9A%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20AS185DWWD",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123436774",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123436774",
-   "price_krw": 582660,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2064,7 +2064,7 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20AI%20360%CB%9A%20M5%20AS206NSHA",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123436625",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123436625",
-   "price_krw": 995400,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2078,7 +2078,7 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20AI%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%EC%9B%94%ED%95%8F%20AS185LGAA",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_105967517",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_105967517",
-   "price_krw": 585610,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2092,7 +2092,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EC%A0%84%EC%9E%90%20%EB%B8%94%EB%A3%A8%EC%8A%A4%EC%B9%B4%EC%9D%B4%205500%20AP70F06103RVD",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123695721",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123695721",
-   "price_krw": 359040,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2106,7 +2106,7 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20AI%20360%CB%9A%20M7%20AS356NGMA",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_123436753",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_123436753",
-   "price_krw": 1414500,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -2120,7 +2120,7 @@
    "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4%20AI%20%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98%20%EC%9B%94%ED%95%8F%20AS356LSAA",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_air-purifier_122678891",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_air-purifier_122678891",
-   "price_krw": 778520,
+   "price_krw": 0,
    "observed_day": "2026-12-27",
    "offer_count": 10
   },
@@ -3324,7 +3324,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20Galaxy%20Z%20Fold8%20%EC%9E%90%EA%B8%89%EC%A0%9C%20512GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8_512",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_512",
-   "price_krw": 2455100,
+   "price_krw": 2353900,
    "observed_day": "",
    "offer_count": 1
   },
@@ -3928,7 +3928,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_512",
    "price_krw": 2745300,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "phone_fold8ultra_1tb",
@@ -9162,7 +9162,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%A7%80%EB%88%84%EC%8A%A4%20%EA%B7%B8%EB%A6%B0%ED%8B%B0%20%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C%20%EC%8A%A4%ED%94%84%EB%A7%81%20%EB%A7%A4%ED%8A%B8%EB%A6%AC%EC%8A%A4%20SS%20(15cm)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=mattress_6717343",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mattress_6717343",
-   "price_krw": 332490,
+   "price_krw": 0,
    "observed_day": "",
    "offer_count": 0
   },
