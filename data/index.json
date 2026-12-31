@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T12:04:38.505Z",
- "generated_at_kst": "2026-12-31T21:04:38.505+09:00",
+ "generated_at": "2026-12-31T17:49:55.808Z",
+ "generated_at_kst": "2027-01-01T02:49:55.808+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -3004,7 +3004,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mac",
    "price_krw": 2124300,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "mac_air15_m5",
@@ -3018,7 +3018,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=mac_air15_m5",
    "price_krw": 2415300,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "macbook_pro_14_m5_24_1",
@@ -3240,7 +3240,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20Galaxy%20Z%20Fold8%20%EC%9E%90%EA%B8%89%EC%A0%9C%201TB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8_1tb",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_1tb",
-   "price_krw": 3058000,
+   "price_krw": 2931900,
    "observed_day": "",
    "offer_count": 1
   },
@@ -3310,9 +3310,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20Galaxy%20Z%20Fold8%20%EC%9E%90%EA%B8%89%EC%A0%9C%20256GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8_256",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_256",
-   "price_krw": 2209700,
+   "price_krw": 2118600,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_fold8_512",
@@ -3326,7 +3326,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_512",
    "price_krw": 2353900,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "ram",
@@ -3870,7 +3870,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20Z%20%ED%8F%B4%EB%93%9C8%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%EC%9E%90%EA%B8%89%EC%A0%9C%20256GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8ultra_256",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_256",
-   "price_krw": 2499900,
+   "price_krw": 2396800,
    "observed_day": "",
    "offer_count": 1
   },
@@ -3886,7 +3886,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_flip8_256",
    "price_krw": 1632500,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_s26_256",
@@ -3926,7 +3926,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20Z%20%ED%8F%B4%EB%93%9C8%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%EC%9E%90%EA%B8%89%EC%A0%9C%20512GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_fold8ultra_512",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_512",
-   "price_krw": 2745300,
+   "price_krw": 2632100,
    "observed_day": "",
    "offer_count": 1
   },
@@ -3942,7 +3942,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_1tb",
    "price_krw": 3348200,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_512",
@@ -3954,9 +3954,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20Z%20%ED%94%8C%EB%A6%BD8%20%EC%9E%90%EA%B8%89%EC%A0%9C%20512GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=phone_flip8_512",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_flip8_512",
-   "price_krw": 1877900,
+   "price_krw": 1800400,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "cooler_air_phantom_spirit120se",
