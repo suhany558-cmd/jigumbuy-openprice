@@ -1,0 +1,301 @@
+{
+ "product_id": "phone_flip8_256",
+ "name": "삼성 갤럭시 Z 플립8 자급제 256GB",
+ "slug": "galaxy-z-flip8-256gb",
+ "category": "smartphone",
+ "url": "https://jigumbuy.com/p/galaxy-z-flip8-256gb",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 45,
+ "summary": {
+  "observed_days": 45,
+  "first_day": "2026-10-24",
+  "last_day": "2026-12-28",
+  "last_low": 1522300,
+  "period_low": 1309000,
+  "period_high": 1537640,
+  "median": 1390990,
+  "q1": 1359000,
+  "q3": 1418990,
+  "trimmed_days": 45,
+  "excluded_days": 0,
+  "vs_median_pct": 9.4,
+  "at_period_low": false
+ },
+ "history": [
+  {
+   "day": "2026-10-24",
+   "low": 1394930,
+   "high": 1394990,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-25",
+   "low": 1391000,
+   "high": 1391000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-26",
+   "low": 1390990,
+   "high": 1391000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-27",
+   "low": 1390990,
+   "high": 1391000,
+   "observations": 2
+  },
+  {
+   "day": "2026-10-28",
+   "low": 1390990,
+   "high": 1391000,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-29",
+   "low": 1390990,
+   "high": 1390990,
+   "observations": 4
+  },
+  {
+   "day": "2026-10-30",
+   "low": 1390990,
+   "high": 1390990,
+   "observations": 3
+  },
+  {
+   "day": "2026-10-31",
+   "low": 1390990,
+   "high": 1408520,
+   "observations": 3
+  },
+  {
+   "day": "2026-11-01",
+   "low": 1389990,
+   "high": 1409290,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-02",
+   "low": 1409150,
+   "high": 1409150,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-03",
+   "low": 1407890,
+   "high": 1407890,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-04",
+   "low": 1407890,
+   "high": 1407890,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-05",
+   "low": 1378010,
+   "high": 1406990,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-06",
+   "low": 1377930,
+   "high": 1377970,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-08",
+   "low": 1378020,
+   "high": 1378020,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-09",
+   "low": 1378010,
+   "high": 1378010,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-10",
+   "low": 1377070,
+   "high": 1380000,
+   "observations": 2
+  },
+  {
+   "day": "2026-11-11",
+   "low": 1359000,
+   "high": 1359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-12",
+   "low": 1514700,
+   "high": 1514700,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-13",
+   "low": 1359000,
+   "high": 1359000,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-14",
+   "low": 1418990,
+   "high": 1418990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-15",
+   "low": 1418990,
+   "high": 1418990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-16",
+   "low": 1418990,
+   "high": 1418990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-17",
+   "low": 1418990,
+   "high": 1418990,
+   "observations": 1
+  },
+  {
+   "day": "2026-11-18",
+   "low": 1378900,
+   "high": 1378900,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-05",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-06",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-09",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-10",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-11",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-12",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-13",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-14",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-17",
+   "low": 1309000,
+   "high": 1309000,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-18",
+   "low": 1309000,
+   "high": 1537590,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-19",
+   "low": 1537590,
+   "high": 1537590,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-20",
+   "low": 1537590,
+   "high": 1537590,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-21",
+   "low": 1534600,
+   "high": 1534600,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-22",
+   "low": 1534590,
+   "high": 1537640,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-23",
+   "low": 1537640,
+   "high": 1537640,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-24",
+   "low": 1451860,
+   "high": 1520360,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-25",
+   "low": 1520270,
+   "high": 1520270,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-26",
+   "low": 1520170,
+   "high": 1522300,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-27",
+   "low": 1522300,
+   "high": 1522300,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-28",
+   "low": 1522300,
+   "high": 1522300,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2027-01-01T18:14:47.518Z"
+}

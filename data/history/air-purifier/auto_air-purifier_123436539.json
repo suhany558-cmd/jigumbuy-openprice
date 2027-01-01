@@ -1,0 +1,43 @@
+{
+ "product_id": "auto_air-purifier_123436539",
+ "name": "LG 전자 퓨리케어360˚ Hit AS186HWWA",
+ "slug": "lg-전자-퓨리케어360-hit-as186hwwa",
+ "category": "air-purifier",
+ "url": "https://jigumbuy.com/search?q=LG%20%EC%A0%84%EC%9E%90%20%ED%93%A8%EB%A6%AC%EC%BC%80%EC%96%B4360%CB%9A%20Hit%20AS186HWWA",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 2,
+ "summary": {
+  "observed_days": 2,
+  "first_day": "2026-12-26",
+  "last_day": "2026-12-28",
+  "last_low": 345408,
+  "period_low": 345408,
+  "period_high": 345408,
+  "median": 345408,
+  "q1": 345408,
+  "q3": 345408,
+  "trimmed_days": 2,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-26",
+   "low": 345408,
+   "high": 345408,
+   "observations": 1
+  },
+  {
+   "day": "2026-12-28",
+   "low": 345408,
+   "high": 345408,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2027-01-01T18:11:10.639Z"
+}

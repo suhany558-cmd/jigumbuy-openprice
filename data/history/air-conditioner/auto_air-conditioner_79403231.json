@@ -1,0 +1,37 @@
+{
+ "product_id": "auto_air-conditioner_79403231",
+ "name": "삼성전자 무풍 에어컨 AR06T9170HNQ",
+ "slug": "삼성전자-무풍-에어컨-ar06t9170hnq",
+ "category": "air-conditioner",
+ "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AC%B4%ED%92%8D%20%EC%97%90%EC%96%B4%EC%BB%A8%20AR06T9170HNQ",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-28",
+  "last_day": "2026-12-28",
+  "last_low": 689990,
+  "period_low": 689990,
+  "period_high": 689990,
+  "median": 689990,
+  "q1": 689990,
+  "q3": 689990,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-28",
+   "low": 689990,
+   "high": 689990,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2027-01-01T18:13:28.207Z"
+}

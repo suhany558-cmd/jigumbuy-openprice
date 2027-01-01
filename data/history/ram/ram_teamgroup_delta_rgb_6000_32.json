@@ -9,89 +9,23 @@
  "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
  "currency": "KRW",
  "price_includes_shipping": true,
- "observed_days": 70,
+ "observed_days": 65,
  "summary": {
-  "observed_days": 70,
-  "first_day": "2026-09-22",
-  "last_day": "2026-12-22",
-  "last_low": 889100,
+  "observed_days": 65,
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-28",
+  "last_low": 889090,
   "period_low": 761000,
   "period_high": 922000,
-  "median": 810000,
-  "q1": 809500,
-  "q3": 887000,
-  "trimmed_days": 70,
+  "median": 880000,
+  "q1": 780000,
+  "q3": 889090,
+  "trimmed_days": 65,
   "excluded_days": 0,
-  "vs_median_pct": 9.8,
+  "vs_median_pct": 1,
   "at_period_low": false
  },
  "history": [
-  {
-   "day": "2026-09-22",
-   "low": 809500,
-   "high": 810000,
-   "observations": 8
-  },
-  {
-   "day": "2026-09-23",
-   "low": 810000,
-   "high": 810000,
-   "observations": 8
-  },
-  {
-   "day": "2026-09-24",
-   "low": 809980,
-   "high": 809980,
-   "observations": 9
-  },
-  {
-   "day": "2026-09-25",
-   "low": 809980,
-   "high": 809980,
-   "observations": 6
-  },
-  {
-   "day": "2026-09-26",
-   "low": 809980,
-   "high": 809980,
-   "observations": 8
-  },
-  {
-   "day": "2026-09-27",
-   "low": 809980,
-   "high": 809980,
-   "observations": 8
-  },
-  {
-   "day": "2026-09-28",
-   "low": 809980,
-   "high": 810000,
-   "observations": 7
-  },
-  {
-   "day": "2026-09-29",
-   "low": 810000,
-   "high": 810000,
-   "observations": 9
-  },
-  {
-   "day": "2026-09-30",
-   "low": 809500,
-   "high": 810000,
-   "observations": 9
-  },
-  {
-   "day": "2026-10-01",
-   "low": 809500,
-   "high": 810000,
-   "observations": 7
-  },
-  {
-   "day": "2026-10-02",
-   "low": 809900,
-   "high": 809900,
-   "observations": 8
-  },
   {
    "day": "2026-10-03",
    "low": 809900,
@@ -444,8 +378,44 @@
    "day": "2026-12-22",
    "low": 889100,
    "high": 889100,
-   "observations": 1
+   "observations": 3
+  },
+  {
+   "day": "2026-12-23",
+   "low": 889100,
+   "high": 889100,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-24",
+   "low": 889100,
+   "high": 889100,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-25",
+   "low": 889090,
+   "high": 889100,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-26",
+   "low": 889090,
+   "high": 889090,
+   "observations": 2
+  },
+  {
+   "day": "2026-12-27",
+   "low": 889090,
+   "high": 889090,
+   "observations": 3
+  },
+  {
+   "day": "2026-12-28",
+   "low": 889090,
+   "high": 889100,
+   "observations": 3
   }
  ],
- "updated_at": "2026-12-21T19:46:59.973Z"
+ "updated_at": "2027-01-01T18:07:53.636Z"
 }

@@ -12,8 +12,8 @@
  "observed_days": 58,
  "summary": {
   "observed_days": 58,
-  "first_day": "2026-10-02",
-  "last_day": "2026-12-21",
+  "first_day": "2026-10-03",
+  "last_day": "2026-12-22",
   "last_low": 698990,
   "period_low": 698990,
   "period_high": 699000,
@@ -26,12 +26,6 @@
   "at_period_low": true
  },
  "history": [
-  {
-   "day": "2026-10-02",
-   "low": 699000,
-   "high": 699000,
-   "observations": 3
-  },
   {
    "day": "2026-10-03",
    "low": 699000,
@@ -373,7 +367,13 @@
    "low": 698990,
    "high": 698990,
    "observations": 1
+  },
+  {
+   "day": "2026-12-22",
+   "low": 698990,
+   "high": 698990,
+   "observations": 1
   }
  ],
- "updated_at": "2026-12-21T19:48:25.260Z"
+ "updated_at": "2027-01-01T18:09:12.116Z"
 }

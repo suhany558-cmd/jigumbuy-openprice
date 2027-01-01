@@ -1,0 +1,37 @@
+{
+ "product_id": "gap_dji_osmo_action_5_pro",
+ "name": "DJI 오즈모 액션5 Pro (스탠다드 콤보)",
+ "slug": "dji-osmo-action-5-pro-combo",
+ "category": "actioncam",
+ "url": "https://jigumbuy.com/search?q=DJI%20%EC%98%A4%EC%A6%88%EB%AA%A8%20%EC%95%A1%EC%85%985%20Pro%20(%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C%20%EC%BD%A4%EB%B3%B4)",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-28",
+  "last_day": "2026-12-28",
+  "last_low": 430580,
+  "period_low": 430580,
+  "period_high": 430580,
+  "median": 430580,
+  "q1": 430580,
+  "q3": 430580,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-28",
+   "low": 430580,
+   "high": 430580,
+   "observations": 2
+  }
+ ],
+ "updated_at": "2027-01-01T18:12:14.306Z"
+}

@@ -1,0 +1,37 @@
+{
+ "product_id": "macbook_neo_256_blush",
+ "name": "맥북 네오 13 (MacBook Neo) A18 Pro · 8GB / 256GB · 블러시",
+ "slug": "macbook-neo-a18-pro-8gb-256gb-blush",
+ "category": "mac",
+ "url": "https://jigumbuy.com/p/macbook-neo-a18-pro-8gb-256gb-blush",
+ "source": "https://jigumbuy.com",
+ "license": "CC BY 4.0",
+ "attribution": "출처: 지금사(jigumbuy.com) — 링크와 관측일(KST)을 함께 표기하세요.",
+ "currency": "KRW",
+ "price_includes_shipping": true,
+ "observed_days": 1,
+ "summary": {
+  "observed_days": 1,
+  "first_day": "2026-12-29",
+  "last_day": "2026-12-29",
+  "last_low": 1082880,
+  "period_low": 1082880,
+  "period_high": 1082880,
+  "median": 1082880,
+  "q1": 1082880,
+  "q3": 1082880,
+  "trimmed_days": 1,
+  "excluded_days": 0,
+  "vs_median_pct": 0,
+  "at_period_low": true
+ },
+ "history": [
+  {
+   "day": "2026-12-29",
+   "low": 1082880,
+   "high": 1082880,
+   "observations": 1
+  }
+ ],
+ "updated_at": "2027-01-01T18:10:00.233Z"
+}
