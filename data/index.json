@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T23:30:03.938Z",
- "generated_at_kst": "2027-01-02T08:30:03.938+09:00",
+ "generated_at": "2027-01-02T09:01:23.645Z",
+ "generated_at_kst": "2027-01-02T18:01:23.645+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -3242,7 +3242,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_1tb",
    "price_krw": 2931900,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "phone_iphone18pro_256",
@@ -3674,9 +3674,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%86%94%EB%A6%AC%EB%8B%A4%EC%9E%84%20P44%20Pro%20M.2%20NVMe%20%EB%B2%8C%ED%81%AC%20(2TB)",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ssd_solidigm_p44pro_2tb",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_solidigm_p44pro_2tb",
-   "price_krw": 695160,
+   "price_krw": 711950,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "ssd_wd_sn850x_1tb",
@@ -3872,7 +3872,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_256",
    "price_krw": 2396800,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "phone_flip8_256",
@@ -3956,7 +3956,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_flip8_512",
    "price_krw": 1800400,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "cooler_air_phantom_spirit120se",
