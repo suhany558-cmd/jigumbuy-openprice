@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T09:01:23.645Z",
- "generated_at_kst": "2027-01-02T18:01:23.645+09:00",
+ "generated_at": "2027-01-02T16:52:14.079Z",
+ "generated_at_kst": "2027-01-03T01:52:14.080+09:00",
  "source": "https://jigumbuy.com",
  "license": "CC BY 4.0",
  "attribution_required": true,
@@ -2806,7 +2806,7 @@
    "url": "https://jigumbuy.com/search?q=GIGABYTE%20%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205070%20GAMING%20OC%20D7%2012GB%20%ED%94%BC%EC%94%A8%EB%94%94%EB%A0%89%ED%8A%B8",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=gpu_5070_gigabyte_gaming_oc",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5070_gigabyte_gaming_oc",
-   "price_krw": 1504910,
+   "price_krw": 1495000,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2834,7 +2834,7 @@
    "url": "https://jigumbuy.com/search?q=PALIT%20%EC%A7%80%ED%8F%AC%EC%8A%A4%20RTX%205070%20INFINITY%203%20D7%2012GB%20%EC%9D%B4%EC%97%A0%ED%85%8D",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=gpu_5070_palit_infinity3",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_5070_palit_infinity3",
-   "price_krw": 1496900,
+   "price_krw": 1506000,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2890,7 +2890,7 @@
    "url": "https://jigumbuy.com/search?q=XFX%20%EB%9D%BC%EB%8D%B0%EC%98%A8%20RX%209060%20XT%20SWIFT%20DUAL%20OC%20D6%2016GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=gpu_rx9060xt_16",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_rx9060xt_16",
-   "price_krw": 796690,
+   "price_krw": 849000,
    "observed_day": "",
    "offer_count": 0
   },
@@ -2918,7 +2918,7 @@
    "url": "https://jigumbuy.com/search?q=SAPPHIRE%20%EB%9D%BC%EB%8D%B0%EC%98%A8%20RX%209070%20GRE%20PULSE%20OC%20D6%2012GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=gpu_rx9070gre",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=gpu_rx9070gre",
-   "price_krw": 938110,
+   "price_krw": 971350,
    "observed_day": "",
    "offer_count": 0
   },
@@ -3242,7 +3242,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_1tb",
    "price_krw": 2931900,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_iphone18pro_256",
@@ -3326,7 +3326,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8_512",
    "price_krw": 2353900,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "ram",
@@ -3506,9 +3506,9 @@
    "url": "https://jigumbuy.com/search?q=%EC%82%BC%EC%84%B1%20DDR5-5600%2032GB",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=ram_samsung_5600_32",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ram_samsung_5600_32",
-   "price_krw": 786200,
+   "price_krw": 826850,
    "observed_day": "",
-   "offer_count": 0
+   "offer_count": 1
   },
   {
    "product_id": "ram_samsung_5600_8",
@@ -3676,7 +3676,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=ssd_solidigm_p44pro_2tb",
    "price_krw": 711950,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "ssd_wd_sn850x_1tb",
@@ -3872,7 +3872,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_256",
    "price_krw": 2396800,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_256",
@@ -3886,7 +3886,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_flip8_256",
    "price_krw": 1565100,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_s26_256",
@@ -3928,7 +3928,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_512",
    "price_krw": 2632100,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_fold8ultra_1tb",
@@ -3942,7 +3942,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_fold8ultra_1tb",
    "price_krw": 3210100,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "phone_flip8_512",
@@ -3956,7 +3956,7 @@
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=phone_flip8_512",
    "price_krw": 1800400,
    "observed_day": "",
-   "offer_count": 1
+   "offer_count": 0
   },
   {
    "product_id": "cooler_air_phantom_spirit120se",
@@ -12102,7 +12102,7 @@
    "url": "https://jigumbuy.com/search?q=%EC%97%90%EC%BD%94%EB%B0%B1%EC%8A%A4%20%EB%94%94%EB%B4%87%20X11%20%ED%94%84%EB%A1%9C%20%EC%98%B4%EB%8B%88",
    "api_product": "https://jigumbuy.com/api/ext/product?pid=auto_robot-vacuum_104044940",
    "price_history_api": "https://jigumbuy.com/api/price-history?product_id=auto_robot-vacuum_104044940",
-   "price_krw": 0,
+   "price_krw": 1490000,
    "observed_day": "",
    "offer_count": 0
   },
